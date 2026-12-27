@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use or adapt this repository, please cite it as below. Code is MIT-licensed; content, prompts, images and audio are CC BY-NC 4.0 (non-commercial)."
+type: software
+title: "《山风跑过的地方》全本地 AI 民谣 MV 复现项目（local-ai-lyrics-song-music-mv-pipeline / songs/01-shanfeng-mv）"
+abstract: >-
+  A fully local, reproducible pipeline for the 111.458 s / 1920x1080 / 24 fps Chinese folk
+  music video "Shanfeng Paoguo De Difang": original lyrics and ABC score, song generation
+  with YuE2-3B (3 seeds, selected by ASR coverage and mastering checks), 24 keyframes with
+  Qwen-Image 2.1 Base, 24 two-stage image-to-video shots with LTX-2.5 22B distilled NVFP4,
+  a custom Pillow/NumPy per-frame subtitle and title compositor, and final H.264/AAC
+  assembly with ffmpeg. Includes model selection benchmarks, full prompts, seeds, logs,
+  de-identified records, licenses and step-by-step reproduction scripts.
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "CC-BY-NC-4.0"
+authors:
+  - name: "local-ai-lyrics-song-music-mv-pipeline contributors"
+keywords:
+  - local AI
+  - music video
+  - AI MV
+  - ComfyUI
+  - YuE2
+  - Qwen-Image
+  - LTX-2.5
+  - text-to-music
+  - image-to-video
+  - reproducible pipeline
+  - Chinese folk music
+  - ffmpeg

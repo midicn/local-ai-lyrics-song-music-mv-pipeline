@@ -1,0 +1,40 @@
+# Normalize text line endings; keep binaries untouched.
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.cff text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary media
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.mp4 binary
+*.mov binary
+*.webm binary
+*.flac binary
+*.mp3 binary
+*.wav binary
+*.m4a binary
+*.zip binary
+
+# Keep GitHub's language summary focused on the Python pipeline:
+# documentation, data, records and rendered assets are not source code.
+docs/** linguist-documentation
+data/** linguist-documentation
+records/** linguist-documentation
+assets/** linguist-documentation
+README*.md linguist-documentation
+PUBLISHING.md linguist-documentation
+LICENSE-CONTENT.md linguist-documentation
+CITATION.cff linguist-documentation

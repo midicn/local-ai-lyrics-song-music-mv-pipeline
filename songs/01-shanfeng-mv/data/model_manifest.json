@@ -1,0 +1,120 @@
+{
+  "environment": {
+    "hardware": "NVIDIA GeForce RTX 5090 Laptop GPU, 24 GB VRAM / 32 GB RAM",
+    "os": "Windows (PowerShell), 全流程离线运行",
+    "comfyui": "0.49.1 (内置 comfy_extras/nodes_yue2.py, nodes_qwen.py, nodes_lt.py, nodes_lt_upsampler.py)",
+    "python": "3.13.14 (ComfyUI venv)",
+    "pytorch": "2.15.0+cu132 (见 4K 测试记录)",
+    "ffmpeg": "9.0.2 (imageio-ffmpeg 自带 ffmpeg-win-x86_64-v9.0.2.exe)",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "asr_qc": "faster-whisper small (CPU, int8), 仅质检与字幕字级对齐",
+    "custom_nodes_installed": [
+      "ComfyUI-LTXVideo",
+      "ComfyUI-GGUF",
+      "ComfyUI-Manager"
+    ],
+    "model_root_hint": "本机把权重放在 C:\\comfyui-models（通过 extra_model_paths.yaml 映射到 ComfyUI 各模型目录）；目录结构见各条 comfyui_subdir。"
+  },
+  "models": [
+    {
+      "name": "YuE2-3B INT8",
+      "file": "yue2_3b_int8_convrot.safetensors",
+      "comfyui_subdir": "models/checkpoints",
+      "size_bytes": 3960938800,
+      "size_gib": 3.69,
+      "sha256": "96fe199377309001ed8cd26a944baeee8cc31a20ba7c36d1d3c0a7e1f4149db6",
+      "role": "完整歌曲生成（ABC 谱 + 人声 + 伴奏）",
+      "params_note": "3B, INT8 convrot",
+      "note": "CC BY-NC 4.0（仅非商用）；ComfyUI 内置 YuE2GenerateABC / YuE2GenerateMusic 节点，full 模式，32 步 dpm_2/sgm_uniform"
+    },
+    {
+      "name": "Qwen-Image 2.1 Base INT8",
+      "file": "qwen_image_2.1_int8_convrot.safetensors",
+      "comfyui_subdir": "models/diffusion_models",
+      "size_bytes": 7256783064,
+      "size_gib": 6.76,
+      "sha256": "cb74113cb03faecd79611b01fd7fd642f0aa60d6f0b95086abee214d75eaa57d",
+      "role": "24 张 1920×1088 关键帧",
+      "params_note": "INT8 convrot, 25 步",
+      "note": "此前核对记录标注 noncommercial_research（商用前必须重新核对官方 LICENSE）"
+    },
+    {
+      "name": "Qwen3-VL 8B INT8",
+      "file": "qwen3vl_8b_int8_convrot.safetensors",
+      "comfyui_subdir": "models/text_encoders",
+      "size_bytes": 9350798360,
+      "size_gib": 8.71,
+      "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f",
+      "role": "Qwen-Image 2.1 文本编码器",
+      "params_note": "8B, INT8 convrot",
+      "note": "CLIPLoader type=qwen_image"
+    },
+    {
+      "name": "Qwen-Image 2.1 VAE BF16",
+      "file": "qwen_image_2.1_vae_bf16.safetensors",
+      "comfyui_subdir": "models/vae",
+      "size_bytes": 675509688,
+      "size_gib": 0.63,
+      "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9",
+      "role": "Qwen-Image 2.1 VAE",
+      "params_note": "BF16",
+      "note": "VAELoader"
+    },
+    {
+      "name": "LTX-2.5 22B distilled NVFP4",
+      "file": "ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+      "comfyui_subdir": "models/diffusion_models",
+      "size_bytes": 18721548408,
+      "size_gib": 17.44,
+      "sha256": "4b94231e734c1950f8f6826cb8bd8715d94be5b3e04f8256ee060c5bc3886c30",
+      "role": "24 段 1920×1088 镜头（图生视频）",
+      "params_note": "22B distilled, NVFP4",
+      "note": "LTX 社区许可（此前核对：年营收 < 1000 万美元可免费商用，以最新官方条款为准）"
+    },
+    {
+      "name": "Gemma 4 12B (LTX 2.5 文本编码器)",
+      "file": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "comfyui_subdir": "models/text_encoders",
+      "size_bytes": 15372969374,
+      "size_gib": 14.32,
+      "sha256": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+      "role": "LTX-2.5 文本/负向条件编码",
+      "params_note": "12B, INT8 convrot",
+      "note": "CLIPLoader type=ltxv"
+    },
+    {
+      "name": "LTX-2.5 Video VAE BF16",
+      "file": "ltx-2.5-video-vae-bf16.safetensors",
+      "comfyui_subdir": "models/vae",
+      "size_bytes": 1472223346,
+      "size_gib": 1.37,
+      "sha256": "847e14ca7f3355debca0cea4eaa24ac0fbcdf0061da054ac89ca638a869ddba3",
+      "role": "视频 VAE 解码（VAEDecodeTiled）",
+      "params_note": "BF16",
+      "note": "tile 512 / overlap 64 / temporal 64 / temporal overlap 16"
+    },
+    {
+      "name": "LTX-2.5 Audio VAE BF16",
+      "file": "ltx-2.5-audio-vae-bf16.safetensors",
+      "comfyui_subdir": "models/vae",
+      "size_bytes": 364866540,
+      "size_gib": 0.34,
+      "sha256": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+      "role": "与画面同步生成的环境音潜变量（成片未使用）",
+      "params_note": "BF16",
+      "note": "LTX 镜头自带风声鸟鸣音轨；成片混入的是 YuE2 母带歌曲"
+    },
+    {
+      "name": "LTX-2.5 Latent Spatial Upscaler ×2",
+      "file": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+      "comfyui_subdir": "models/latent_upscale_models",
+      "size_bytes": 995778752,
+      "size_gib": 0.93,
+      "sha256": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+      "role": "960×544 → 1920×1088 潜空间 ×2 放大",
+      "params_note": "BF16, ×2",
+      "note": "LatentUpscaleModelLoader + LTXVLatentUpsampler"
+    }
+  ]
+}

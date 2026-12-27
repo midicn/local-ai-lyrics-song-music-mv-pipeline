@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="690" viewBox="0 0 1640 690">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1a13"/><stop offset="0.55" stop-color="#10231a"/><stop offset="1" stop-color="#18301f"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffe7ae"/><stop offset="1" stop-color="#ffb85a"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7fe0c0"/><stop offset="1" stop-color="#4fb7c9"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd27a"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#7fe0c0"/>
+  </marker>
+</defs>
+<rect width="1640" height="690" fill="url(#bg)"/>
+<text x="60" y="62" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="34" font-weight="800" fill="#fff8e8">24 镜时间轴 × 18 句歌词 · 2675 帧 = 111.458 s @ 24 fps</text>
+<text x="60" y="94" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" fill="#b9d5c3">上：视频镜头（按取用帧数等比）｜ 下：歌词屏幕区间（按 ASR 字级时间对齐）｜ 间奏/桥段只保留光尘、花瓣、风线</text>
+<rect x="70.0" y="160" width="118.0" height="66" rx="4" fill="#e7b35a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="129.0" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s01</text>
+<text x="129.0" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">214f</text>
+<rect x="190.0" y="160" width="59.7" height="66" rx="4" fill="#7fb98a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="219.8" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s02</text>
+<text x="219.8" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">110f</text>
+<rect x="251.7" y="160" width="60.2" height="66" rx="4" fill="#6fc3c9" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="281.8" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s03</text>
+<text x="281.8" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">111f</text>
+<rect x="313.9" y="160" width="59.7" height="66" rx="4" fill="#e4a85a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="343.8" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s04</text>
+<text x="343.8" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">110f</text>
+<rect x="375.6" y="160" width="49.0" height="66" rx="4" fill="#b6c96a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="400.1" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s05</text>
+<text x="400.1" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">91f</text>
+<rect x="426.6" y="160" width="67.5" height="66" rx="4" fill="#8fbf73" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="460.4" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s06</text>
+<text x="460.4" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">124f</text>
+<rect x="496.2" y="160" width="61.9" height="66" rx="4" fill="#f0c36a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="527.1" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s07</text>
+<text x="527.1" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">114f</text>
+<rect x="560.1" y="160" width="59.7" height="66" rx="4" fill="#d9a85c" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="589.9" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s08</text>
+<text x="589.9" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">110f</text>
+<rect x="621.8" y="160" width="51.3" height="66" rx="4" fill="#7cc4b8" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="647.4" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s09</text>
+<text x="647.4" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">95f</text>
+<rect x="675.0" y="160" width="68.7" height="66" rx="4" fill="#9fc978" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="709.4" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s10</text>
+<text x="709.4" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">126f</text>
+<rect x="745.7" y="160" width="64.2" height="66" rx="4" fill="#e8b86b" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="777.8" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s11</text>
+<text x="777.8" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">118f</text>
+<rect x="811.9" y="160" width="60.2" height="66" rx="4" fill="#c9b25e" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="842.0" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s12</text>
+<text x="842.0" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">111f</text>
+<rect x="874.1" y="160" width="59.1" height="66" rx="4" fill="#8fc98a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="903.7" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s13</text>
+<text x="903.7" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">109f</text>
+<rect x="935.2" y="160" width="60.8" height="66" rx="4" fill="#7fc98a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="965.6" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s14</text>
+<text x="965.6" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">112f</text>
+<rect x="998.0" y="160" width="48.5" height="66" rx="4" fill="#d9c36a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1022.3" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s15</text>
+<text x="1022.3" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">90f</text>
+<rect x="1048.5" y="160" width="66.4" height="66" rx="4" fill="#e59a5a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1081.7" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s16</text>
+<text x="1081.7" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">122f</text>
+<rect x="1116.9" y="160" width="61.4" height="66" rx="4" fill="#b7c6a0" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1147.6" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s17</text>
+<text x="1147.6" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">113f</text>
+<rect x="1180.3" y="160" width="60.8" height="66" rx="4" fill="#e9bd63" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1210.7" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s18</text>
+<text x="1210.7" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">112f</text>
+<rect x="1243.1" y="160" width="49.0" height="66" rx="4" fill="#95c7a8" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1267.6" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s19</text>
+<text x="1267.6" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">91f</text>
+<rect x="1294.1" y="160" width="68.7" height="66" rx="4" fill="#e78e5c" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1328.4" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s20</text>
+<text x="1328.4" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">126f</text>
+<rect x="1364.8" y="160" width="68.1" height="66" rx="4" fill="#e77f6a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1398.8" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s21</text>
+<text x="1398.8" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">125f</text>
+<rect x="1434.9" y="160" width="55.2" height="66" rx="4" fill="#e39a63" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1462.5" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s22</text>
+<text x="1462.5" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">102f</text>
+<rect x="1492.1" y="160" width="53.5" height="66" rx="4" fill="#c98a6a" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1518.8" y="187" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#10231a">s23</text>
+<text x="1518.8" y="206" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" fill="#10231a">99f</text>
+<rect x="1547.6" y="160" width="20.4" height="66" rx="4" fill="#6e8fb3" fill-opacity="0.88" stroke="#0e2018" stroke-width="1"/>
+<text x="1557.8" y="243" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="11" font-weight="700" fill="#6e8fb3">s24</text>
+<line x1="70.0" y1="150" x2="70.0" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="70.0" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">0s</text>
+<line x1="204.6" y1="150" x2="204.6" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="204.6" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">10s</text>
+<line x1="339.2" y1="150" x2="339.2" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="339.2" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">20s</text>
+<line x1="473.7" y1="150" x2="473.7" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="473.7" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">30s</text>
+<line x1="608.3" y1="150" x2="608.3" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="608.3" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">40s</text>
+<line x1="742.9" y1="150" x2="742.9" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="742.9" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">50s</text>
+<line x1="877.5" y1="150" x2="877.5" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="877.5" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">60s</text>
+<line x1="1012.1" y1="150" x2="1012.1" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="1012.1" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">70s</text>
+<line x1="1146.6" y1="150" x2="1146.6" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="1146.6" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">80s</text>
+<line x1="1281.2" y1="150" x2="1281.2" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="1281.2" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">90s</text>
+<line x1="1415.8" y1="150" x2="1415.8" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="1415.8" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">100s</text>
+<line x1="1550.4" y1="150" x2="1550.4" y2="234" stroke="#7fa08d" stroke-width="1" opacity="0.5"/>
+<text x="1550.4" y="144" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" fill="#9bb8a7">110s</text>
+<rect x="189.1" y="350" width="55.2" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="216.7" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L01</text>
+<rect x="251.0" y="350" width="55.2" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="278.6" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L02</text>
+<rect x="312.9" y="350" width="54.5" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="340.2" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L03</text>
+<rect x="375.2" y="350" width="56.1" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="403.3" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L04</text>
+<rect x="428.0" y="350" width="72.7" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="464.3" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L05</text>
+<rect x="497.3" y="350" width="65.9" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="530.3" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L06</text>
+<rect x="561.2" y="350" width="63.9" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="593.2" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L07</text>
+<rect x="623.1" y="350" width="51.8" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="649.0" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L08</text>
+<rect x="810.9" y="350" width="53.8" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="837.8" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L09</text>
+<rect x="873.7" y="350" width="55.6" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="901.5" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L10</text>
+<rect x="935.1" y="350" width="54.8" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="962.5" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L11</text>
+<rect x="997.9" y="350" width="53.8" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="1024.8" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L12</text>
+<rect x="1050.0" y="350" width="70.4" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="1085.2" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L13</text>
+<rect x="1118.4" y="350" width="64.6" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="1150.7" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L14</text>
+<rect x="1181.9" y="350" width="63.7" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="1213.7" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L15</text>
+<rect x="1243.5" y="350" width="51.8" height="26" rx="5" fill="#ffd27a" fill-opacity="0.92"/>
+<text x="1269.4" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L16</text>
+<rect x="1433.0" y="350" width="60.8" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="1463.4" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L17</text>
+<rect x="1492.5" y="350" width="55.9" height="26" rx="5" fill="#dfeee4" fill-opacity="0.55"/>
+<text x="1520.4" y="368" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#10231a">L18</text>
+<text x="742.9" y="398" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="12.5" fill="#9bb8a7">器乐间奏 10.1 s</text>
+<text x="1364.2" y="398" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="12.5" fill="#9bb8a7">桥段/间奏 10.2 s</text>
+<text x="129.6" y="398" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="12.5" fill="#9bb8a7">片头 0–8.9 s</text>
+<text x="1558.9" y="398" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="12.5" fill="#9bb8a7">片尾</text>
+<text x="60" y="432" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="18" font-weight="700" fill="#ffd27a">18 句歌词（主句 ｜ 金色强调句）</text>
+<text x="62" y="462" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L01   8.8– 12.9s</text>
+<text x="210" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">清晨翻过一道 ｜ 青青山梁</text>
+<text x="582" y="462" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L02  13.4– 17.6s</text>
+<text x="730" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">露水打湿我的 ｜ 旧布鞋帮</text>
+<text x="1102" y="462" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L03  18.1– 22.1s</text>
+<text x="1250" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">松林抖落一夜 ｜ 浅浅月光</text>
+<text x="62" y="492" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L04  22.7– 26.9s</text>
+<text x="210" y="492" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">溪水叮咚 ｜ 敲醒沉睡村庄</text>
+<text x="582" y="492" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L05  26.6– 32.0s</text>
+<text x="730" y="492" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">山风跑过的地方 ｜ 野花一路开放</text>
+<text x="1102" y="492" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L06  31.8– 36.6s</text>
+<text x="1250" y="492" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">白云落在肩上 ｜ 像梦一样轻扬</text>
+<text x="62" y="522" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L07  36.5– 41.2s</text>
+<text x="210" y="522" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">我追着风奔跑 ｜ 跑过草坡斜阳</text>
+<text x="582" y="522" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L08  41.1– 45.0s</text>
+<text x="730" y="522" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">把所有烦恼 ｜ 都丢在山那边藏</text>
+<text x="1102" y="522" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L09  55.0– 59.0s</text>
+<text x="1250" y="522" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">转过山坳 ｜ 遇见一片麦浪</text>
+<text x="62" y="552" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L10  59.7– 63.9s</text>
+<text x="210" y="552" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">布谷声声 ｜ 催着夏风飞扬</text>
+<text x="582" y="552" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L11  64.3– 68.3s</text>
+<text x="730" y="552" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">摘片树叶 ｜ 吹成年少模样</text>
+<text x="1102" y="552" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L12  69.0– 73.0s</text>
+<text x="1250" y="552" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">一路小跑 ｜ 惊起一地花香</text>
+<text x="62" y="582" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L13  72.8– 78.0s</text>
+<text x="210" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">山风跑过的地方 ｜ 野花一路开放</text>
+<text x="582" y="582" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L14  77.9– 82.7s</text>
+<text x="730" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">白云落在肩上 ｜ 像梦一样轻扬</text>
+<text x="1102" y="582" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L15  82.6– 87.3s</text>
+<text x="1250" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">我追着风奔跑 ｜ 跑过草坡斜阳</text>
+<text x="62" y="612" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L16  87.2– 91.0s</text>
+<text x="210" y="612" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">把所有烦恼 ｜ 都丢在山那边藏</text>
+<text x="582" y="612" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L17 101.3–105.8s</text>
+<text x="730" y="612" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">黄昏坐在石上 ｜ 看晚霞落进池塘</text>
+<text x="1102" y="612" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="12.5" fill="#ffd27a">L18 105.7–109.8s</text>
+<text x="1250" y="612" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" fill="#f3f0e3">听远处牧铃 ｜ 一声一声回家乡</text>
+</svg>

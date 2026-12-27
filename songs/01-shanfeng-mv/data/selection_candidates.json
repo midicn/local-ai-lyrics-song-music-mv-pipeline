@@ -1,0 +1,205 @@
+{
+  "image_models_11": {
+    "date": "2026-12-16",
+    "spec": "1024×1024, 11 模型 × 3 主题 × 3 seed = 99 张，同题同 seed",
+    "speed_median_s": {
+      "SenseNova U1.6 (8-step LoRA)": 3.1,
+      "MiniMax H3 Image (NVFP4, 6-step)": 3.1,
+      "Z-Image Turbo (NVFP4, 8-step)": 4.6,
+      "Qwen-Image 2.1 Turbo (int8)": 5.3,
+      "FLUX.3 Klein (NVFP4, 15-step)": 7.5,
+      "Ming Image 0.1 Design (int8, 12-step)": 7.6,
+      "Krea 2 Turbo (NVFP4, 8-step)": 12.1,
+      "Qwen-Image 2.1 Base (int8, 25-step)": 13.6,
+      "MOSS Image (int8, 25-step)": 18.2,
+      "Ideogram 4 (int8, 20-step, 双模型)": 27.4,
+      "Fibo 2.0 Dev (int8, 30-step)": 31.8
+    },
+    "tiers": {
+      "S": [
+        "Qwen-Image 2.1 Base"
+      ],
+      "A+": [
+        "Qwen-Image 2.1 Turbo",
+        "SenseNova U1.6",
+        "MOSS Image"
+      ],
+      "A": [
+        "FLUX.3 Klein",
+        "Krea 2 Turbo"
+      ],
+      "A/B+": [
+        "Z-Image Turbo",
+        "MiniMax H3 Image"
+      ],
+      "B+": [
+        "Fibo 2.0 Dev"
+      ],
+      "B": [
+        "Ming Image 0.1 Design"
+      ],
+      "不推荐": [
+        "Ideogram 4"
+      ]
+    },
+    "benchmark_note": "评测在 1024×1024 人像主题完成；本 MV 为纯文本风景 1920×1088、25 步，单张 32.1–36.4 s。",
+    "chosen": "Qwen-Image 2.1 Base (int8, 25 步)",
+    "why": [
+      "综合画质 S 档第一：细节、五官/纹理结构、跨 seed 一致性最好",
+      "已在《云阶雪未归》13 镜 4K MV 中验证 16:9 风景/人物关键帧",
+      "Turbo 是速度备选（约 5 秒/张），Base 用于终稿质量优先"
+    ],
+    "rejected_notes": {
+      "Ideogram 4": "现代主题 3 张全被 safety filter 拦截、27.4 s 且非商用",
+      "Fibo 2.0 Dev": "31.8 s 最慢、细节略软",
+      "Ming Image": "风格化过强，偏 CG 娃娃",
+      "MiniMax H3 Image": "跨 seed 换脸 / 偶发白边、下颌失真"
+    }
+  },
+  "video_models_4": {
+    "date": "2026-12-16",
+    "spec": "同一关键帧、同一提示词、约 5 秒（121–124 帧 @24fps），顺序实测",
+    "rows": [
+      {
+        "model": "LTX-2.5 22B NVFP4",
+        "config": "NVFP4, latent ×2",
+        "resolution": "1344×768",
+        "frames": "121f @24fps",
+        "steps": "默认",
+        "seconds": 92.5,
+        "native_audio": true,
+        "verdict": "人脸清晰、镜头推进自然、三人动作丰富，眼鼻嘴细节最稳；综合速度/画质第一 → 采用"
+      },
+      {
+        "model": "MiniMax H3 FL2VA",
+        "config": "NVFP4 + fl2v_turbo_4step_v1.0_768p LoRA",
+        "resolution": "1344×768",
+        "frames": "124f @24fps",
+        "steps": "4",
+        "seconds": 220.4,
+        "native_audio": true,
+        "verdict": "画面稳、脸部保持好，但动作极保守（近似静态+轻推），耗时约 LTX 的 2.4 倍"
+      },
+      {
+        "model": "FastH3 8-step v2",
+        "config": "fastvideo_fasth3_8step_v2_pruned_int8_convrot (int8)",
+        "resolution": "1344×768",
+        "frames": "124f @24fps",
+        "steps": "8",
+        "seconds": 214.3,
+        "native_audio": true,
+        "verdict": "动作略多，但后段人物脸部轻微变形/漂移；无速度优势"
+      },
+      {
+        "model": "Wan2.2 I2V 14B",
+        "config": "fp8 high/low 双模型 + 4step SekoV1 LoRA",
+        "resolution": "832×480",
+        "frames": "81f @16fps",
+        "steps": "4",
+        "seconds": 111.5,
+        "native_audio": false,
+        "verdict": "身体动作最自然，但对白/微表情弱、分辨率与帧率低、脸偏软；低规格下仍慢于 LTX"
+      }
+    ],
+    "untested": [
+      "HunyuanVideo 1.5 720p I2V（已安装，未跑同题基准）",
+      "Wan Animate 2（需姿态/参考视频，不适用单图生视频）"
+    ],
+    "chosen": "LTX-2.5 22B distilled NVFP4（1920×1088 两阶段：960×544 8 步 → latent ×2 → 3 步精修）",
+    "why": [
+      "同题实测速度/画质/稳定性综合第一",
+      "支持首帧条件 + 潜空间 ×2 + 精修，24 GB 显存可稳定跑 1920×1088、24 fps",
+      "4K 测试（2026-12-16）：3 s 4K 需 506 s、峰值 23.6 GB；本 MV 未要求 4K，故不做超分"
+    ],
+    "ltx4k_test": {
+      "native_4k_8step_2s_s": 502.1,
+      "staged_4k_2s_s": 290.8,
+      "staged_4k_3s_s": 506.3,
+      "peak_vram_gb": 23.6,
+      "conclusion": "需要 4K 时走 1080p 基座 → ×2 潜空间 → 3 步 4K 精修，比直出 4K 快约 42%；本 MV 为 1080p，未启用 4K"
+    }
+  },
+  "music_models_instrumental": {
+    "date": "2026-12-16",
+    "spec": "同一 30 s 纯器乐提示词、同 seed 20261220",
+    "models": [
+      {
+        "model": "MiniMax Music 3",
+        "license": "MiniMax-Music3 Community License（年营收<2000万美元免费商用；界面需标注 MiniMax-Music3）"
+      },
+      {
+        "model": "ACE Music V1 Flash",
+        "license": "ACE Music v1 Flash Community License（年营收<50万美元免费商用；公开产品需标注 ACE Music 并链接官网）"
+      },
+      {
+        "model": "Stable Audio 3 Medium",
+        "license": "Stability AI Community License（年营收<100万美元免费商用，商用需注册）"
+      },
+      {
+        "model": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT（最宽松，需补齐 qwen_0.6b_ace15 文本编码器）"
+      }
+    ]
+  },
+  "music_models_vocal": {
+    "date": "2026-12-16",
+    "spec": "同一首 1 分钟悲伤抒情女声歌词/提示词/时长，7 句全部经 ASR 核对唱出",
+    "models": [
+      {
+        "model": "MiniMax Music 3",
+        "seconds": 59.99,
+        "seed": 20261221,
+        "note": "约 0:17 进人声，前奏较长；人声柔、气息感明显，偏慢热"
+      },
+      {
+        "model": "ACE Music V1 Flash",
+        "seconds": 59.96,
+        "seed": 20261221,
+        "note": "约 0:15 进人声，编曲/情绪推进规整，女声清晰靠前"
+      },
+      {
+        "model": "ACE-Step 1.5 XL Turbo",
+        "seconds": 60.0,
+        "seed": 20261222,
+        "note": "0 秒即起唱，节奏紧凑；原 seed 前奏约 26 秒唱不完，换 seed 20261222"
+      }
+    ]
+  },
+  "yue2_selection": {
+    "why_used": [
+      "山野民谣五首项目全部使用本地 YuE2-3B INT8（延续《云阶雪未归》的选型）；上表 3 个可商用候选仅作备选与许可对照，未进入本 MV 出稿",
+      "YuE2 支持 歌词 + 曲式/风格提示 → 先出 ABC 谱（调性/速度/段落）→ full 模式生成 1分50秒–2分钟完整带人声歌曲，适合批量出 3 个 seed 再用 ASR 做可量化筛选",
+      "代价：许可证 CC BY-NC 4.0（仅非商用）、3B 模型个别咬字含糊，所以逐字字幕用 ASR 时间戳对齐、屏幕文字取原创歌词"
+    ],
+    "candidates_per_song": "5 首 × 3 seed = 15，另对 02 号歌因初版 112 s 截断尾句追加 3 个 120 s 候选（总 18 个）",
+    "selected_seeds": {
+      "s01": 20262001,
+      "s02": 20262014,
+      "s03": 20262023,
+      "s04": 20262033,
+      "s05": 20262041
+    },
+    "song01_selection": {
+      "20262001": "111.44 s；人声 8.98–109.54 s；ASR 18 句平均字符 LCS 0.716 / 覆盖率 0.833；−14.53 LUFS / −0.51 dBTP → 选定",
+      "20262002": "120.00 s；首词 2.9 s/尾词 108.26 s，覆盖率 0.333；−12.86 LUFS / +0.12 dBTP（削波）→ 淘汰",
+      "20262003": "119.96 s；28.36 s 才起唱、尾词 105.86 s，覆盖率 0.389 → 淘汰"
+    }
+  },
+  "selection_asr_log_lines": [
+    "DUR 111.44 AVG 0.716 COV 0.833 WORDS 2.62 -> 109.54 LUFS -14.53 TP -0.51",
+    "DUR 120.0 AVG 0.518 COV 0.333 WORDS 2.9 -> 108.26 LUFS -12.86 TP 0.12",
+    "DUR 119.96 AVG 0.462 COV 0.389 WORDS 28.36 -> 105.86 LUFS -14.45 TP -0.34",
+    "DUR 112.0 AVG 0.523 COV 0.357 WORDS 3.74 -> 111.98 LUFS -14.3 TP 0.06",
+    "DUR 112.0 AVG 0.622 COV 0.714 WORDS 4.72 -> 111.88 LUFS -16.95 TP -1.96",
+    "DUR 112.0 AVG 0.693 COV 0.714 WORDS 4.84 -> 111.92 LUFS -14.26 TP 0.01",
+    "DUR 120.0 AVG 0.701 COV 0.571 WORDS 5.18 -> 117.24 LUFS -14.52 TP -0.07",
+    "DUR 120.0 AVG 0.69 COV 0.714 WORDS 4.66 -> 119.98 LUFS -18.18 TP -2.65",
+    "DUR 111.16 AVG 0.732 COV 0.786 WORDS 2.44 -> 106.78 LUFS -13.73 TP -0.0",
+    "DUR 102.16 AVG 0.637 COV 0.643 WORDS 7.9 -> 101.64 LUFS -13.98 TP -0.92",
+    "DUR 112.0 AVG 0.593 COV 0.571 WORDS 3.66 -> 94.5 LUFS -13.98 TP 0.29",
+    "DUR 109.56 AVG 0.775 COV 0.857 WORDS 3.6 -> 94.82 LUFS -14.25 TP -0.82",
+    "DUR 120.0 AVG 0.524 COV 0.278 WORDS 2.48 -> 110.9 LUFS -14.79 TP -0.85",
+    "DUR 120.0 AVG 0.512 COV 0.444 WORDS 7.86 -> 116.8 LUFS -15.3 TP -1.26",
+    "DUR 120.0 AVG 0.54 COV 0.389 WORDS 4.5 -> 119.98 LUFS -15.7 TP -1.53"
+  ]
+}

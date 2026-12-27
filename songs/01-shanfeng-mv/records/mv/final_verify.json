@@ -1,0 +1,29 @@
+{
+  "file": "<MV_PROJECT>\\成片\\山风跑过的地方_MV_1080p.mp4",
+  "size_bytes": 252892526,
+  "duration_s": 111.4583,
+  "frames": 2675,
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "video": "H.264 High yuv420p",
+  "audio": "AAC-LC 48 kHz stereo 192 kbps",
+  "integrated_lufs": -16.0,
+  "lra_lu": 6.5,
+  "true_peak_dbtp": -1.9,
+  "sha256": "10d5ca20523a0874b5c47058d5511ff08d0fab24ea369a8f79ecaec7a546a8f8",
+  "ffmpeg_probe": [
+    "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '<MV_PROJECT>\\成片\\山风跑过的地方_MV_1080p.mp4':",
+    "  Metadata:",
+    "    major_brand     : isom",
+    "    minor_version   : 512",
+    "    compatible_brands: isomiso2avc1mp41",
+    "    encoder         : Lavf63.1.102",
+    "  Duration: 00:01:51.46, start: 0.000000, bitrate: 18151 kb/s",
+    "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 17951 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+    "    Metadata:",
+    "      handler_name    : VideoHandler",
+    "      encoder         : Lavc63.1.102 libx264",
+    "  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 194 kb/s (default)"
+  ]
+}

@@ -1,0 +1,95 @@
+START s01 len 217 pid 5eddfa97-41e8-4dcb-8d99-daf5ec8b875a
+[s01 60s]
+[s01 121s]
+[s01 181s]
+[s01 241s]
+[s01 301s]
+DONE s01 success 331.3s {'filename': 's01_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 9.041666666666666, 'fps': 24.0, 'frame_count': 217}}
+START s02 len 113 pid 5394c644-b076-45b6-a7d3-5b0c03c82d21
+[s02 60s]
+[s02 120s]
+DONE s02 success 147.5s {'filename': 's02_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s03 len 113 pid 07293f52-9339-4f97-bef2-0982feeca05b
+[s03 60s]
+[s03 120s]
+DONE s03 success 147.5s {'filename': 's03_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s04 len 113 pid fffcdce6-fba0-4acc-9c4f-e4a2ccba1d0c
+[s04 60s]
+[s04 121s]
+DONE s04 success 147.6s {'filename': 's04_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s05 len 97 pid ff84b21a-ba57-48cb-a9a1-1fa42c5a173d
+[s05 60s]
+[s05 121s]
+DONE s05 success 123.6s {'filename': 's05_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.041666666666667, 'fps': 24.0, 'frame_count': 97}}
+START s06 len 129 pid 339eee23-56d6-474c-9e97-4f8f30e45ab5
+[s06 60s]
+[s06 121s]
+DONE s06 success 168.8s {'filename': 's06_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 5.375, 'fps': 24.0, 'frame_count': 129}}
+START s07 len 121 pid d848e4af-8009-44eb-952b-ec08b0516da4
+[s07 60s]
+[s07 121s]
+DONE s07 success 156.8s {'filename': 's07_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 5.041666666666667, 'fps': 24.0, 'frame_count': 121}}
+START s08 len 113 pid 9bc06dc4-f48b-4eda-b369-defabcde2863
+[s08 60s]
+[s08 121s]
+DONE s08 success 147.7s {'filename': 's08_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s09 len 97 pid 4fd93225-b12c-4729-90d5-283bbe252fc2
+[s09 60s]
+[s09 120s]
+DONE s09 success 123.3s {'filename': 's09_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.041666666666667, 'fps': 24.0, 'frame_count': 97}}
+START s10 len 129 pid 7713de25-826d-47d6-b2d8-a040fc3240f9
+[s10 60s]
+[s10 121s]
+DONE s10 success 168.8s {'filename': 's10_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 5.375, 'fps': 24.0, 'frame_count': 129}}
+START s11 len 121 pid 3c2ce150-ba02-4a30-a63d-ea97f576908e
+[s11 60s]
+[s11 121s]
+DONE s11 success 156.6s {'filename': 's11_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 5.041666666666667, 'fps': 24.0, 'frame_count': 121}}
+START s12 len 113 pid 429bfddd-358e-42ce-8d64-04e72bc1d377
+[s12 60s]
+[s12 121s]
+DONE s12 success 147.9s {'filename': 's12_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s13 len 113 pid 88a944a3-4ff7-4650-a6af-6a891870e12e
+[s13 60s]
+[s13 121s]
+DONE s13 success 147.7s {'filename': 's13_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s14 len 113 pid dfd980b4-9c70-45d7-a487-01e44498f985
+[s14 60s]
+[s14 121s]
+DONE s14 success 147.6s {'filename': 's14_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s15 len 97 pid 5898c6d9-8ae0-442b-af62-63573d7173d9
+[s15 60s]
+DONE s15 success 120.8s {'filename': 's15_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.041666666666667, 'fps': 24.0, 'frame_count': 97}}
+START s16 len 129 pid 57766166-f553-49b3-afa5-0b2ce84a858a
+[s16 60s]
+[s16 121s]
+DONE s16 success 168.7s {'filename': 's16_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 5.375, 'fps': 24.0, 'frame_count': 129}}
+START s17 len 113 pid d7d3ebd7-9089-42c1-b423-2b631462d12f
+[s17 60s]
+[s17 120s]
+DONE s17 success 147.6s {'filename': 's17_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s18 len 113 pid 122ee960-49dc-44a9-9ccf-695df6c0e3ef
+[s18 60s]
+[s18 121s]
+DONE s18 success 147.6s {'filename': 's18_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.708333333333333, 'fps': 24.0, 'frame_count': 113}}
+START s19 len 97 pid ffde1d79-adc6-4985-ba09-fa9d88aa4dad
+[s19 60s]
+DONE s19 success 120.7s {'filename': 's19_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.041666666666667, 'fps': 24.0, 'frame_count': 97}}
+START s20 len 129 pid 1b7790da-96ee-4368-b1fc-7082d56d9cef
+[s20 60s]
+[s20 121s]
+DONE s20 success 166.0s {'filename': 's20_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 5.375, 'fps': 24.0, 'frame_count': 129}}
+START s21 len 129 pid 25662e14-2daa-403d-bf42-a4d96dee9fbd
+[s21 60s]
+[s21 121s]
+DONE s21 success 168.7s {'filename': 's21_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 5.375, 'fps': 24.0, 'frame_count': 129}}
+START s22 len 105 pid 55399987-c216-4bc5-85af-2c159f75eaf2
+[s22 60s]
+[s22 120s]
+DONE s22 success 132.4s {'filename': 's22_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.375, 'fps': 24.0, 'frame_count': 105}}
+START s23 len 105 pid c2a067ef-a9bf-4aa7-9ab0-a6766fcbbdce
+[s23 60s]
+[s23 121s]
+DONE s23 success 129.5s {'filename': 's23_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 4.375, 'fps': 24.0, 'frame_count': 105}}
+START s24 len 41 pid 713659f0-f954-4188-9457-bb4a457f2e38
+DONE s24 success 54.4s {'filename': 's24_00001_.mp4', 'subfolder': 'shanfeng_mv\\shots', 'type': 'output', 'metadata': {'kind': 'video', 'width': 1920, 'height': 1088, 'duration': 1.7083333333333333, 'fps': 24.0, 'frame_count': 41}}

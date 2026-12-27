@@ -1,0 +1,107 @@
+{
+  "frames": 2675,
+  "fps": 24,
+  "size": [
+    1920,
+    1080
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "target_frames": 214
+    },
+    {
+      "id": "s02",
+      "target_frames": 110
+    },
+    {
+      "id": "s03",
+      "target_frames": 111
+    },
+    {
+      "id": "s04",
+      "target_frames": 110
+    },
+    {
+      "id": "s05",
+      "target_frames": 91
+    },
+    {
+      "id": "s06",
+      "target_frames": 124
+    },
+    {
+      "id": "s07",
+      "target_frames": 114
+    },
+    {
+      "id": "s08",
+      "target_frames": 110
+    },
+    {
+      "id": "s09",
+      "target_frames": 95
+    },
+    {
+      "id": "s10",
+      "target_frames": 126
+    },
+    {
+      "id": "s11",
+      "target_frames": 118
+    },
+    {
+      "id": "s12",
+      "target_frames": 111
+    },
+    {
+      "id": "s13",
+      "target_frames": 109
+    },
+    {
+      "id": "s14",
+      "target_frames": 112
+    },
+    {
+      "id": "s15",
+      "target_frames": 90
+    },
+    {
+      "id": "s16",
+      "target_frames": 122
+    },
+    {
+      "id": "s17",
+      "target_frames": 113
+    },
+    {
+      "id": "s18",
+      "target_frames": 112
+    },
+    {
+      "id": "s19",
+      "target_frames": 91
+    },
+    {
+      "id": "s20",
+      "target_frames": 126
+    },
+    {
+      "id": "s21",
+      "target_frames": 125
+    },
+    {
+      "id": "s22",
+      "target_frames": 102
+    },
+    {
+      "id": "s23",
+      "target_frames": 99
+    },
+    {
+      "id": "s24",
+      "target_frames": 40
+    }
+  ],
+  "elapsed_s": 34.9
+}

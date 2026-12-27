@@ -1,0 +1,132 @@
+[
+  {
+    "idx": "01",
+    "title": "山风跑过的地方",
+    "source_flac": "<FOLK_PROJECT>\\音乐\\s01_seed20262001.flac",
+    "flac": "<FOLK_PROJECT>\\成稿\\01_山风跑过的地方.flac",
+    "mp3": "<FOLK_PROJECT>\\成稿\\01_山风跑过的地方.mp3",
+    "gain_db": -1.47,
+    "before": {
+      "input_i": -14.53,
+      "input_tp": -0.51,
+      "input_lra": 6.8,
+      "input_thresh": -24.65,
+      "duration": 111.44,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "after": {
+      "input_i": -16.0,
+      "input_tp": -1.98,
+      "input_lra": 6.8,
+      "input_thresh": -26.12,
+      "duration": 111.44,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "flac_mb": 10.33,
+    "mp3_mb": 4.47
+  },
+  {
+    "idx": "02",
+    "title": "溪水带我去远方",
+    "source_flac": "<FOLK_PROJECT>\\音乐\\s02_seed20262014.flac",
+    "flac": "<FOLK_PROJECT>\\成稿\\02_溪水带我去远方.flac",
+    "mp3": "<FOLK_PROJECT>\\成稿\\02_溪水带我去远方.mp3",
+    "gain_db": -0.94,
+    "before": {
+      "input_i": -15.47,
+      "input_tp": -0.56,
+      "input_lra": 4.8,
+      "input_thresh": -25.59,
+      "duration": 120.0,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "after": {
+      "input_i": -16.41,
+      "input_tp": -1.5,
+      "input_lra": 4.8,
+      "input_thresh": -26.53,
+      "duration": 120.0,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "flac_mb": 9.28,
+    "mp3_mb": 4.81
+  },
+  {
+    "idx": "03",
+    "title": "松林里的晚风",
+    "source_flac": "<FOLK_PROJECT>\\音乐\\s03_seed20262023.flac",
+    "flac": "<FOLK_PROJECT>\\成稿\\03_松林里的晚风.flac",
+    "mp3": "<FOLK_PROJECT>\\成稿\\03_松林里的晚风.mp3",
+    "gain_db": -2.27,
+    "before": {
+      "input_i": -13.73,
+      "input_tp": -0.0,
+      "input_lra": 10.7,
+      "input_thresh": -24.42,
+      "duration": 111.16,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "after": {
+      "input_i": -16.01,
+      "input_tp": -2.27,
+      "input_lra": 10.7,
+      "input_thresh": -26.69,
+      "duration": 111.16,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "flac_mb": 9.28,
+    "mp3_mb": 4.45
+  },
+  {
+    "idx": "04",
+    "title": "云在草坡上散步",
+    "source_flac": "<FOLK_PROJECT>\\音乐\\s04_seed20262033.flac",
+    "flac": "<FOLK_PROJECT>\\成稿\\04_云在草坡上散步.flac",
+    "mp3": "<FOLK_PROJECT>\\成稿\\04_云在草坡上散步.mp3",
+    "gain_db": -1.75,
+    "before": {
+      "input_i": -14.25,
+      "input_tp": -0.82,
+      "input_lra": 2.9,
+      "input_thresh": -24.31,
+      "duration": 109.56,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "after": {
+      "input_i": -16.0,
+      "input_tp": -2.57,
+      "input_lra": 3.0,
+      "input_thresh": -26.06,
+      "duration": 109.56,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "flac_mb": 9.33,
+    "mp3_mb": 4.39
+  },
+  {
+    "idx": "05",
+    "title": "露水打湿的清晨",
+    "source_flac": "<FOLK_PROJECT>\\音乐\\s05_seed20262041.flac",
+    "flac": "<FOLK_PROJECT>\\成稿\\05_露水打湿的清晨.flac",
+    "mp3": "<FOLK_PROJECT>\\成稿\\05_露水打湿的清晨.mp3",
+    "gain_db": -1.21,
+    "before": {
+      "input_i": -14.79,
+      "input_tp": -0.85,
+      "input_lra": 6.9,
+      "input_thresh": -24.87,
+      "duration": 120.0,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "after": {
+      "input_i": -16.0,
+      "input_tp": -2.06,
+      "input_lra": 6.9,
+      "input_thresh": -26.08,
+      "duration": 120.0,
+      "fmt": "flac 48000Hz stereo s16"
+    },
+    "flac_mb": 10.37,
+    "mp3_mb": 4.81
+  }
+]

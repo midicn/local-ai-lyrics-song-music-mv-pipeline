@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="820" viewBox="0 0 1640 820">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1a13"/><stop offset="0.55" stop-color="#10231a"/><stop offset="1" stop-color="#18301f"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffe7ae"/><stop offset="1" stop-color="#ffb85a"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7fe0c0"/><stop offset="1" stop-color="#4fb7c9"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd27a"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#7fe0c0"/>
+  </marker>
+</defs>
+<rect width="1640" height="820" fill="url(#bg)"/>
+<text x="60" y="66" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="36" font-weight="800" fill="#fff8e8">LTX-2.5 两阶段图生视频 · 单镜工作流（ComfyUI API）</text>
+<text x="60" y="100" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="18" fill="#b9d5c3">960×544 基座 8 步 → LTXVLatentUpsampler ×2 → 1920×1088 精修 3 步 → Tiled VAE → 1920×1088 MP4（裁 4 px 上下后 1920×1080）</text>
+<rect x="60" y="140" width="320" height="545" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<text x="80" y="173" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="20" font-weight="700" fill="#fff8e8">输入</text>
+<text x="80" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">① 首帧图像</text>
+<text x="80" y="228" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">关键帧 sXX.png（1920×1088）</text>
+<text x="80" y="251.5" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#b9d5c3">LoadImage → shanfeng_kf_sXX.png</text>
+<text x="80" y="273.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4"></text>
+<text x="80" y="281.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">② 文本提示（LTXV）</text>
+<text x="80" y="307.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">STYLE + motion + Audio 后缀</text>
+<text x="80" y="331.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">负向：排除人物/文字/跳切/抖动</text>
+<text x="80" y="354.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14" font-weight="400" fill="#b9d5c3">Gemma 4 12B int8 文本编码器</text>
+<text x="80" y="377.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4"></text>
+<text x="80" y="385.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">③ 种子</text>
+<text x="80" y="411.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">基座 seed = 202618300 + 镜号×7</text>
+<text x="80" y="435.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">精修 seed = 基座 seed + 1</text>
+<text x="80" y="458.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4"></text>
+<text x="80" y="466.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">④ 生成长度</text>
+<text x="80" y="492.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">length = gen_len = 8n + 1 帧</text>
+<text x="80" y="516.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">必须 ≥ 时间轴取用帧 target_frames</text>
+<rect x="430" y="140" width="545" height="250" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<text x="450" y="173" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="20" font-weight="700" fill="#fff8e8">阶段 A · 基座采样（8 步）</text>
+<text x="450" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="600" fill="#dfeee4">LTXVImgToVideo：宽 960 × 高 544 · 24 fps · strength 1.0</text>
+<text x="450" y="225.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">LTXVEmptyLatentAudio → LTXVConcatAVLatent（音视频联合潜变量）</text>
+<text x="450" y="249.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">采样器：euler_ancestral · LTXVDualCFGGuider（video/audio cfg 1.0）</text>
+<text x="450" y="272.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="600" fill="#ffd27a">ManualSigmas（9 个值 = 8 步）：</text>
+<text x="450" y="296.0" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13.5" font-weight="400" fill="#dfeee4">1.0, 0.99375, 0.9875, 0.98125, 0.975,</text>
+<text x="450" y="318.5" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13.5" font-weight="400" fill="#dfeee4">0.909375, 0.725, 0.421875, 0.0</text>
+<text x="450" y="341.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14" font-weight="400" fill="#b9d5c3">输出：video latent + audio latent</text>
+<rect x="430" y="422" width="545" height="120" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<text x="450" y="455" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="20" font-weight="700" fill="#fff8e8">潜空间放大 ×2</text>
+<text x="450" y="484" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14" font-weight="400" fill="#dfeee4">LatentUpscaleModelLoader：ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0</text>
+<text x="450" y="507" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">LTXVLatentUpsampler(samples, upscale_model, vae)</text>
+<text x="450" y="530.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="600" fill="#ffd27a">960×544 → 1920×1088（audio latent 保持不变）</text>
+<rect x="430" y="574" width="545" height="218" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<text x="450" y="607" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="20" font-weight="700" fill="#fff8e8">阶段 B · 精修采样（3 步）+ 解码</text>
+<text x="450" y="636" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="13.5" font-weight="400" fill="#dfeee4">ManualSigmas（4 个值 = 3 步）：0.85, 0.7250, 0.4219, 0.0</text>
+<text x="450" y="658.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">euler_ancestral · noise_seed = 基座 seed + 1</text>
+<text x="450" y="682.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">VAEDecodeTiled（tile 512 / overlap 64 / temporal 64 / overlap 16）</text>
+<text x="450" y="705.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">LTXVAudioVAEDecode → CreateVideo(fps 24) → SaveVideo</text>
+<text x="450" y="729.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="600" fill="#ffd27a">输出：1920×1088 MP4（自带环境音，成片中弃用）</text>
+<rect x="1020" y="140" width="560" height="652" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<text x="1040" y="173" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="21" font-weight="700" fill="#fff8e8">实测与注意点</text>
+<text x="1040" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">单镜耗时（随帧数 41–217 帧变化）</text>
+<text x="1040" y="228" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">最小 s24：41 帧 → 54.4 s（1.33 s/帧）</text>
+<text x="1040" y="251.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">典型 s02：113 帧 → 147.5 s（1.31 s/帧）</text>
+<text x="1040" y="275.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">最大 s01：217 帧 → 331.3 s（1.53 s/帧）</text>
+<text x="1040" y="298.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">24 镜合计：3619.1 s ≈ 60.3 min，平均 1.31 s/帧</text>
+<text x="1040" y="322.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4"></text>
+<text x="1040" y="332.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">为什么分两阶段？</text>
+<text x="1040" y="358.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">• 先在 960×544 用 8 步把运动和构图定下来</text>
+<text x="1040" y="381.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">• 潜空间 ×2 放大后用 3 步精修高分辨率细节</text>
+<text x="1040" y="405.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">• 24 GB 显存稳定；4K 测试中同样两阶段比直出 4K 快 42%</text>
+<text x="1040" y="428.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4"></text>
+<text x="1040" y="438.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">成片如何使用</text>
+<text x="1040" y="464.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">• 1920×1088 → 上下各裁 4 px → 1920×1080</text>
+<text x="1040" y="488.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">• 按 target_frames 精确截帧（24 段合计 2675 帧）</text>
+<text x="1040" y="511.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">• LTX 原生环境音不使用；成片音轨为 YuE2 母带歌曲</text>
+<text x="1040" y="535.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4"></text>
+<text x="1040" y="545.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" font-weight="700" fill="#ffd27a">显存与并发</text>
+<text x="1040" y="571.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">RTX 5090 Laptop 24 GB 单卡串行；同一时刻只跑一个重任务；</text>
+<text x="1040" y="594.5" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="14.5" font-weight="400" fill="#dfeee4">生成期间不并行运行超分/其它 GPU 任务（会 OOM）。</text>
+<line x1="384" y1="265" x2="424" y2="265" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="702" y1="394" x2="702" y2="417" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="702" y1="546" x2="702" y2="569" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="980" y1="300" x2="1015" y2="300" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M 980 640 L 1000 640 L 1000 170 L 1015 170" fill="none" stroke="#7fe0c0" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#arrow-teal)"/>
+</svg>

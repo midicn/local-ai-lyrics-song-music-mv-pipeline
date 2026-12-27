@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="930" viewBox="0 0 1640 930">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1a13"/><stop offset="0.55" stop-color="#10231a"/><stop offset="1" stop-color="#18301f"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffe7ae"/><stop offset="1" stop-color="#ffb85a"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7fe0c0"/><stop offset="1" stop-color="#4fb7c9"/>
+  </linearGradient>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd27a"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#7fe0c0"/>
+  </marker>
+</defs>
+<rect width="1640" height="930" fill="url(#bg)"/>
+<path d="M0 820 Q 220 700 430 800 T 900 790 T 1360 800 T 1640 760 L1640 930 L0 930 Z" fill="#0d2118" opacity="0.9"/>
+<text x="60" y="74" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="40" font-weight="800" fill="#fff8e8">《山风跑过的地方》· 全本地模型 MV 流水线</text>
+<text x="60" y="110" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="19" fill="#b9d5c3">0 → 111.46 秒 ｜ 24 个纯风景镜头 ｜ 1920×1080 · 24 fps ｜ 全流程离线，无任何在线模型 / API</text>
+<rect x="60" y="150" width="480" height="236" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<circle cx="84" cy="174" r="15" fill="#ffd27a"/>
+<text x="84" y="180" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#14291f">1</text>
+<text x="108" y="183" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="21" font-weight="700" fill="#fff8e8">歌词 + 曲式设计</text>
+<text x="80" y="212" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="16" font-weight="600" fill="#dfeee4">原创 18 句歌词（主歌 4 + 副歌 4 ×2 + 尾段 2）</text>
+<text x="80" y="237" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">Verse1(4) + Chorus(4) + Verse2(4)</text>
+<text x="80" y="261" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">+ Chorus(4) + Outro(2)；104 BPM / C 大调</text>
+<text x="80" y="285" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#b9d5c3">题材：清晨→溪水→松林→野花→草坡→晚霞</text>
+<text x="80" y="309" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">产出：18 句歌词 + 风格提示 prompt + 5 首备选</text>
+<rect x="580" y="150" width="480" height="236" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<circle cx="604" cy="174" r="15" fill="#ffd27a"/>
+<text x="604" y="180" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#14291f">2</text>
+<text x="628" y="183" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="21" font-weight="700" fill="#fff8e8">YuE2-3B INT8 · 本地生成歌曲</text>
+<text x="600" y="212" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">ComfyUI 内置 YuE2GenerateABC → YuE2GenerateMusic</text>
+<text x="600" y="236" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">full 模式 · 32 步 dpm_2 / sgm_uniform · cfg 1.0</text>
+<text x="600" y="260" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">3 个 seed → ASR 逐句核对 → 选 1 个</text>
+<text x="600" y="284" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#ffd27a">成稿：111.44 s FLAC + 母带 −16 LUFS / −1.98 dBTP</text>
+<text x="600" y="308" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#b9d5c3">实测：单次推理 36.1 s（seed 20262001）</text>
+<rect x="1100" y="150" width="480" height="236" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<circle cx="1124" cy="174" r="15" fill="#ffd27a"/>
+<text x="1124" y="180" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#14291f">3</text>
+<text x="1148" y="183" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="21" font-weight="700" fill="#fff8e8">24 镜分镜 + 提示词</text>
+<text x="1120" y="212" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="16" font-weight="600" fill="#dfeee4">按 18 句歌词与间奏切 24 镜（每镜 1.7–8.9 s）</text>
+<text x="1120" y="237" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">每镜写两段：scene（静态画面）+ motion（运动）</text>
+<text x="1120" y="261" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">镜头帧数 target_frames → 向上取 8n+1 = gen_len</text>
+<text x="1120" y="285" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#ffd27a">24 镜合计 2675 帧 = 111.458 s（24 fps）</text>
+<text x="1120" y="309" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">全片纯风景、无人物，素材来自 shots_data.py</text>
+<line x1="544" y1="268.0" x2="574" y2="268.0" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="1064" y1="268.0" x2="1094" y2="268.0" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<path d="M 1340.0 386 L 1340.0 448 L 300.0 448 L 300.0 512" fill="none" stroke="#ffd27a" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="850.0" y="438" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" fill="#ffd27a">同一套 24 镜数据（shots_data.py / data/shotlist.json）驱动关键帧、镜头与字幕时间轴</text>
+<rect x="60" y="520" width="480" height="258" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<circle cx="84" cy="544" r="15" fill="#ffd27a"/>
+<text x="84" y="550" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#14291f">4</text>
+<text x="108" y="553" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="21" font-weight="700" fill="#fff8e8">Qwen-Image 2.1 Base · 24 张关键帧</text>
+<text x="80" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">INT8 + Qwen3-VL 8B 文本编码 + VAE BF16</text>
+<text x="80" y="606" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">1920×1088 · 25 步 · euler / simple · cfg 1.0</text>
+<text x="80" y="630" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">纯文本条件 images={} · 无参考图 · 无人物</text>
+<text x="80" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#b9d5c3">每张：scene + 统一 STYLE；NEG 排除人物/文字</text>
+<text x="80" y="678" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="700" fill="#ffd27a">实测：800.5 s ≈ 13.3 min（32.1–36.4 s/张）</text>
+<text x="80" y="702" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">seed = 202618200 + (镜号 − 1)</text>
+<rect x="580" y="520" width="480" height="258" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<circle cx="604" cy="544" r="15" fill="#ffd27a"/>
+<text x="604" y="550" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#14291f">5</text>
+<text x="628" y="553" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="21" font-weight="700" fill="#fff8e8">LTX-2.5 22B NVFP4 · 24 段镜头</text>
+<text x="600" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">distilled NVFP4 + Gemma 4 12B int8 文本编码</text>
+<text x="600" y="606" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">首帧 = sXX.png → 960×544 8 步基座</text>
+<text x="600" y="630" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">→ 潜空间 ×2 放大 → 1920×1088 3 步精修</text>
+<text x="600" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#b9d5c3">VAEDecodeTiled 512/64/64/16 · 24 fps · 8n+1 帧</text>
+<text x="600" y="678" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="700" fill="#ffd27a">实测：3619.1 s ≈ 60.3 min（1.31 s/帧）</text>
+<text x="600" y="702" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">seed = 202618300 + 镜号×7（精修 seed+1）</text>
+<rect x="1100" y="520" width="480" height="258" rx="16" fill="#193428" stroke="#3f6a53" stroke-width="1.5"/>
+<circle cx="1124" cy="544" r="15" fill="#ffd27a"/>
+<text x="1124" y="550" text-anchor="middle" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#14291f">6</text>
+<text x="1148" y="553" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="21" font-weight="700" fill="#fff8e8">ffmpeg + Python/PIL · 合成成片</text>
+<text x="1120" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">裁切 1920×1088 → 1920×1080，按 target_frames 截帧</text>
+<text x="1120" y="606" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">24 段无损拼接 base_timeline.mp4（2675 帧）</text>
+<text x="1120" y="630" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">overlay_engine.py 逐帧渲染：片头 / 逐字歌词 / 图标 / 粒子 / 片尾</text>
+<text x="1120" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#b9d5c3">alpha_composite → libx264 slow CRF 15 + AAC 192k</text>
+<text x="1120" y="678" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="700" fill="#ffd27a">实测：裁切拼接 34.9 s；逐帧合成编码 243.1 s ≈ 4.05 min</text>
+<text x="1120" y="702" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="15" font-weight="400" fill="#dfeee4">淡入 0.70 s / 淡出 0.46 s → 成品 111.46 s</text>
+<line x1="544" y1="649.0" x2="574" y2="649.0" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<line x1="1064" y1="649.0" x2="1094" y2="649.0" stroke="#ffd27a" stroke-width="3"  marker-end="url(#arrow)"/>
+<rect x="60" y="812" width="1520" height="72" rx="16" fill="#0e2018" stroke="#2f5641" stroke-width="1.5"/>
+<text x="86" y="844" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="18" fill="#fff8e8" font-weight="700">硬件 / 软件：RTX 5090 Laptop 24 GB · 32 GB RAM · ComfyUI 0.49.1 · Python 3.13 · ffmpeg 9.0.2 · Pillow 13 · NumPy 2.5</text>
+<text x="86" y="871" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, Source Han Sans SC, sans-serif" font-size="17" fill="#b9d5c3">MV 画面生成与合成实测合计 ≈ 4698 s ≈ 78.3 min ｜ 另有歌曲生成 36.1 s 与 5 首 18 个候选筛选（另计）；质检、提示词撰写、脚本开发不计在内</text>
+</svg>

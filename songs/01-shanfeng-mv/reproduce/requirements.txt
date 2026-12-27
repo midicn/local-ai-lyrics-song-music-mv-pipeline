@@ -1,0 +1,6 @@
+# Core scripts only need Pillow + NumPy; step 02 (ASR QA) additionally needs faster-whisper.
+# Tested with Python 3.13.14 on Windows, ComfyUI 0.49.1, ffmpeg 9.0.2 (imageio-ffmpeg).
+Pillow>=10.0
+numpy>=1.26
+# Optional (step 02 only). Downloads the "small" Whisper model on first run unless ASR_MODEL_ROOT is pre-populated.
+faster-whisper>=1.0

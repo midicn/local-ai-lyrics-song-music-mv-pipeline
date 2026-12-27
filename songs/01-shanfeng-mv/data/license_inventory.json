@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "project": "local-ai-lyrics-song-music-mv-pipeline",
+  "checked_at": "2026-12-27",
+  "scope": "《山风跑过的地方》实际使用的权重/工具/字体 + 2026-12-16 选型池模型；仅作许可登记，不构成法律意见，以官方最新 LICENSE 为准。",
+  "status_legend": {
+    "free_commercial": "完全免费商用（零门槛：无营收上限/地区排除/界面署名/注册）",
+    "conditional": "有条件免费商用（需满足营收、地区、界面标注、注册、AI披露等条件之一）",
+    "noncommercial": "仅非商用/研究评估，商用须另行取得书面许可",
+    "unverified": "未核对/不适用"
+  },
+  "production_weights": [
+    {
+      "file": "yue2_3b_int8_convrot.safetensors",
+      "role": "歌曲+人声+ABC（3 候选）",
+      "upstream": "m-a-p/YuE2-3B (INT8 repack)",
+      "license": "CC BY-NC 4.0 + Individual Creator Permission (2026-09-16)",
+      "license_version": "MODEL_LICENSE 2026-09-16; code Apache-2.0",
+      "status": "conditional",
+      "conditions": "权重 CC BY-NC 4.0。个人创作者以个人身份可发布/分发/出售/授权/变现生成输出（含客户交付），无版税；公司或商业实体使用权重需另行取得商业许可；不得再分发/出售权重本身；署名鼓励非强制；遵守 responsible-use。",
+      "in_final": true,
+      "source": "https://github.com/multimodal-art-projection/YuE ; https://huggingface.co/m-a-p/YuE2-3B"
+    },
+    {
+      "file": "qwen_image_2.1_int8_convrot.safetensors",
+      "role": "24 张关键帧",
+      "upstream": "Qwen/Qwen-Image-2.1 Base (INT8 repack)",
+      "license": "Qwen Research License Agreement (qwen-research)",
+      "status": "noncommercial",
+      "conditions": "仅 research/evaluation 等非商业用途；商用须另行向 model-business@notice.qwencloud.com 取得商业许可；输出条款未明确授予商业权。",
+      "in_final": true,
+      "source": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+    },
+    {
+      "file": "qwen3vl_8b_int8_convrot.safetensors",
+      "role": "Qwen-Image 2.1 文本编码器",
+      "upstream": "Qwen/Qwen3-VL-8B-Instruct (INT8 repack)",
+      "license": "Apache-2.0 (upstream); repack repo license may apply",
+      "status": "free_commercial",
+      "conditions": "上游官方权重 Apache-2.0，再分发保留 LICENSE/NOTICE；本片仅作 Qwen-Image 2.1 条件编码器，不解除主模型 Research License；Comfy-Org 打包仓若另有 LICENSE 以其为准。",
+      "in_final": true,
+      "source": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
+    },
+    {
+      "file": "qwen_image_2.1_vae_bf16.safetensors",
+      "role": "Qwen 关键帧 VAE 解码",
+      "upstream": "Qwen-Image-2.1 VAE",
+      "license": "Qwen Research License Agreement",
+      "status": "noncommercial",
+      "conditions": "随 Qwen-Image-2.1 发布；与主模型一并按 Research License 处理，商用须取得许可或随图像模型一同替换。",
+      "in_final": true,
+      "source": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+    },
+    {
+      "file": "ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+      "role": "24 段图生视频",
+      "upstream": "Lightricks LTX-2.5 22B distilled (NVFP4)",
+      "license": "LTX-2.x Community License; code Apache-2.0",
+      "status": "conditional",
+      "conditions": "主体及关联方年营收 < 1000 万美元可免费商用（含输出），须守 Attachment A：公开传播提供可理解机器生成披露、不得做直接竞品、不得用于训练竞品/其他模型、不得绕过安全/水印等；>= 1000 万美元需付费商业协议；Lightricks 不主张用户输出所有权。",
+      "in_final": true,
+      "source": "https://static.lightricks.com/legal/ltx-2-open-weights-license-0.X.pdf ; https://help.ltx.io/hc/en-us/articles/37290270398610-Who-owns-the-content-I-create-with-LTX"
+    },
+    {
+      "file": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "role": "LTX-2.5 文本编码器",
+      "upstream": "Google Gemma 4 12B + LTX-2.5 projector (INT8 repack)",
+      "license": "Gemma 4 Apache-2.0; LTX-packaged projector under LTX-2.x Community License",
+      "status": "conditional",
+      "conditions": "Gemma 4 基座为 Apache-2.0；文件名含 with-proj-ltx-2.5 的投影/打包权重按 LTX-2.x 条件处理；单独用官方 Gemma 4 权重只需遵守 Apache-2.0。",
+      "in_final": true,
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+    },
+    {
+      "file": "ltx-2.5-video-vae-bf16.safetensors",
+      "role": "视频 VAE 解码",
+      "upstream": "LTX-2.5 Video VAE",
+      "license": "LTX-2.x Community License",
+      "status": "conditional",
+      "conditions": "随 LTX-2.5 发布；年产收 < 1000 万美元可免费商用并守 Attachment A，>= 1000 万美元需付费协议。",
+      "in_final": true,
+      "source": "https://static.lightricks.com/legal/ltx-2-open-weights-license-0.X.pdf"
+    },
+    {
+      "file": "ltx-2.5-audio-vae-bf16.safetensors",
+      "role": "音频 VAE（输出未采用）",
+      "upstream": "LTX-2.5 Audio VAE",
+      "license": "LTX-2.x Community License",
+      "status": "conditional",
+      "conditions": "已安装但成片没有采用 LTX 环境声；不进入成片，不产生额外输出权利。",
+      "in_final": false,
+      "source": "https://static.lightricks.com/legal/ltx-2-open-weights-license-0.X.pdf"
+    },
+    {
+      "file": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+      "role": "潜空间 x2 放大",
+      "upstream": "LTX-2.5 Latent Spatial Upscaler",
+      "license": "LTX-2.x Community License",
+      "status": "conditional",
+      "conditions": "二阶段流程（960x544 -> x2 -> 1920x1088 精修），同 LTX 条件。",
+      "in_final": true,
+      "source": "https://static.lightricks.com/legal/ltx-2-open-weights-license-0.X.pdf"
+    }
+  ],
+  "selection_models": {
+    "music": [
+      {
+        "model": "ACE-Step 1.5 XL Turbo",
+        "license": "MIT (Qwen3-1.7B planner + Qwen3-Embedding-0.6B text encoder are Apache-2.0)",
+        "status": "free_commercial",
+        "conditions": "无营收/地域/界面标注门槛；再分发代码或权重保留 MIT 及第三方声明；输出自行承担版权/相似性/平台标识责任。",
+        "tested": "30 s 器乐 + 约 60 s 人声；未做 1.5-2 分钟完整歌抽卡",
+        "source": "https://github.com/ace-step/ACE-Step-1.5"
+      },
+      {
+        "model": "YuE2-3B",
+        "license": "CC BY-NC 4.0 + Individual Creator Permission (2026-09-16); code Apache-2.0",
+        "status": "conditional",
+        "conditions": "个人创作者输出可商用变现（无版税）；公司/商业实体使用权重需商业许可；不得再分发权重本身；守 responsible-use。",
+        "tested": "本片采用；中文民谣最贴",
+        "source": "https://github.com/multimodal-art-projection/YuE"
+      },
+      {
+        "model": "MiniMax Music 3",
+        "license": "MiniMax-Music3 Community License",
+        "status": "conditional",
+        "conditions": "年总营收（含关联方）<= 2000 万美元可免费商用；超过须提前书面授权；商业界面显著显示 MiniMax-Music3；公开 AI 音乐清楚标注机器生成；托管服务需防护；不得训练其他模型。",
+        "tested": "30 s 器乐 + 60 s 人声；未做完整歌",
+        "source": "https://docs.comfy.org/tutorials/audio/minimax/minimax-music-3 ; https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+      },
+      {
+        "model": "ACE Music V1 Flash",
+        "license": "Code Apache-2.0; weights ACE Music v1 Flash Community License",
+        "status": "conditional",
+        "conditions": "过去 12 个月总营收（含关联方）< 50 万美元免费商用；超过 30 天内通知并仅 90 天过渡期；做音乐生成服务/API/应用任何营收都需另签；公开产品显示 ACE Music 并链接 acemusic.ai（单个音频文件不需要）；不得用权重/输出训练其他 AI；不得模仿真实歌手嗓音。",
+        "tested": "60 s 人声；未做完整歌",
+        "source": "https://i10x.ai/news/ace-music-v1-flash-open-source-local-music-model-license"
+      },
+      {
+        "model": "Stable Audio 3 Medium",
+        "license": "Stability AI Community License (weights); MIT (inference code); T5Gemma encoder under Gemma Terms",
+        "status": "conditional",
+        "conditions": "年营收（含关联方）< 100 万美元可免费商用；商用须向 Stability 注册；分发产品/衍生附许可副本和 attribution 文本；守 AUP；不得用输出改进其他基础生成模型；Stability 声明用户拥有输出；T5Gemma 编码器另受 Gemma Terms 约束。",
+        "tested": "只测 30 s 器乐；未测人声",
+        "source": "https://stability.ai/license/ ; https://stability.ai/explainers/how-stable-audios-training-data-licensing-works"
+      }
+    ],
+    "image": [
+      {"model": "Qwen-Image 2.1 Base", "tier": "S", "seconds_1024": 13.6, "license": "Qwen Research License Agreement", "status": "noncommercial", "conditions": "仅研究/评估等非商业；商用须另取得书面许可。本片选用。", "source": "https://huggingface.co/Qwen/Qwen-Image-2.1"},
+      {"model": "Qwen-Image 2.1 Turbo", "tier": "A+", "seconds_1024": 5.3, "license": "Qwen Research License Agreement", "status": "noncommercial", "conditions": "同 Qwen-Image 2.1 主许可。", "source": "https://huggingface.co/Qwen/Qwen-Image-2.1"},
+      {"model": "SenseNova U1.6 (8B MoT + 8-step LoRA)", "tier": "A+", "seconds_1024": 3.1, "license": "Apache-2.0", "status": "free_commercial", "conditions": "基座与 LoRA Apache-2.0；商用前确认 ComfyUI 打包组件许可；官方 92.28 分是 Lite/API 版本，不等于开源权重。", "source": "https://www.modelscope.cn/models/SenseNova/SenseNova-U1.6-8B-MoT-LoRAs"},
+      {"model": "MOSS Image (5B Base/SFT)", "tier": "A+", "seconds_1024": 18.2, "license": "Apache-2.0 (weights; third-party components retain own licenses)", "status": "free_commercial", "conditions": "权重 Apache-2.0；第三方组件保留各自许可；用 Comfy-Org 打包包前核对其 LICENSE（Qwen3.5 文本编码器 / FLUX.2 VAE 等）。", "source": "https://openmoss.ai/MOSS-Image/ ; https://www.moss.cn/models/moss-image"},
+      {"model": "Z-Image Turbo (6B)", "tier": "A/B+", "seconds_1024": 4.6, "license": "Apache-2.0", "status": "free_commercial", "conditions": "无营收/地区/界面门槛；16 GB 显存可跑。", "source": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"},
+      {"model": "FLUX.3 Klein", "tier": "A", "seconds_1024": 7.5, "license": "FLUX Kommunity License v1.0", "status": "conditional", "conditions": "个人及年营收（含关联方）< 500 万美元免费商用输出；需输出过滤/人工复核与适用法律要求的 AI 披露；不包含商用微调/分发权重；>= $5M 需购买许可；部分组件 Apache-2.0。", "source": "https://bfl.ai/blog/flux-3-image-klein/"},
+      {"model": "Krea 2 Turbo", "tier": "A", "seconds_1024": 12.1, "license": "Krea 2 Community License v1", "status": "conditional", "conditions": "公司及关联方过去 12 个月总营收 < 100 万美元免费商用（含输出）；Krea 不主张输出所有权；分发微调/衍生模型须命名 Krea 2 [Name]、附许可并约束下游；对外提供需内容过滤/人工复核；>= $1M 需 Enterprise License。", "source": "https://raw.githubusercontent.com/krea-ai/krea-2/main/docs/KREA-2-COMMUNITY-LICENSE"},
+      {"model": "MiniMax H3 Image", "tier": "A/B+", "seconds_1024": 3.1, "license": "MiniMax-H3-Image Community License", "status": "conditional", "conditions": "排除 EU/UK/韩国/美国（模型与输出）；你及关联方年化营收 > 100 万美元或向第三方提供托管服务须事先书面许可；商业界面显著显示 MiniMax-H3-Image；不得用输出训练其他模型；与 H3 视频 <= $20M 门槛不同。", "source": "https://www.nextmodel.cn/knowledges/news/30431/ ; https://cyberax.com/ai-playbook/models/minimax-h3-image"},
+      {"model": "Ideogram 4 (benchmark version)", "tier": "not recommended", "seconds_1024": 27.4, "license": "Ideogram 4 Non-Commercial", "status": "noncommercial", "conditions": "本项目记录为旧版 Ideogram 4 非商用；现代主题 3 张全被 safety filter 拦截。不要与 2026-12 新发布 Ideogram 4.6 Dev（<$1M 可商用，客户/雇主营收计入，API/托管不覆盖）混淆。", "source": "https://raw.githubusercontent.com/ideogram-oss/ideogram4/master/model_licenses/LICENSE-IDEOGRAM-4-NON-COMMERCIAL"},
+      {"model": "Fibo 2.0 Dev", "tier": "B+", "seconds_1024": 31.8, "license": "未核对", "status": "unverified", "conditions": "商用前查官方模型卡/仓库 LICENSE。", "source": ""},
+      {"model": "Ming Image 0.1 Design", "tier": "B", "seconds_1024": 7.6, "license": "未核对", "status": "unverified", "conditions": "商用前查官方模型卡/仓库 LICENSE。", "source": ""},
+      {"model": "Qwen-Image-2512 (alternate, not in 11-model test)", "tier": "untested", "seconds_1024": null, "license": "Apache-2.0", "status": "free_commercial", "conditions": "官方 model card 标注 Apache-2.0；20B；商用前补 16:9 风景实测。", "source": "https://huggingface.co/Qwen/Qwen-Image-2512"},
+      {"model": "Qwen-Image-Edit-2511 (alternate, not in 11-model test)", "tier": "untested", "seconds_1024": null, "license": "Apache-2.0", "status": "free_commercial", "conditions": "官方 model card 标注 Apache-2.0；用于编辑/改图；不要与 2.1 权重混用。", "source": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"}
+    ],
+    "video": [
+      {"model": "LTX-2.5 22B distilled NVFP4", "seconds_5s": 92.5, "license": "LTX-2.x Community License; code Apache-2.0", "status": "conditional", "conditions": "年营收（含关联方）< 1000 万美元免费商用含输出，须守 Attachment A（公开传播机器生成披露、不得做直接竞品、不得训练竞品/其他模型、不得绕过安全/水印）；>= $10M 付费商业协议；Lightricks 不主张输出所有权。本片选用。", "source": "https://static.lightricks.com/legal/ltx-2-open-weights-license-0.X.pdf"},
+      {"model": "MiniMax H3 FL2VA", "seconds_5s": 220.4, "license": "MiniMax H3 Community License", "status": "conditional", "conditions": "适用地区排除 EU/UK/韩国/美国（模型及输出不得在当地使用/分发/展示，需另行授权）；辖区内年营收 < 2000 万美元免费商用，界面标注 MiniMax H3，公开传播机器生成标识，不得训练其他模型；托管 API 另算。", "source": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3 ; https://news.sulat.com/2026/11/25/minimax-h3-family/"},
+      {"model": "MiniMax H3 FastH3 8-step", "seconds_5s": 214.3, "license": "MiniMax H3 Community License (derivative)", "status": "conditional", "conditions": "FastH3 为 H3 衍生模型，继承 H3 地域排除、营收、标注与披露条件。", "source": "https://docs.comfy.org/zh/tutorials/video/minimax/minimax-h3"},
+      {"model": "Wan2.2 I2V 14B", "seconds_5s": 111.5, "license": "Apache-2.0 (weights, code, text encoder, VAE, Lightning LoRA)", "status": "free_commercial", "conditions": "Wan-AI 不主张对生成内容拥有权利；无营收/地域/界面门槛；输出 832x480@16fps、无原生音频、脸偏软；第三方 SekoV1 LoRA 需单独核对其许可。", "source": "https://docs.comfy.org/tutorials/video/wan/wan2_2 ; https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B"},
+      {"model": "HunyuanVideo 1.5 720p I2V", "seconds_5s": null, "license": "Tencent Hunyuan Community License", "status": "conditional", "conditions": "已安装未实测；地域排除 EU/UK/韩国（含输出）；月活 > 1 亿需另行申请；不得用输出改进其他模型。", "source": "https://raw.githubusercontent.com/Tencent-Hunyuan/HunyuanVideo-1.5/main/LICENSE"}
+    ]
+  },
+  "tools": [
+    {"name": "Python", "version": "3.13.14", "role": "运行脚本", "license": "PSF-2.0", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "ComfyUI", "version": "0.49.1", "role": "01/04/05 HTTP 推理服务", "license": "GPL-3.0", "status": "conditional", "affects_output_license": false, "distributed_in_repo": false, "note": "HTTP 调用独立进程不使脚本/工作流/成片成为 GPL 衍生；修改并分发 ComfyUI 本身须履行 GPL-3.0。"},
+    {"name": "PyTorch", "version": "2.15.0+cu132", "role": "ComfyUI 后端", "license": "BSD-3-Clause", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "NVIDIA CUDA/cuDNN/cuBLAS", "version": "PyTorch cu132 wheels", "role": "GPU 运行库", "license": "NVIDIA proprietary EULA", "status": "conditional", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "Pillow", "version": "13.0.0", "role": "字幕渲染/拼图/绘图", "license": "MIT-CMU / HPND", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "NumPy", "version": "2.5.5", "role": "字幕渐变/粒子/数值", "license": "BSD-3-Clause", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "imageio-ffmpeg", "version": "0.8.2", "role": "定位/调用 ffmpeg", "license": "BSD-2-Clause (wrapper)", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false, "note": "wheel 内自带 ffmpeg 二进制另按其许可，不随仓库分发。"},
+    {"name": "FFmpeg", "version": "9.0.2-essentials_build (gyan.dev)", "role": "测量/母带/拼接/编码/派生", "license": "GPLv3 (build: --enable-gpl --enable-version3)", "status": "conditional", "affects_output_license": false, "distributed_in_repo": false, "note": "命令行输出（MP4/FLAC 等）不受 GPL 传染；分发二进制须履行 GPLv3；仓库不打包。"},
+    {"name": "faster-whisper", "version": ">=1.0", "role": "02 ASR 选稿/对齐", "license": "MIT", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "CTranslate2", "version": "with faster-whisper", "role": "ASR 推理引擎", "license": "MIT", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "Whisper small model", "version": "faster-whisper conversion", "role": "ASR 权重", "license": "MIT", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "PyAV", "version": "with faster-whisper", "role": "ASR 音频解码", "license": "BSD-3-Clause (bundled FFmpeg libs under FFmpeg license)", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "PowerShell", "version": "7.6.4", "role": "run_all.ps1", "license": "MIT", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "Git", "version": "2.56.1", "role": "版本管理", "license": "GPL-2.0", "status": "conditional", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "PyYAML", "version": "packaging check", "role": "验证 CITATION.cff", "license": "MIT", "status": "free_commercial", "affects_output_license": false, "distributed_in_repo": false},
+    {"name": "ComfyUI-LTXVideo / ComfyUI-GGUF / ComfyUI-Manager", "version": "installed, unused", "role": "本流程未使用", "license": "各自上游", "status": "unverified", "affects_output_license": false, "distributed_in_repo": false}
+  ],
+  "fonts": [
+    {"name": "simkai.ttf (KaiTi / 中易楷体)", "used_in": "歌词/标题", "license": "Windows system font; Microsoft/Zhongyi proprietary EULA; not redistributable", "status": "conditional", "distributed_in_repo": false, "note": "成片仅含渲染字形像素；商业发行建议替换 OFL 字体重渲染。"},
+    {"name": "msyh.ttc / msyhbd.ttc (Microsoft YaHei)", "used_in": "小标/署名/AI 标识/总览图标题", "license": "Microsoft proprietary; not redistributable", "status": "conditional", "distributed_in_repo": false, "note": "商业发行建议替换 OFL 字体重渲染。"},
+    {"name": "ukai.ttc (AR PL UKai)", "used_in": "Linux 楷体回退候选", "license": "Arphic Public License", "status": "conditional", "distributed_in_repo": false, "note": "允许商用；再分发/修改字体需守 APL。"},
+    {"name": "Noto Serif CJK / Noto Sans CJK", "used_in": "推荐商用替代", "license": "SIL OFL 1.1", "status": "free_commercial", "distributed_in_repo": false, "note": "可商用/嵌入；不得单独出售字体；修改版遵守 OFL/RFN。通过 SIMKAI_FONT/MSYH_FONT/MSYHBD_FONT 指定。"},
+    {"name": "LXGW WenKai (霞鹜文楷)", "used_in": "推荐楷体替代", "license": "SIL OFL 1.1", "status": "free_commercial", "distributed_in_repo": false, "note": "可商用；需自行下载安装后设环境变量。"},
+    {"name": "wqy-zenhei.ttc", "used_in": "Linux 回退候选", "license": "GPLv2 with font embedding exception", "status": "conditional", "distributed_in_repo": false, "note": "可商用/嵌入；再分发字体需守 GPL，不如 OFL 简洁。"},
+    {"name": "PingFang.ttc / Songti.ttc", "used_in": "macOS 回退候选", "license": "Apple proprietary system fonts", "status": "conditional", "distributed_in_repo": false, "note": "不建议商用；改用 Noto CJK / 霞鹜文楷并设环境变量。"}
+  ],
+  "content": [
+    {"part": "18 句歌词、同专辑 5 首歌词、分镜提示词、文档、SVG 图", "origin": "本项目原创", "repo_license": "CC BY-NC 4.0", "commercial_note": "创作者可对自己原创文字另行授权；仓库对外版本仅非商用。"},
+    {"part": "歌曲/人声/母带/候选 MP3/同专辑 MP3", "origin": "YuE2-3B 本地生成 + 本项目母带", "repo_license": "CC BY-NC 4.0", "commercial_note": "个人创作者可依 YuE2 Individual Creator Permission 变现输出；公司需 YuE2 商业许可或换模型；仓库版本仍按 NC 发布。"},
+    {"part": "24 张关键帧 PNG/JPG 与关键帧 QA 总览", "origin": "Qwen-Image 2.1 Base + Qwen3-VL 8B + Qwen VAE", "repo_license": "CC BY-NC 4.0", "commercial_note": "Qwen Research License 仅非商用；商用须换 Apache-2.0 图像模型或取得 Qwen 商业许可。"},
+    {"part": "24 段镜头/base_timeline/成片/720p 预览/GIF/封面/抽帧条", "origin": "LTX-2.5 22B + Gemma 4 12B + VAEs + upscaler + FFmpeg/Pillow 合成", "repo_license": "CC BY-NC 4.0", "commercial_note": "LTX 年营收 < $10M 且守条件可商用输出；仓库版本因含 Qwen 关键帧与自身 CC BY-NC 4.0 不能直接商用。"},
+    {"part": "字幕/图标/粒子/片头片尾", "origin": "overlay_engine.py (MIT) + Pillow + Windows 字体渲染", "repo_license": "CC BY-NC 4.0", "commercial_note": "代码 MIT 可商用；商业版换 OFL 字体重渲染；字体文件不随仓库分发。"},
+    {"part": "外部图库/音乐/音效/真人肖像/图标库", "origin": "未使用", "repo_license": "N/A", "commercial_note": "无第三方素材；AI 生成标识已嵌入成片。"}
+  ]
+}
