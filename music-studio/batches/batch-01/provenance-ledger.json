@@ -1,0 +1,3791 @@
+{
+  "schema": "music-studio-provenance-ledger/v1",
+  "batch": "batch-01",
+  "generated_at": "2026-12-31T17:12:12+08:00",
+  "scope": "batch-01 全链路生成记录：主题输入 → 模型/权重 → prompt/workflow/参数 → 输出 → QA/ASR → 评审/首选 → MV → 发布包",
+  "policy": {
+    "motto": "模型许可允许免费商用（附条件，非全部 OSI 开源）+ 建议标注 AI 生成 + 不保证独占版权 + 不承诺零法律风险",
+    "pending_review": "不进入公开下载包、不进入公开 MV、不可在工作台导出；batch-01 共 11 首（10 首 ACE Music 许可挂起 + 4-01 ACE-Step 内容/法律挂起）",
+    "ai_disclosure": "station 工作台与下载包统一标注 AI 生成"
+  },
+  "counts": {
+    "themes": 10,
+    "tracks": 36,
+    "qa_pass": 36,
+    "open": 25,
+    "pending_review": 11,
+    "vocal_tracks": 12,
+    "lyric_gate_pass": 7,
+    "mv_pass": 10,
+    "shots": 115,
+    "workflows": 230
+  },
+  "license_matrix": {
+    "audio": [
+      {
+        "id": "ace-step-1-5-xl-turbo",
+        "name": "ACE-Step 1.5 XL Turbo",
+        "license": {
+          "name": "MIT License",
+          "short": "MIT",
+          "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo",
+          "hf_license_tag": "mit",
+          "snapshot_files": [
+            "ace-step-1-5-xl-turbo_ACE-Step-1.5-xl-turbo_README.md",
+            "ace-step-1-5-xl-turbo_ACE-Step-1.5_README.md"
+          ],
+          "commercial_use": "allowed_unconditional",
+          "conditions": [
+            "保留 MIT 版权与许可声明（分发权重/衍生品时）",
+            "建议标注 AI 生成；不保证独占版权"
+          ],
+          "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+          "revenue_threshold": null,
+          "service_clause": "无服务化限制（MIT）",
+          "snapshots": [
+            {
+              "file": "licenses/ace-step-1-5-xl-turbo_ACE-Step-1.5-xl-turbo_README.md",
+              "bytes": 4106,
+              "sha256": "9cd512227aa80bc7572d09c318d5e3acc584bad1a7b5230ea03fa07220dbb6db"
+            },
+            {
+              "file": "licenses/ace-step-1-5-xl-turbo_ACE-Step-1.5_README.md",
+              "bytes": 5496,
+              "sha256": "69d69b89e313706b93b420b13aa6232259b207a1cd19b0b70358d166e8e451a0"
+            }
+          ],
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "minimax-music-3",
+        "name": "MiniMax Music 3",
+        "license": {
+          "name": "MiniMax-Music3 Community License",
+          "short": "MiniMax-Music3 Community",
+          "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3",
+          "hf_license_tag": "other (minimax-music3-community)",
+          "snapshot_files": [
+            "minimax-music-3_MiniMax-Music3_LICENSE.txt",
+            "minimax-music-3_MiniMax-Music3_README.md"
+          ],
+          "commercial_use": "allowed_with_conditions",
+          "conditions": [
+            "商用须在产品/服务界面显著展示 “MiniMax-Music3”（LICENSE §3.1）",
+            "你及关联方年度总收入超过 2000 万美元须事先取得 MiniMax 书面授权（api@minimax.io，§3.2）",
+            "向第三方提供可生成输出的产品或托管服务，须部署并维护防止违规使用的技术与管理保障措施（§4）",
+            "保留版权与许可声明；遵守 Exhibit A 可接受使用政策；不得侵犯第三方知识产权",
+            "建议标注 AI 生成；不保证独占版权"
+          ],
+          "attribution": "界面显著展示 “MiniMax-Music3”",
+          "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+          "service_clause": "允许托管/服务化，但须满足 §4 安全保障；年收入 > 2000 万美元另行授权",
+          "upstream": "文本编码器基于 Qwen3-8B（Apache-2.0）；DiT 改自 Stable Audio tools（MIT）；VAE 改自 DAC（MIT）",
+          "snapshots": [
+            {
+              "file": "licenses/minimax-music-3_MiniMax-Music3_LICENSE.txt",
+              "bytes": 7373,
+              "sha256": "b21d12df2adae59dad3fcf80c1d81492654c662342f497d9a9770198c9317e58"
+            },
+            {
+              "file": "licenses/minimax-music-3_MiniMax-Music3_README.md",
+              "bytes": 11697,
+              "sha256": "dc5ff8e4b5b2bc61192fa40ae38a5256ae80090685037c7de860fa36dc6a3046"
+            }
+          ],
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "ace-music-v1-flash",
+        "name": "ACE Music V1 Flash INT8",
+        "license": {
+          "name": "ACE Music v1 Flash Community License Agreement",
+          "short": "ACE Music v1 Flash Community",
+          "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "hf_license_tag": "other (ace-music-v1-flash-community-license)",
+          "snapshot_files": [
+            "ace-music-v1-flash_ACE-Music-V1-Flash_LICENSE.txt",
+            "ace-music-v1-flash_ACE-Music-V1-Flash_LICENSE-APACHE-2.0.txt",
+            "ace-music-v1-flash_ACE-Music-V1-Flash_README.md"
+          ],
+          "commercial_use": "allowed_with_conditions",
+          "conditions": [
+            "商用允许，但年收入首次超过 500,000 美元须在 30 天内书面通知 support@acemusic.ai，可继续运行 90 天，之后需另行书面授权（§4.2）",
+            "以「按提示词/歌词生成音乐或音频」为主要目的对外提供服务（API/SDK/推理托管/音乐生成网站或应用）无论收入多少均需另行书面授权；例外：产品主要目的非音乐生成（游戏/视频编辑器/助手）、纯人工按单交付成品且无自助访问的制作服务、免费非营利研究演示（§4.3）",
+            "署名词：任何对他人可用的产品/服务须展示 “ACE Music” 并链接 https://acemusic.ai（GUI 界面/README/帮助信息或版本输出）；分发权重时附 NOTICE 文本（§3）",
+            "不得用输出训练/蒸馏其他 AI 模型；不得模仿真实歌手声音（Exhibit A）",
+            "建议标注 AI 生成；不保证独占版权；单个音频输出无需加署名链接（§3）"
+          ],
+          "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+          "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+          "service_clause": "音乐生成服务化需另行书面授权（whatever your revenue）；游戏/视频编辑器/助手等嵌入式用途、纯人工制作交付、免费研究演示除外",
+          "upstream": "语言模型派生自 Qwen3.5-2B-Base（Apache-2.0）；仓库代码为 Apache-2.0（与权重许可分离）",
+          "snapshots": [
+            {
+              "file": "licenses/ace-music-v1-flash_ACE-Music-V1-Flash_LICENSE.txt",
+              "bytes": 14145,
+              "sha256": "a1a67b8bb86ac2b13a203a5029acf119c79b72f6e7c8715d848d5fe1316a4f16"
+            },
+            {
+              "file": "licenses/ace-music-v1-flash_ACE-Music-V1-Flash_LICENSE-APACHE-2.0.txt",
+              "bytes": 11358,
+              "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+            },
+            {
+              "file": "licenses/ace-music-v1-flash_ACE-Music-V1-Flash_README.md",
+              "bytes": 12464,
+              "sha256": "412cf5000017ae1e731eee94428d598c454703f3c3a7c5fd73aede232f69877e"
+            }
+          ],
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "stable-audio-3-medium-base",
+        "name": "Stable Audio 3 Medium Base",
+        "license": {
+          "name": "Stability AI Community License Agreement",
+          "short": "Stability AI Community",
+          "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base",
+          "hf_license_tag": "other (stabilityai-community)",
+          "snapshot_files": [
+            "stable-audio-3-medium-base_Stable-Audio-3-medium-base_LICENSE.md",
+            "stable-audio-3-medium-base_Stable-Audio-3-medium-base_NOTICE",
+            "stable-audio-3-medium-base_Stable-Audio-3-medium-base_LICENSE_GEMMA.md",
+            "stable-audio-3-medium-base_Stable-Audio-3-medium-base_README.md"
+          ],
+          "commercial_use": "allowed_with_conditions",
+          "conditions": [
+            "研究/非商用免费；个人年/关联方合计年收入低于 100 万美元可免费商用；超过 100 万美元许可终止，须向 stability.ai/enterprise 申请企业授权（§III）",
+            "商用用途须在 https://stability.ai/community-license 注册（§III）",
+            "分发材料/衍生品/基于其的产品服务：附许可副本、NOTICE 文本、并在网站/界面/博客/文档显著展示 “Powered by Stability AI”（§III.a）",
+            "不得用模型或其输出创建/改进基础生成式 AI 模型（§III.b）",
+            "输出归你所有（在适用法律允许范围内）；须遵守 Stability AUP 与法律；建议标注 AI 生成；不保证独占版权"
+          ],
+          "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+          "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+          "service_clause": "允许商用（含托管的服务/API），须注册并在超 100 万美元年收入时取得企业授权",
+          "upstream": "文本编码器 t5gemma-b-b-ul2 适用 Gemma Terms（LICENSE_GEMMA.md）",
+          "snapshots": [
+            {
+              "file": "licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_LICENSE.md",
+              "bytes": 11852,
+              "sha256": "d6f6b1a4dce5c852bd6d7d9482d002baf0ccdb71e662250b73be9eec8764ee8d"
+            },
+            {
+              "file": "licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_NOTICE",
+              "bytes": 97,
+              "sha256": "66f856d7da72797f528fca46b7c80634ab481f917bfe020960e123d84b19f75f"
+            },
+            {
+              "file": "licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_LICENSE_GEMMA.md",
+              "bytes": 10541,
+              "sha256": "e77acc0d3163bb7534675045c584b4d04b387b529239fc4b3647da0a01ba4745"
+            },
+            {
+              "file": "licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_README.md",
+              "bytes": 5243,
+              "sha256": "18e424bf3eadb0375c64121c3dc7c6ff38de0ce7fd053b68c753ea356428bac7"
+            }
+          ],
+          "retrieved": "2026-12-29"
+        }
+      }
+    ],
+    "visual_models": [
+      {
+        "id": "z-image-turbo",
+        "name": "Z-Image Turbo（NVFP4 量化，ComfyUI 打包）",
+        "role": "demo MV 关键帧图像生成（8 steps）",
+        "upstream": "Tongyi-MAI/Z-Image-Turbo",
+        "distribution": "Comfy-Org/z_image_turbo（split_files 打包，与本地文件字节数一致）",
+        "license": {
+          "name": "Apache License 2.0",
+          "short": "Apache-2.0",
+          "osi_open_source": true,
+          "free_commercial": "允许免费商用、修改与再分发；须保留版权、许可与 NOTICE 声明（如适用）",
+          "revenue_threshold": "none",
+          "service_clause": "无服务化/营收门槛；不得使用其商标暗示背书",
+          "attribution": "成片建议标注 AI 生成；分发权重或代码时保留 Apache-2.0 许可与版权声明",
+          "conditions": [
+            "保留版权与许可声明",
+            "修改文件须显著标注修改",
+            "不得使用商标暗示背书",
+            "成片无强制署名要求，但平台建议统一标注 AI 生成"
+          ],
+          "source_url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+          "distribution_url": "https://huggingface.co/Comfy-Org/z_image_turbo",
+          "snapshot_files": [
+            {
+              "file": "models/licenses/z-image-turbo_hf_metadata.json",
+              "bytes": 5174,
+              "sha256": "f7e9a6b30dc10c4fcd4b33d7c4e69c9d7d67f755569e2ea360991a3621f70073"
+            },
+            {
+              "file": "models/licenses/z-image-turbo_README.md",
+              "bytes": 13684,
+              "sha256": "87af5e1d7933dbfe091c4048a20805541130690ee813b8039b7f396b47e64338"
+            },
+            {
+              "file": "models/licenses/comfy-org_z-image-turbo_hf_metadata.json",
+              "bytes": 3525,
+              "sha256": "d77f319af4b39d391e3829fe0b0648aedaced8877d0cdb1d71178ad6999881b8"
+            },
+            {
+              "file": "models/licenses/apache-2.0_LICENSE.txt",
+              "bytes": 11358,
+              "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+            }
+          ]
+        },
+        "weights": [
+          {
+            "rel": "diffusion_models/z_image_turbo_nvfp4.safetensors",
+            "path": "C:/comfyui-models/diffusion_models/z_image_turbo_nvfp4.safetensors",
+            "bytes": 4509509600,
+            "sha256": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8",
+            "source_repo": "Comfy-Org/z_image_turbo",
+            "sha256_verified_on": "2026-12-31"
+          },
+          {
+            "rel": "text_encoders/qwen_3_4b_fp4_mixed.safetensors",
+            "path": "C:/comfyui-models/text_encoders/qwen_3_4b_fp4_mixed.safetensors",
+            "bytes": 3479416193,
+            "sha256": "7ca32dcf07dfe7692945d80fff86e3a74cb83c6206b9b223ac6836b939bb85d6",
+            "source_repo": "Comfy-Org/z_image_turbo",
+            "sha256_verified_on": "2026-12-31"
+          },
+          {
+            "rel": "vae/ae.safetensors",
+            "path": "C:/comfyui-models/vae/ae.safetensors",
+            "bytes": 335304388,
+            "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+            "source_repo": "Comfy-Org/z_image_turbo",
+            "sha256_verified_on": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "id": "ltx-2.5-22b-distilled-nvfp4",
+        "name": "LTX-2.5 22B distilled NVFP4（two-stage image-to-video，1280×704）",
+        "role": "demo MV 图生视频（含 latent spatial upscaler；成片音轨来自 best-pick 音乐，未使用生成音频）",
+        "upstream": "Lightricks/LTX-2.5",
+        "distribution": "Lightricks/LTX-2.5（split / ComfyUI 打包，与本地文件字节数一致）",
+        "license": {
+          "name": "LTX-2.x Community License Agreement（2026-08-11；2026-11-11 修订）",
+          "short": "LTX-2.x Community",
+          "osi_open_source": false,
+          "license_category": "开放权重 + 社区许可（非 OSI 认证开源）",
+          "free_commercial": "年营收（含子公司、关联方合并计算）低于 1000 万美元的实体可免费用于商业与生产；达到或超过 1000 万美元须先取得付费商业许可",
+          "revenue_threshold": "USD 10,000,000（含关联实体合计，达到即需付费许可）",
+          "service_clause": "允许托管/远程访问，但须遵守许可及 Attachment A 使用限制；分发模型权重/衍生模型须附完整许可文本与使用限制",
+          "attribution": "成片不强制署名 LTX；不得暗示背书；须遵守适用 AI 透明度/标注/内容凭证法定义务，不得移除或绕开水印、元数据、安全措施",
+          "conditions": [
+            "年营收 ≥ 1000 万美元需付费商业许可",
+            "不得用于 Attachment A 禁止用途",
+            "遵守 AI 法规的透明度/标注义务",
+            "不得移除/绕过安全与内容凭证机制",
+            "分发权重/衍生模型须附完整许可与使用限制",
+            "输出由使用者自行负责"
+          ],
+          "source_url": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+          "distribution_url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "snapshot_files": [
+            {
+              "file": "models/licenses/ltx-2.5_LICENSE-2_x.txt",
+              "bytes": 36002,
+              "sha256": "f0a06b1bf9228b2964477f0964e83ab1fd4f0c69807350fd1914de86c2543961"
+            },
+            {
+              "file": "models/licenses/ltx-2.5_hf_metadata.json",
+              "bytes": 7239,
+              "sha256": "99700d2448cb70f7aec246a645a458cd15ff29850a70a3dceb293cc09cea8269"
+            }
+          ]
+        },
+        "weights": [
+          {
+            "rel": "diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+            "path": "C:/comfyui-models/diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+            "bytes": 18721548408,
+            "sha256": "4b94231e734c1950f8f6826cb8bd8715d94be5b3e04f8256ee060c5bc3886c30",
+            "source_repo": "Lightricks/LTX-2.5",
+            "sha256_verified_on": "2026-12-31"
+          },
+          {
+            "rel": "text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "path": "C:/comfyui-models/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "bytes": 15372969374,
+            "sha256": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+            "source_repo": "Lightricks/LTX-2.5",
+            "sha256_verified_on": "2026-12-31"
+          },
+          {
+            "rel": "vae/ltx-2.5-video-vae-bf16.safetensors",
+            "path": "C:/comfyui-models/vae/ltx-2.5-video-vae-bf16.safetensors",
+            "bytes": 1472223346,
+            "sha256": "847e14ca7f3355debca0cea4eaa24ac0fbcdf0061da054ac89ca638a869ddba3",
+            "source_repo": "Lightricks/LTX-2.5",
+            "sha256_verified_on": "2026-12-31"
+          },
+          {
+            "rel": "vae/ltx-2.5-audio-vae-bf16.safetensors",
+            "path": "C:/comfyui-models/vae/ltx-2.5-audio-vae-bf16.safetensors",
+            "bytes": 364866540,
+            "sha256": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+            "source_repo": "Lightricks/LTX-2.5",
+            "sha256_verified_on": "2026-12-31"
+          },
+          {
+            "rel": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "path": "C:/comfyui-models/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "bytes": 995778752,
+            "sha256": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+            "source_repo": "Lightricks/LTX-2.5",
+            "sha256_verified_on": "2026-12-31"
+          }
+        ]
+      }
+    ],
+    "tools_and_assets": [
+      {
+        "id": "faster-whisper-small",
+        "name": "faster-whisper-small（本地 ASR / 歌词检查）",
+        "role": "本地字幕对时与歌词完整度门禁（不随素材包分发）",
+        "license": "MIT",
+        "osi_open_source": true,
+        "source_url": "https://huggingface.co/Systran/faster-whisper-small",
+        "conditions": [
+          "保留版权与许可声明（如分发软件/模型）"
+        ],
+        "snapshot_files": [
+          {
+            "file": "models/licenses/faster-whisper-small_hf_metadata.json",
+            "bytes": 3337,
+            "sha256": "919f35c2e92fb1d1a11a19e077b0f99777c6bad092b66780222a3ee8b585a56f"
+          }
+        ]
+      },
+      {
+        "id": "ffmpeg-9.0.2",
+        "name": "FFmpeg 9.0.2-essentials_build-www.gyan.dev",
+        "role": "本地母带/转码/字幕合成 CLI 工具（不随素材包分发二进制）",
+        "license": "GPL-3.0（构建配置 --enable-gpl --enable-version3）",
+        "osi_open_source": true,
+        "source_url": "https://ffmpeg.org/legal.html",
+        "conditions": [
+          "本地工具，不随成片/记录包分发二进制；工具许可不改变成片归属"
+        ],
+        "snapshot_files": [
+          {
+            "file": "models/licenses/ffmpeg-9.0.2-version.txt",
+            "bytes": 1643,
+            "sha256": "c0fca9ae27eb1b30804e8198ef2dd745be60d38d3d9816338208564943e3a132"
+          }
+        ]
+      },
+      {
+        "id": "noto-serif-sc",
+        "name": "Noto Serif SC（可变字体）",
+        "role": "MV 字幕字体（仅渲染进画面；仓库保留字体及 OFL 原文）",
+        "license": "SIL Open Font License 1.1",
+        "osi_open_source": true,
+        "source_url": "https://github.com/google/fonts/tree/main/ofl/notoserifsc",
+        "conditions": [
+          "随仓库分发字体须附 OFL 原文",
+          "不得单独出售字体"
+        ],
+        "snapshot_files": [
+          {
+            "file": "core/fonts/OFL-NotoSerifSC.txt",
+            "bytes": 4350,
+            "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+          }
+        ]
+      },
+      {
+        "id": "noto-sans-sc",
+        "name": "Noto Sans SC（可变字体）",
+        "role": "MV 字幕字体（仅渲染进画面；仓库保留字体及 OFL 原文）",
+        "license": "SIL Open Font License 1.1",
+        "osi_open_source": true,
+        "source_url": "https://github.com/google/fonts/tree/main/ofl/notosanssc",
+        "conditions": [
+          "随仓库分发字体须附 OFL 原文",
+          "不得单独出售字体"
+        ],
+        "snapshot_files": [
+          {
+            "file": "core/fonts/OFL-NotoSansSC.txt",
+            "bytes": 4388,
+            "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+          }
+        ]
+      },
+      {
+        "id": "mp4-muxer-5.2.2",
+        "name": "mp4-muxer 5.2.2",
+        "role": "在线工作台浏览器端 MP4 封装（仅工作台使用）",
+        "license": "MIT",
+        "osi_open_source": true,
+        "source_url": "https://github.com/Vanilagy/mp4-muxer",
+        "conditions": [
+          "保留版权与 MIT 许可声明"
+        ],
+        "snapshot_files": [
+          {
+            "file": "workbench/src/vendor/mp4-muxer.LICENSE.txt",
+            "bytes": 1065,
+            "sha256": "75c54aae7ef6ad652f684f9dd3b71e4dcef86ccebd88cf441ceed7f5eec037c5"
+          }
+        ]
+      }
+    ],
+    "excluded_models": [
+      {
+        "name": "Qwen-Image 2.1 (Research)",
+        "reason": "仅限研究用途，不得用于新 MV；batch-01 未使用"
+      },
+      {
+        "name": "YuE 系列",
+        "reason": "仅限个人非商业使用，未进入公开商用主轴；batch-01 未使用"
+      },
+      {
+        "name": "Windows 系统字体",
+        "reason": "不用于新 MV 字幕；已改用 Noto Serif/Sans SC（OFL-1.1）"
+      }
+    ]
+  },
+  "themes": [
+    {
+      "theme_id": "1-01",
+      "title": "甜系流行情歌·夏夜告白",
+      "category_slug": "01-mandarin-pop",
+      "vocal": true,
+      "seed": 2026122901,
+      "bpm": 96,
+      "keyscale": "G major",
+      "duration_requested_s": 150.0,
+      "lyric_origin_assertion": "原创歌词，未使用现成歌曲/歌手名/版权旋律",
+      "lyrics_file": {
+        "path": "themes/01-mandarin-pop/1-01/lyrics/lyrics.txt",
+        "bytes": 1152,
+        "sha256": "01c87252d64d37325fe91db933871af21be236ba0ea30b16af8c095f9664cdcb"
+      },
+      "review": {
+        "compare": {
+          "path": "themes/01-mandarin-pop/1-01/review/compare.json",
+          "bytes": 10174,
+          "sha256": "6808bedb1d2e58878e4e4272e0c2a72dd510c394208af09cd2be89d34750689a"
+        },
+        "best_pick": {
+          "path": "themes/01-mandarin-pop/1-01/review/best-pick.json",
+          "bytes": 5157,
+          "sha256": "2a00124b07847edd7400ea11a3c0cecc9c1dc7b28513d3bbdb6d2122dfe7f4ef"
+        },
+        "lyric_check": {
+          "path": "themes/01-mandarin-pop/1-01/review/lyric-check.json",
+          "bytes": 21413,
+          "sha256": "a6dd40030552162571d352dc6ac47a10d7ff7bce55bfa1fa5e4c95481f8efd8d"
+        },
+        "best_model": "minimax-music-3",
+        "public_best_model": "minimax-music-3"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/01-mandarin-pop/1-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 7782,
+            "sha256": "d4740819e919b57bb37bebea454ac9b0da80997ef0ca9410ff5b63504e746752"
+          },
+          "workflow": {
+            "path": "themes/01-mandarin-pop/1-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 4775,
+            "sha256": "1659d58bd86083b8e8f2a329227bfeeba5cf8bec6abb371c4cdcc5a428dc3022"
+          },
+          "prompt": {
+            "path": "themes/01-mandarin-pop/1-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 1333,
+            "sha256": "f927bae76401b7e8cb2a5ece47d61b5bd3d982876e001eb7cdbceb69ad0803cd"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122901,
+          "bpm": 96,
+          "keyscale": "G major",
+          "duration_requested": 150.0,
+          "duration_actual": 150.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "c847549b-ba67-4289-a9b9-9382ba2a8455",
+          "created": "2026-12-30T12:40:00+08:00",
+          "elapsed_s": 27.08,
+          "qa_status": "pass",
+          "lyric_gate_pass": false,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 16923797,
+              "sha256": "34a546ad42989c2b21eefc3f66eb3446dea7d7329fd28172c4ddeeea17d0b822"
+            },
+            "master.wav": {
+              "bytes": 43200138,
+              "sha256": "ce9b72ea997884da857bafb6a4d3a7552a8700b9ad4a43bedfabcc9d6cebfbc3"
+            },
+            "music_320k.mp3": {
+              "bytes": 6001964,
+              "sha256": "5dc6b1cdba6f7818366a53371e4da2c58d6bcd8e45585d0c068124a20cd7ddd5"
+            }
+          },
+          "preview": {
+            "path": "previews/1-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "fb1b8f96d162a31a08d9476907a679e8953d9432ea3173463bdf46233114838b"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/01-mandarin-pop/1-01/models/minimax-music-3/recipe.json",
+            "bytes": 7736,
+            "sha256": "90ceee9e8553f02fd36d03b9c5abdbbe8269fbae29faea599a1e12fbf49aafae"
+          },
+          "workflow": {
+            "path": "themes/01-mandarin-pop/1-01/models/minimax-music-3/workflow.json",
+            "bytes": 4541,
+            "sha256": "112afee37cd33ea5d89395a1ba1d51c7f8deab6a7b510862d69a527e3952004a"
+          },
+          "prompt": {
+            "path": "themes/01-mandarin-pop/1-01/prompts/minimax-music-3.txt",
+            "bytes": 1443,
+            "sha256": "54484a0a8fa4422a04243a155afaa2fd8398a896b1cf343473a826a0dc08131c"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122901,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 150.0,
+          "duration_actual": 149.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "5ad54d6c-7bc1-4540-aa30-2b7f0fa30b48",
+          "created": "2026-12-30T12:43:07+08:00",
+          "elapsed_s": 177.68,
+          "qa_status": "pass",
+          "lyric_gate_pass": true,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 16044452,
+              "sha256": "ededa90da7baf9dff1d7d0bb0bd314adf6620ee8fad66e93ac1dd9014d2c359a"
+            },
+            "master.wav": {
+              "bytes": 43197060,
+              "sha256": "84158a616a1337535d737ebf493233d4a30f62d1538c61c4f8cae45338dac453"
+            },
+            "music_320k.mp3": {
+              "bytes": 6001964,
+              "sha256": "48a4234cbbbc1e531186d8b82801573d44537e20f5d85d1952e93afd0c016fb5"
+            }
+          },
+          "preview": {
+            "path": "previews/1-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "fab5c08183abcd83b9a5407fd960e935fa44ab1067847e16b3ba1f18e3e9b189"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/01-mandarin-pop/1-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 7814,
+            "sha256": "0e0b87607b7081c1d4375166f83f9476655bc88de22951b2137c22bd7d1fefbd"
+          },
+          "workflow": {
+            "path": "themes/01-mandarin-pop/1-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 3898,
+            "sha256": "07b17d97925176f6e54ac8cd902ff1c49b84262b874bd3f163fa36b274efaf5b"
+          },
+          "prompt": {
+            "path": "themes/01-mandarin-pop/1-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 1363,
+            "sha256": "ac89b181895a8d87faf00ca2bc5728f4818f390b3ece8170d64fb41e3e10eb2d"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122901,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 150.0,
+          "duration_actual": 149.88,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "d7a738c4-18e9-4045-815d-1574b145a5ea",
+          "created": "2026-12-30T12:43:58+08:00",
+          "elapsed_s": 42.18,
+          "qa_status": "pass",
+          "lyric_gate_pass": true,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 18289101,
+              "sha256": "5dd7d04a57c097f8e365ece7fb1f268429d8d023715b2db0c49e3ae793b5b6f3"
+            },
+            "master.wav": {
+              "bytes": 43165578,
+              "sha256": "0ee3e250562eafcee2e73939b1d945b0418256a1e1c8033ea016d690e660805f"
+            },
+            "music_320k.mp3": {
+              "bytes": 5997164,
+              "sha256": "9530ee2aba0b6b494455cc99c84899c453b8e980479915023aa45c30d5cb4f35"
+            }
+          },
+          "preview": {
+            "path": "previews/1-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "dd4487a8c75acccb3fe7abafd8203b7b64d7a713db8ebeecbd1a541ea1be4007"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-30T12:54:27+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "weight_file": [
+            "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+            "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+            "vae\\minimax_music3_dav.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/minimax-music-3/master.wav",
+          "source_mp3": "models/minimax-music-3/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 149.99
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/01-mandarin-pop/1-01/mv/final/1-01_mv.mp4",
+          "bytes": 20850475,
+          "sha256": "7d34d7f30de7eaf7ac6d0fd220f6bfbb324da3b21848500dc247b854317dfa9c"
+        },
+        "cover": {
+          "path": "themes/01-mandarin-pop/1-01/mv/final/cover.jpg",
+          "bytes": 140623,
+          "sha256": "3815aab3318360a3454cc9fada0b940e650e9d864015e37782325c5f201651ca"
+        },
+        "storyboard": {
+          "path": "themes/01-mandarin-pop/1-01/mv/storyboard.json",
+          "bytes": 23716,
+          "sha256": "47307cd09bf77fc9e229728080596fa37361d291173e59e9b6cd1e8f126cdfbf"
+        },
+        "qa": {
+          "path": "themes/01-mandarin-pop/1-01/mv/qa.json",
+          "bytes": 1218,
+          "sha256": "fa4187a276e7bcc5a2d58450a7371d454ef8852cf1a01db1dc3626f640dcf3fd"
+        },
+        "license_card": {
+          "path": "themes/01-mandarin-pop/1-01/mv/license-card.md",
+          "bytes": 2792,
+          "sha256": "712418177d8c9cd612114f4ce8410920c234598c3f8a2a438be42679eedb58bc"
+        },
+        "subs": {
+          "path": "themes/01-mandarin-pop/1-01/mv/subs.ass",
+          "bytes": 2343,
+          "sha256": "b228d8a07ff7bc95836d745074071115b7336327f786bedf78824d58ba0d3cfa"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 9599,
+            "sha256": "83717eb3cf425069dbdc9bf40c2efa6ca1126d70a4986eab23ee8292085b21dc"
+          },
+          "shots": {
+            "bytes": 9921,
+            "sha256": "70fff71a3c9a5be2b345199bf42a5447e8e4a2444e0db03c296e0b9240380e50"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "4-01",
+      "title": "城市民谣·走过的路",
+      "category_slug": "04-folk-country",
+      "vocal": true,
+      "seed": 2026122902,
+      "bpm": 84,
+      "keyscale": "D major",
+      "duration_requested_s": 165.0,
+      "lyric_origin_assertion": "原创歌词，未使用现成歌曲/歌手名/版权旋律",
+      "lyrics_file": {
+        "path": "themes/04-folk-country/4-01/lyrics/lyrics.txt",
+        "bytes": 1035,
+        "sha256": "a5ed150bb93d0245ce63ac440be483e43bb64468222b5145b994df6d7a6ac5fc"
+      },
+      "review": {
+        "compare": {
+          "path": "themes/04-folk-country/4-01/review/compare.json",
+          "bytes": 10641,
+          "sha256": "3598e6a46c95fd7289081a86a78723f503e52f9c5cf4fc94c85b9c022e4eacbd"
+        },
+        "best_pick": {
+          "path": "themes/04-folk-country/4-01/review/best-pick.json",
+          "bytes": 5610,
+          "sha256": "e65fc09efff5984393e2bf3d7ef126079bf189703e9e16626f718956d7fb808f"
+        },
+        "lyric_check": {
+          "path": "themes/04-folk-country/4-01/review/lyric-check.json",
+          "bytes": 20533,
+          "sha256": "5a3e5081a7f5acf81d2101099f13f2a56931c0a25db68e3a8483bea97ff5ea3d"
+        },
+        "best_model": "minimax-music-3",
+        "public_best_model": "minimax-music-3"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/04-folk-country/4-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 7970,
+            "sha256": "f5e13a9378abb63b0093859333fa9739d9cbdc72eb394ea30e55e5e4e5553bc0"
+          },
+          "workflow": {
+            "path": "themes/04-folk-country/4-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 4541,
+            "sha256": "65895f040c7819bc9569d242f71d04e5bb8e0b24b90571f4cfbe6c979f22ca92"
+          },
+          "prompt": {
+            "path": "themes/04-folk-country/4-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 1182,
+            "sha256": "77dae850541020f50aff027df6c8167712e467fe9054ee9b9245c8b673dc94c7"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122902,
+          "bpm": 84,
+          "keyscale": "D major",
+          "duration_requested": 165.0,
+          "duration_actual": 165.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "c8e2b27c-afa4-42db-a59f-6739920f44a8",
+          "created": "2026-12-30T11:55:02+08:00",
+          "elapsed_s": 30.04,
+          "qa_status": "pass",
+          "lyric_gate_pass": false,
+          "release_status": "pending_review",
+          "release_hold": {
+            "code": "unexpected_real_person_credit+lyric_gate_failed",
+            "at": "2026-12-31T17:20:00+08:00",
+            "lines_matched": 22,
+            "lines_total": 24,
+            "missing_lines": [
+              1,
+              2
+            ],
+            "asr_intro": "詞曲 李宗盛（0–2s）",
+            "policy": "撤下公开试听、导出与下载包；保留本地生成记录用于审计，不进入公开 MV/首选"
+          },
+          "release_status_history": [
+            {
+              "from": "open",
+              "to": "pending_review",
+              "at": "2026-12-31T17:20:00+08:00",
+              "reason": "content_legal_hold"
+            }
+          ],
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 16332620,
+              "sha256": "0d75690760c954a36449faa89bae426735f811c624ca701646fe2d7ab938a0b3"
+            },
+            "master.wav": {
+              "bytes": 47520138,
+              "sha256": "0aaa8a9f17206d3b7da95d66c10f128cb8347ff8408087f11ff39399a71d51c0"
+            },
+            "music_320k.mp3": {
+              "bytes": 6601964,
+              "sha256": "379c05533814f80f9c65689b2bdd93856f7e30388e2961e57e8feaef5c30aaf4"
+            }
+          },
+          "preview": null
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/04-folk-country/4-01/models/minimax-music-3/recipe.json",
+            "bytes": 7323,
+            "sha256": "8d6d3196d098c75622ae1c2645cdd33786e48dbd82892714f91961fea85fc2bc"
+          },
+          "workflow": {
+            "path": "themes/04-folk-country/4-01/models/minimax-music-3/workflow.json",
+            "bytes": 4307,
+            "sha256": "1dbc876c9d206bf8b4fe6767701388bdc81b8ae6adade4a6f1dff19f1eb6f024"
+          },
+          "prompt": {
+            "path": "themes/04-folk-country/4-01/prompts/minimax-music-3.txt",
+            "bytes": 1292,
+            "sha256": "7a379c8f2239a89b779c3b2938d8baa326cedbb92ebfb8b51caade2748dec857"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122902,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 165.0,
+          "duration_actual": 164.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "a54014cf-3191-4910-ace8-d84777a6b4ef",
+          "created": "2026-12-30T11:53:57+08:00",
+          "elapsed_s": 201.88,
+          "qa_status": "pass",
+          "lyric_gate_pass": true,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 18000063,
+              "sha256": "99a09112bf67778aaa81c79f60f6639217bceff4a6e0a8513da811dffc67f341"
+            },
+            "master.wav": {
+              "bytes": 47517084,
+              "sha256": "b8bee5e7f962656a7f0a4ff660ed3df20d1727905447b21a4bb0553a227533e2"
+            },
+            "music_320k.mp3": {
+              "bytes": 6601964,
+              "sha256": "5816c74de3d59eeaabf4df86c8a9067eec8285211b793a4a041206b69cda94d1"
+            }
+          },
+          "preview": {
+            "path": "previews/4-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "ff60cb9ca056926494cfccc4e3ae5e090ec9fc15dccf272e19ad7047dd75762d"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/04-folk-country/4-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 7762,
+            "sha256": "696a7db41914d771a05ac3b30cf428ccf7f6e2aea8548d6e36f312cc1d082793"
+          },
+          "workflow": {
+            "path": "themes/04-folk-country/4-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 3664,
+            "sha256": "ebd4486473a7d33f8686ff7dfe15e4b4dd784181dc9135bba369cc9b133ea1dd"
+          },
+          "prompt": {
+            "path": "themes/04-folk-country/4-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 1212,
+            "sha256": "dcfb3f53f8b059741bb9a63d848cef93fa9dfde46af40ec60f701252c5b8d27c"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122902,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 165.0,
+          "duration_actual": 164.6,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "1ac21905-8590-4879-a059-b013a8555793",
+          "created": "2026-12-30T11:55:57+08:00",
+          "elapsed_s": 45.21,
+          "qa_status": "pass",
+          "lyric_gate_pass": true,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 20595220,
+              "sha256": "36e0a6ac023c21852a19d13a3cecab378a997dc31d169dfe7e95f330c9a05c94"
+            },
+            "master.wav": {
+              "bytes": 47404938,
+              "sha256": "f82d1456ec07cf3955393481d4369ac6973c995d197b3b726faa81618ad97ea3"
+            },
+            "music_320k.mp3": {
+              "bytes": 6586604,
+              "sha256": "d88f95a2333c8bb3fb4c65a84b1857f25ad44607f1064c68ada6eebf9838f7ff"
+            }
+          },
+          "preview": {
+            "path": "previews/4-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "942b374d4ae351a143e642f34c53fcb7f6b76e3b01e9893b59c46112df7ea129"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-30T12:31:36+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "weight_file": [
+            "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+            "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+            "vae\\minimax_music3_dav.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/minimax-music-3/master.wav",
+          "source_mp3": "models/minimax-music-3/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 164.99
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/04-folk-country/4-01/mv/final/4-01_mv.mp4",
+          "bytes": 23642843,
+          "sha256": "20263a22f4f02b72f45a58b1e35dd3c186f7e4431a7776a87b7d2edbcf7ab866"
+        },
+        "cover": {
+          "path": "themes/04-folk-country/4-01/mv/final/cover.jpg",
+          "bytes": 185818,
+          "sha256": "6026d6684609f9562a0bdd2affe1314e7fb66b9fac0578ecabfcc8b0da1507d6"
+        },
+        "storyboard": {
+          "path": "themes/04-folk-country/4-01/mv/storyboard.json",
+          "bytes": 23014,
+          "sha256": "c423ab890706a38718e7659fb6d2dfbd83f6bab9fb9f4aed41c83609d3d1d0da"
+        },
+        "qa": {
+          "path": "themes/04-folk-country/4-01/mv/qa.json",
+          "bytes": 1218,
+          "sha256": "9bf8f1c51b9a1af53eed513be0816ae9732c3939f4b3df62b46f06e68bc0fcf7"
+        },
+        "license_card": {
+          "path": "themes/04-folk-country/4-01/mv/license-card.md",
+          "bytes": 2786,
+          "sha256": "7b451b9134c1d64cc2f5d9beefd9a21c9a7ebc2c957ffa3de439a5b9f1565a58"
+        },
+        "subs": {
+          "path": "themes/04-folk-country/4-01/mv/subs.ass",
+          "bytes": 2137,
+          "sha256": "81e7b778be334b6a80a7e51462c6fe98c30afcba4cd2bafe593863b4185c04bb"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 9319,
+            "sha256": "c1bc64a33321480cda396610d30874edc7590731e008e1194fcda1e566c4489b"
+          },
+          "shots": {
+            "bytes": 9872,
+            "sha256": "3dc55ae494e4f4d62a3390afdce253f0ddc1ed31a3a1fa532c887a76e4373528"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "17-01",
+      "title": "儿歌·云朵找月亮",
+      "category_slug": "17-kids-family",
+      "vocal": true,
+      "seed": 2026122905,
+      "bpm": 96,
+      "keyscale": "C major",
+      "duration_requested_s": 75.0,
+      "lyric_origin_assertion": "原创歌词，未使用现成歌曲/歌手名/版权旋律",
+      "lyrics_file": {
+        "path": "themes/17-kids-family/17-01/lyrics/lyrics.txt",
+        "bytes": 642,
+        "sha256": "edc1a2b7752f9d907539d8f346c14a5563cb8a234db7f171dde128e7cc199779"
+      },
+      "review": {
+        "compare": {
+          "path": "themes/17-kids-family/17-01/review/compare.json",
+          "bytes": 10413,
+          "sha256": "1fd7ff1769dc42e7c49f455fa780714f65133065f0d1ee6e9aefa983907b5610"
+        },
+        "best_pick": {
+          "path": "themes/17-kids-family/17-01/review/best-pick.json",
+          "bytes": 5350,
+          "sha256": "2eed163c08cfc580b54ec2f9d1e97763020e7a2414bf3e514405ddab66391ff4"
+        },
+        "lyric_check": {
+          "path": "themes/17-kids-family/17-01/review/lyric-check.json",
+          "bytes": 14122,
+          "sha256": "e7965c1631c3eb4f8d3a89ffd1adfd364457fabbd66047ba63a15ac33d9260eb"
+        },
+        "best_model": "ace-step-1-5-xl-turbo",
+        "public_best_model": "ace-step-1-5-xl-turbo"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/17-kids-family/17-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 6822,
+            "sha256": "1d35e70934ff985c6ab362bec305855989ea2ac5b777f30447e4bbf6cf241aa3"
+          },
+          "workflow": {
+            "path": "themes/17-kids-family/17-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 4050,
+            "sha256": "f3a022ac66897ca787b2b3ca9c46050f32b147510fd718c445b9e75733dce35e"
+          },
+          "prompt": {
+            "path": "themes/17-kids-family/17-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 1104,
+            "sha256": "c8020deffd0b7e53aa71c98f74f8fdc58596f92b662950e81716461085c5ea15"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122905,
+          "bpm": 96,
+          "keyscale": "C major",
+          "duration_requested": 75.0,
+          "duration_actual": 75.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "f4dc8faa-1474-4f74-bc59-315e779553a6",
+          "created": "2026-12-30T12:49:51+08:00",
+          "elapsed_s": 18.04,
+          "qa_status": "pass",
+          "lyric_gate_pass": true,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 7788823,
+              "sha256": "02c84031ca6917870fa0937d22b62777b7b1a5c1b53c4b05d01f0a364c444443"
+            },
+            "master.wav": {
+              "bytes": 21600138,
+              "sha256": "e1c85b0e3adb0b93941292e4d412d2c3996768737c37a1c1476d0631ca694762"
+            },
+            "music_320k.mp3": {
+              "bytes": 3001964,
+              "sha256": "a8b55f553f26605b8680bc939cf20fb0453824f8bba5fcccd12dc725589aebe9"
+            }
+          },
+          "preview": {
+            "path": "previews/17-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "12851f0c83ac01a29f781e75f0427afc4b4d7e1c01935db629c5bf47ea06d00a"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/17-kids-family/17-01/models/minimax-music-3/recipe.json",
+            "bytes": 6946,
+            "sha256": "40f33ef7fdca28049bdac5a872a3f813b0842291742c3c93bae4c2643255b3ad"
+          },
+          "workflow": {
+            "path": "themes/17-kids-family/17-01/models/minimax-music-3/workflow.json",
+            "bytes": 3815,
+            "sha256": "fdb0ece34b7b0a21fdeba54cf219fc25f41e798e3d38da9a186a625d4550176c"
+          },
+          "prompt": {
+            "path": "themes/17-kids-family/17-01/prompts/minimax-music-3.txt",
+            "bytes": 1213,
+            "sha256": "27a7a53b204ba624297334fea501574e775200e0d94a122b8e8cbbb2c969a21b"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122905,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 75.0,
+          "duration_actual": 74.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "29497b49-e464-4fe7-82b4-c9307e88b9ff",
+          "created": "2026-12-30T12:51:32+08:00",
+          "elapsed_s": 93.52,
+          "qa_status": "pass",
+          "lyric_gate_pass": false,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 7607512,
+              "sha256": "b40a86424376b533e1d01449c5b354b7627b99e811b59eb53928a095b48b7f69"
+            },
+            "master.wav": {
+              "bytes": 21596928,
+              "sha256": "5f1bcb6a7b76e86dc585219bac14516cffbb767c9acc93d4b00b6dc459dec776"
+            },
+            "music_320k.mp3": {
+              "bytes": 3001964,
+              "sha256": "e2915cd40c8c9a9c728a1e21986a6b2680fd3ce1d4b4370c33b250f9494284b1"
+            }
+          },
+          "preview": {
+            "path": "previews/17-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "f00fb8a76fc804680e031f951b9eeb3530c4ca649fbeadd4c0b3f59a275841d0"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/17-kids-family/17-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 6858,
+            "sha256": "194ae160cdc807e62830d62f72ab6365c3e14ea1cbee1be4848e55e1d177077f"
+          },
+          "workflow": {
+            "path": "themes/17-kids-family/17-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 3173,
+            "sha256": "b0b3beaec7a69f547aa052a6a98ca8b41e2c6af3c3c73e653ce806a5f9f7ae6f"
+          },
+          "prompt": {
+            "path": "themes/17-kids-family/17-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 1134,
+            "sha256": "4e5c2a57bae9097732eca96e59d552b28aa9152cceb709e32f4bbf5e4a076b04"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122905,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 75.0,
+          "duration_actual": 74.88,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "79640c34-b10e-4f09-829e-bbe65e5e9be3",
+          "created": "2026-12-30T12:52:06+08:00",
+          "elapsed_s": 27.11,
+          "qa_status": "pass",
+          "lyric_gate_pass": true,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 9486061,
+              "sha256": "4e18bb2fe5b8e30ea51d06f099ada58b97cd672d136439d50dfb6a92f180fb74"
+            },
+            "master.wav": {
+              "bytes": 21565578,
+              "sha256": "8d4b822fbcf23a4028a851b5f0b139a7ed1e9ede07e78bc895b26b190f277ce8"
+            },
+            "music_320k.mp3": {
+              "bytes": 2997164,
+              "sha256": "b3d1f70f4e71ce3445bb7178f2defa07b1a644ee36e639310b728290bec16c60"
+            }
+          },
+          "preview": {
+            "path": "previews/17-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "dca35a822980c0ba08f2d3d034ea47fbd37363142492faca2b3b9ff961a0f9af"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-30T12:54:45+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "weight_file": [
+            "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+            "text_encoders\\qwen_4b_ace15.safetensors",
+            "text_encoders\\qwen_0.6b_ace15.safetensors",
+            "vae\\ace_1.5_vae.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/ace-step-1-5-xl-turbo/master.wav",
+          "source_mp3": "models/ace-step-1-5-xl-turbo/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 75.0
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/17-kids-family/17-01/mv/final/17-01_mv.mp4",
+          "bytes": 15714304,
+          "sha256": "a97a8d67510e4b987cc4b036226e2ee5fe80dca862281cf2d5237c58e3bf99e8"
+        },
+        "cover": {
+          "path": "themes/17-kids-family/17-01/mv/final/cover.jpg",
+          "bytes": 208728,
+          "sha256": "8a3ba7c86d6afc4b418c25d553d1acc2b40c61839777ccf82ae7bb27b96ac16f"
+        },
+        "storyboard": {
+          "path": "themes/17-kids-family/17-01/mv/storyboard.json",
+          "bytes": 22712,
+          "sha256": "42dd98cf8c8c91100e0ddaddf7aab370e1c1a045b80a9cf3b7238792e5312767"
+        },
+        "qa": {
+          "path": "themes/17-kids-family/17-01/mv/qa.json",
+          "bytes": 1220,
+          "sha256": "6c566428dfea282f7963368e75770cd48c82e252650b180800f6a5d08c566c0d"
+        },
+        "license_card": {
+          "path": "themes/17-kids-family/17-01/mv/license-card.md",
+          "bytes": 2757,
+          "sha256": "2f1bdb3f46d0d88757da18b1e49503fb8895bb188b666f9a0767d362b68ec6e7"
+        },
+        "subs": {
+          "path": "themes/17-kids-family/17-01/mv/subs.ass",
+          "bytes": 2506,
+          "sha256": "543f3c4ed47acf53a6dea108fc55e4da336eb94aa6795583e9a8eb7a9f491d5c"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 9249,
+            "sha256": "b3cc171648e2da7199514004ec9010b073c1fd2e235f74a58abd08b7ef9ac305"
+          },
+          "shots": {
+            "bytes": 9866,
+            "sha256": "5448be0427baf833bfcb9384691c04806f522e417429263dd30ffe05e9b22a6e"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "18-01",
+      "title": "电商广告 Hook·新品上架",
+      "category_slug": "18-commercial-brand",
+      "vocal": true,
+      "seed": 2026122905,
+      "bpm": 120,
+      "keyscale": "F major",
+      "duration_requested_s": 30.0,
+      "lyric_origin_assertion": "原创歌词，未使用现成歌曲/歌手名/版权旋律",
+      "lyrics_file": {
+        "path": "themes/18-commercial-brand/18-01/lyrics/lyrics.txt",
+        "bytes": 267,
+        "sha256": "cbd6de91d174049e3c4f54af184c57524f05c0aa0f4a5615ac143afa18da92b6"
+      },
+      "review": {
+        "compare": {
+          "path": "themes/18-commercial-brand/18-01/review/compare.json",
+          "bytes": 10292,
+          "sha256": "d09f4c2ea06af3222ac60de7d95b41463eaf1b48e828a4c97d54d1a42b9cc3d2"
+        },
+        "best_pick": {
+          "path": "themes/18-commercial-brand/18-01/review/best-pick.json",
+          "bytes": 5166,
+          "sha256": "49c10fe417c036bce032925d16710afcc56f13a80e70e9974ffd8a7b64a95a56"
+        },
+        "lyric_check": {
+          "path": "themes/18-commercial-brand/18-01/review/lyric-check.json",
+          "bytes": 7985,
+          "sha256": "cc4514a0a2982318daeeb6ba04ccc883ba0a11a4c1215b689317251b16b87847"
+        },
+        "best_model": "minimax-music-3",
+        "public_best_model": "minimax-music-3"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/18-commercial-brand/18-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 6415,
+            "sha256": "c2d82e19da4877be507ec9b913ddd287b520091b4d7d398be44891beddb7575d"
+          },
+          "workflow": {
+            "path": "themes/18-commercial-brand/18-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 3667,
+            "sha256": "22f22606d1de389fd1a59cfc77280f7a6d42432e7fdbc90b88ad172b7533965d"
+          },
+          "prompt": {
+            "path": "themes/18-commercial-brand/18-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 1076,
+            "sha256": "0df93d23bf6528d3ad9aa685dc936abb7cc8dfe7158f6a505727ad29ced30280"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122905,
+          "bpm": 120,
+          "keyscale": "F major",
+          "duration_requested": 30.0,
+          "duration_actual": 30.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "56f5d1ed-05db-4048-b2c7-aedfda488c28",
+          "created": "2026-12-30T12:48:08+08:00",
+          "elapsed_s": 12.05,
+          "qa_status": "pass",
+          "lyric_gate_pass": false,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 3537322,
+              "sha256": "f576d5a3620a1ad5234ba148efbe303fbc991f8a9fe1e561fb105c5ef78e3e5c"
+            },
+            "master.wav": {
+              "bytes": 8640138,
+              "sha256": "fabd1a87698af1417455c77329ad9d0d273607a55d007e413f26cb9b1fefe710"
+            },
+            "music_320k.mp3": {
+              "bytes": 1201964,
+              "sha256": "aae937c4a733c3939c4a9c2cb1b60484478c5b92db1b4d5e807f8d17cc3179b2"
+            }
+          },
+          "preview": {
+            "path": "previews/18-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "c973afda4040a6f136e8672c6db221a0b922caf9503d58748ec2b605ff92b926"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/18-commercial-brand/18-01/models/minimax-music-3/recipe.json",
+            "bytes": 6364,
+            "sha256": "bb2e361a637229e65cfe7c63eb349607db31af3466bd770d6202d843d03e846a"
+          },
+          "workflow": {
+            "path": "themes/18-commercial-brand/18-01/models/minimax-music-3/workflow.json",
+            "bytes": 3431,
+            "sha256": "848436227004a940f411b9acf330cb0aaff8ccd71f4c033f9da24dabc89f5e8d"
+          },
+          "prompt": {
+            "path": "themes/18-commercial-brand/18-01/prompts/minimax-music-3.txt",
+            "bytes": 1185,
+            "sha256": "31f9987fa8a58e8146dc75251b3ae03e549ad9051da2f97f17ec78c4c4d262ff"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122905,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 30.0,
+          "duration_actual": 29.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "b57f2cce-cc8d-41f0-8534-6424764bb1d1",
+          "created": "2026-12-30T12:48:56+08:00",
+          "elapsed_s": 42.17,
+          "qa_status": "pass",
+          "lyric_gate_pass": true,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 2968806,
+              "sha256": "99928674f0de9c14b4f3a10e0e42ab93b59c0703fe9896358dcbddfbbc1c6750"
+            },
+            "master.wav": {
+              "bytes": 8636850,
+              "sha256": "38bb16f8cf0cb4ca389002c1128a1c1194e0ccb9dcdc11e18796ec8f28b29187"
+            },
+            "music_320k.mp3": {
+              "bytes": 1201964,
+              "sha256": "b88eea44ff87e388f1ad6511e89eaf81a8071b7214b61622ff675faa44dab00a"
+            }
+          },
+          "preview": {
+            "path": "previews/18-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "a9ef9fc4028fbcaa23c282d352726c46d47df9248d726f2cbd2f01beb90ac972"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/18-commercial-brand/18-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 6444,
+            "sha256": "ca3043fc63638388b5c5a2428d2fe0a0be9b01eb7ced8e782dd3d8592b3ab5c3"
+          },
+          "workflow": {
+            "path": "themes/18-commercial-brand/18-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 2789,
+            "sha256": "6433276ba7631ec6960adec6cc56d8e8d33abd1409fc5669761eaaa6c5959ca9"
+          },
+          "prompt": {
+            "path": "themes/18-commercial-brand/18-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 1106,
+            "sha256": "2281ad830265f4e584780da0c8e880e66d02656229b69cab55932ce5ecb29c93"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122905,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 30.0,
+          "duration_actual": 30.0,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "bcb096cb-837e-41ab-83a2-c2056b60cb1a",
+          "created": "2026-12-30T12:49:20+08:00",
+          "elapsed_s": 18.09,
+          "qa_status": "pass",
+          "lyric_gate_pass": false,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 4166828,
+              "sha256": "a5f9acd35b76bfcc2747452d492f3722b82c8881ef4f5e36fc761051a908b39e"
+            },
+            "master.wav": {
+              "bytes": 8640138,
+              "sha256": "9cc020172d24471afbf7589521c98e7c9e36e3e5ead3a0f1b60f2e48e44bff22"
+            },
+            "music_320k.mp3": {
+              "bytes": 1201964,
+              "sha256": "879c29592d91118cb9230a4c48debdea6a0ee71205cce43d022bdc01f314dc45"
+            }
+          },
+          "preview": {
+            "path": "previews/18-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "12cc1d636fbcdd63adda574fa8d3ec12b2d081337adaa8377d1d8f74c5b237fa"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-30T12:54:56+08:00",
+        "shot_count": 7,
+        "total_s": 28.0,
+        "audio": {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "weight_file": [
+            "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+            "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+            "vae\\minimax_music3_dav.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/minimax-music-3/master.wav",
+          "source_mp3": "models/minimax-music-3/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 28.0,
+          "source_duration_s": 29.99
+        },
+        "keyframes_records": 7,
+        "shot_records": 7,
+        "workflow_files": 14,
+        "final": {
+          "path": "themes/18-commercial-brand/18-01/mv/final/18-01_mv.mp4",
+          "bytes": 13083711,
+          "sha256": "45e70562a4eb3d1c629aba041b9849f547cd730c8277a80d8085f8eb7d14e991"
+        },
+        "cover": {
+          "path": "themes/18-commercial-brand/18-01/mv/final/cover.jpg",
+          "bytes": 106227,
+          "sha256": "e4588c11603b0596e927923fb07df368b0c5cfda08627ae7dc3f07d304714ef5"
+        },
+        "storyboard": {
+          "path": "themes/18-commercial-brand/18-01/mv/storyboard.json",
+          "bytes": 15626,
+          "sha256": "a592f813473ddf35f58c7d0f05ec5ca4e7c34cd553b8148479597d350feeba6f"
+        },
+        "qa": {
+          "path": "themes/18-commercial-brand/18-01/mv/qa.json",
+          "bytes": 1224,
+          "sha256": "c944b825c60a8b3381beabdd0a7e63eba1560fb794be58c3bb3f80a154627010"
+        },
+        "license_card": {
+          "path": "themes/18-commercial-brand/18-01/mv/license-card.md",
+          "bytes": 2793,
+          "sha256": "442133009a8d4665827eedc897cb9596b9c9ae7cc28710ab35cfc75e3878a8d5"
+        },
+        "subs": {
+          "path": "themes/18-commercial-brand/18-01/mv/subs.ass",
+          "bytes": 2323,
+          "sha256": "ffbc00c97c71ad9e268a83a1946c5b91c3f33c85b6695f36811304c63d856283"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 5691,
+            "sha256": "129a7ba288afc8cfa656f73b0e9d37965e01c9784fbf94ebe1a46b5a19ef4e72"
+          },
+          "shots": {
+            "bytes": 5933,
+            "sha256": "aa1941f5eeb7b6662f3bc3d57aaab63cfbba3bb7d3b8e1ae35e2b2b89c0e5536"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "6-04",
+      "title": "Lo-fi Hip-Hop·深夜书桌",
+      "category_slug": "06-hiphop-urban",
+      "vocal": false,
+      "seed": 2026122905,
+      "bpm": 78,
+      "keyscale": "F major",
+      "duration_requested_s": 120.0,
+      "lyric_origin_assertion": null,
+      "lyrics_file": null,
+      "review": {
+        "compare": {
+          "path": "themes/06-hiphop-urban/6-04/review/compare.json",
+          "bytes": 10016,
+          "sha256": "e8ffbec8bc75f7bb87ce60c6525c667cff159f23e8efdcf533fd23710bf54228"
+        },
+        "best_pick": {
+          "path": "themes/06-hiphop-urban/6-04/review/best-pick.json",
+          "bytes": 4163,
+          "sha256": "5ead5304b755b13d71838e6b575a5b157c5cc8e7114395d8611a0c2d970d4d0d"
+        },
+        "lyric_check": null,
+        "best_model": "minimax-music-3",
+        "public_best_model": "minimax-music-3"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/06-hiphop-urban/6-04/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 5869,
+            "sha256": "c60e8d95d69fabfc9e7fe6275243ea5f97ee9a79b21facc23d6aa49817f8036a"
+          },
+          "workflow": {
+            "path": "themes/06-hiphop-urban/6-04/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 3228,
+            "sha256": "89223aa222ece13d7fc53b9ebecda5e6632f0b813cc164169f434a4b0a9fb3ba"
+          },
+          "prompt": {
+            "path": "themes/06-hiphop-urban/6-04/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 923,
+            "sha256": "b54d4d38ad7057fc5a07e8d8be90867647033911389e194b5c6cb44b1530d09d"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122905,
+          "bpm": 78,
+          "keyscale": "F major",
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "5a7235c2-53c1-446c-8296-bbab2e747a16",
+          "created": "2026-12-29T20:30:11+08:00",
+          "elapsed_s": 24.04,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 9182146,
+              "sha256": "c907708935d19b200c1feec47b2d04929b4a8a1dbaa466ae7b53169ccd1869c6"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "4c5ac366446f2fc1f55c26d5ef14ab060a907d8a629b6d74d3d2b9db744de595"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "6b550a2d09a1d65595d430e6f41c0c2e1d9672fc375f421d50ef4b3b2db8de34"
+            }
+          },
+          "preview": {
+            "path": "previews/6-04/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "05457a989877c8a4c6f18fdae2c142c9af0eba2e5c3b9f856623014ddeaba44a"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/06-hiphop-urban/6-04/models/minimax-music-3/recipe.json",
+            "bytes": 5815,
+            "sha256": "deec7f24f79b6daf1f4498ecb06aee56364cec3595f45e363bcd08c46e8e8582"
+          },
+          "workflow": {
+            "path": "themes/06-hiphop-urban/6-04/models/minimax-music-3/workflow.json",
+            "bytes": 3003,
+            "sha256": "0f83768855a2e7c9d30e584d658e10baf1be82cf1cb0b4328b14d51d11b93f01"
+          },
+          "prompt": {
+            "path": "themes/06-hiphop-urban/6-04/prompts/minimax-music-3.txt",
+            "bytes": 1022,
+            "sha256": "88486b6d86a014299332fe1c3a0a3ca90f5b9aff91cf10903ac298d95ef0c72f"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122905,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 119.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "b00ea127-39e1-4d51-8814-8124d7d1b110",
+          "created": "2026-12-29T20:31:48+08:00",
+          "elapsed_s": 90.29,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 12068719,
+              "sha256": "ec166ddd8aa384b8ceab2814e27c98aa5b3ac755faac725ea922b09365dba0f5"
+            },
+            "master.wav": {
+              "bytes": 34557006,
+              "sha256": "4444dc777fb999a6c90ea47b57dfdaf67322080d4cbb6ffb9faba16db4e8e427"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "044bddba2ab68e2fcdcb25704cf3fa445aaef50e74f7170b9b948707b0c8a534"
+            }
+          },
+          "preview": {
+            "path": "previews/6-04/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "75a29eb4f37b5719dafcb55342692661c1695035858212526a60224d9f693284"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/06-hiphop-urban/6-04/models/ace-music-v1-flash/recipe.json",
+            "bytes": 5887,
+            "sha256": "016fec9875659d81ab82cd3ac9d0cfd64c56e82e49ebd4c264e73401c08574d9"
+          },
+          "workflow": {
+            "path": "themes/06-hiphop-urban/6-04/models/ace-music-v1-flash/workflow.json",
+            "bytes": 2354,
+            "sha256": "0d23c214436fc477e8b3101e1dcc7ce7b1cf01b7265c15702c2dc1374f1f1684"
+          },
+          "prompt": {
+            "path": "themes/06-hiphop-urban/6-04/prompts/ace-music-v1-flash.txt",
+            "bytes": 953,
+            "sha256": "dd8033c29550533c35362db49f4312dbb58c9fc7c011b03e07a76601fbc93656"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122905,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "a3e8e1f7-2e41-436c-9a79-6b4e0c0d03bd",
+          "created": "2026-12-29T20:32:30+08:00",
+          "elapsed_s": 36.1,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 8265397,
+              "sha256": "93f5f91072cf0e96e9f0f003e447c4cda8cdf184fda5f664f3b06da22a43c8f0"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "f4388b8a8a7ea6a1613b0eb737e969e8afe7eae3479bf08f3a2b769ab8d52a74"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "60a28e9474e7201e1e834c65328f4939b28a5b112b1f5c0affd239d2e4d67eed"
+            }
+          },
+          "preview": {
+            "path": "previews/6-04/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "07a6d1831fa95b3a25a2d683a35373dc6f1a1990dbc863bfea52a9c99fe4e92d"
+          }
+        },
+        {
+          "model_slug": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "recipe": {
+            "path": "themes/06-hiphop-urban/6-04/models/stable-audio-3-medium-base/recipe.json",
+            "bytes": 5741,
+            "sha256": "2673a938a070882023a1480018735c47cac7b1bc46defef53e846b92bdf3e4fd"
+          },
+          "workflow": {
+            "path": "themes/06-hiphop-urban/6-04/models/stable-audio-3-medium-base/workflow.json",
+            "bytes": 2420,
+            "sha256": "8bfc109503193d568b3c13395e367c28816424637fa57d34db3d47353a06658b"
+          },
+          "prompt": {
+            "path": "themes/06-hiphop-urban/6-04/prompts/stable-audio-3-medium-base.txt",
+            "bytes": 828,
+            "sha256": "de894b962c82000603b118947d02e62f157893fa5d1030b336d96e60a0551cba"
+          },
+          "license": {
+            "name": "Stability AI Community License Agreement",
+            "short": "Stability AI Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+            "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+            "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
+          },
+          "seed": 2026122905,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.001,
+          "steps": 50,
+          "cfg": 7.0,
+          "sampler": "lcm",
+          "prompt_id": "35ca84dc-ca81-4407-9825-9906f591e0c1",
+          "created": "2026-12-29T20:32:55+08:00",
+          "elapsed_s": 18.09,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 11160538,
+              "sha256": "75573ec67f144d9f902a5c206db3b76212d7be0640a4381238b93bd87de863b3"
+            },
+            "master.wav": {
+              "bytes": 34560348,
+              "sha256": "151a021945242a06e53e9f9a32d5c83a72de4cd280e9d5e15391612a849539c4"
+            },
+            "music_320k.mp3": {
+              "bytes": 4802924,
+              "sha256": "126cdbb9eadc841ddf16e7fc2cee85d80077816b9998b374db87341d26e14a8e"
+            }
+          },
+          "preview": {
+            "path": "previews/6-04/stable-audio-3-medium-base.mp3",
+            "bytes": 300974,
+            "sha256": "475ed02d50632f10ff3ae2c9ef2452b419a1b021b35df96b8e4b63315a990293"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-29T21:56:00+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "weight_file": [
+            "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+            "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+            "vae\\minimax_music3_dav.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/minimax-music-3/master.wav",
+          "source_mp3": "models/minimax-music-3/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 119.99000000000001
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/06-hiphop-urban/6-04/mv/final/6-04_mv.mp4",
+          "bytes": 19507179,
+          "sha256": "df1b9e3f2b01f52c3068dcbd9d8e334e9c1b4d3eb3787347a040855d0c4fe39d"
+        },
+        "cover": {
+          "path": "themes/06-hiphop-urban/6-04/mv/final/cover.jpg",
+          "bytes": 198109,
+          "sha256": "6d53856a423d8ca5b14a4212ddc708fc9c9b2768dba0b36b3984498998e78f86"
+        },
+        "storyboard": {
+          "path": "themes/06-hiphop-urban/6-04/mv/storyboard.json",
+          "bytes": 20275,
+          "sha256": "2434c7ec166b1a9414cc52299d0b027aad8809250d4c96ba41cd500b04e50058"
+        },
+        "qa": {
+          "path": "themes/06-hiphop-urban/6-04/mv/qa.json",
+          "bytes": 1217,
+          "sha256": "2a224af18dcf07a79416a83c91d7b840fe21b489f08c91f1f56feb14c8c27fdb"
+        },
+        "license_card": {
+          "path": "themes/06-hiphop-urban/6-04/mv/license-card.md",
+          "bytes": 2787,
+          "sha256": "2058ffd609522ab6a466d28d88d70d339cc53b3ba7b88444d0f11e85c9e392a4"
+        },
+        "subs": {
+          "path": "themes/06-hiphop-urban/6-04/mv/subs.ass",
+          "bytes": 2671,
+          "sha256": "a71ed33b064e652e19fffabe91cd5b4e6a98017711da41f832da5fe312deac5e"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 8717,
+            "sha256": "90bef13b8e62ec06918203e2be5c6fbba92c70989e3840d6beb743682b45eeba"
+          },
+          "shots": {
+            "bytes": 9970,
+            "sha256": "0ffed949856a92f529b47f375e40248455d79f0f172c69d87770c241068077b5"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "11-01",
+      "title": "House·午夜舞池",
+      "category_slug": "11-dance-edm",
+      "vocal": false,
+      "seed": 2026122906,
+      "bpm": 124,
+      "keyscale": "A minor",
+      "duration_requested_s": 120.0,
+      "lyric_origin_assertion": null,
+      "lyrics_file": null,
+      "review": {
+        "compare": {
+          "path": "themes/11-dance-edm/11-01/review/compare.json",
+          "bytes": 10198,
+          "sha256": "124f048b17ad86780098a361292fb855b44600b3d0de31866648c89210260287"
+        },
+        "best_pick": {
+          "path": "themes/11-dance-edm/11-01/review/best-pick.json",
+          "bytes": 4282,
+          "sha256": "4ec03ca7231e72526c3584086f4c62002b14ba67dd00f905e4eb9d3129250514"
+        },
+        "lyric_check": null,
+        "best_model": "ace-step-1-5-xl-turbo",
+        "public_best_model": "ace-step-1-5-xl-turbo"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/11-dance-edm/11-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 5944,
+            "sha256": "6856755bd316bcd20c5544bd8605cc9d35b23f982a52a6db7ed0d6120547f054"
+          },
+          "workflow": {
+            "path": "themes/11-dance-edm/11-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 3265,
+            "sha256": "bffabc0325770148775c912f7f0ab66d2fd094d1b85de61046860b281ce616fc"
+          },
+          "prompt": {
+            "path": "themes/11-dance-edm/11-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 958,
+            "sha256": "a627540211a47c4f5299bb7661d247e4d35b487b172bd53b8bf50d5df55f34f0"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122906,
+          "bpm": 124,
+          "keyscale": "A minor",
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "b838858b-7199-4483-8ca6-7d7b9c988119",
+          "created": "2026-12-29T20:33:26+08:00",
+          "elapsed_s": 24.1,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 11702368,
+              "sha256": "bde923781afb279c8a420134fa3d383222a3850f615d83e67b9129d23a32a4e4"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "fe922315baa447b83cc91f853c199713e83de4d4a5e8a281bdb90480f6c70862"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "27db028c986975602c0e063c01546a40e3089c2e9d453e1767fc959f9dad6071"
+            }
+          },
+          "preview": {
+            "path": "previews/11-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "cd703e4ae62133f8223b068b76c935b40191480de373d8597a336f2d644cc5c1"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/11-dance-edm/11-01/models/minimax-music-3/recipe.json",
+            "bytes": 5896,
+            "sha256": "d50c49d17c3d481a3c0c469dfd317f33ce37135787e1abf5dde8a1a5736006ff"
+          },
+          "workflow": {
+            "path": "themes/11-dance-edm/11-01/models/minimax-music-3/workflow.json",
+            "bytes": 3039,
+            "sha256": "707ac4da11f7fc2a6e05175627ef68b13f1702b73a55582c0c5a0d529f8f49ae"
+          },
+          "prompt": {
+            "path": "themes/11-dance-edm/11-01/prompts/minimax-music-3.txt",
+            "bytes": 1057,
+            "sha256": "62c7e0b4585af7601ea8b421afd59ada9bf7d884d1b6ef7c74e894d16b35d554"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122906,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 119.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "726d3bf5-94b9-458c-a21c-0ea921a7dafa",
+          "created": "2026-12-29T20:35:17+08:00",
+          "elapsed_s": 105.36,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 13624898,
+              "sha256": "e6962e87376c79544e825d4716cdf43623b88517f239b7bfc851df44a2a12bfa"
+            },
+            "master.wav": {
+              "bytes": 34557006,
+              "sha256": "8076f941ba290bebaaf5bfa26815cd5ed7ee549476f8384cfafeb0c1a1b84ad6"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "b4ddf7df6f2407cf37ad790132be6702c30f1795688d69f8b9be2ff7c772bad4"
+            }
+          },
+          "preview": {
+            "path": "previews/11-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "61efbadafe42ec7c76451f95cd73abdda0dd42abd0594eb4633dc1c010d25a2a"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/11-dance-edm/11-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 5965,
+            "sha256": "8d24b78671debecfd38150217001956a7b805e6c262c1271193f43df96393f63"
+          },
+          "workflow": {
+            "path": "themes/11-dance-edm/11-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 2390,
+            "sha256": "c3ea5a6af7ebc047507b2dade522263201effcf12b99379dfbeb88bac2d12ab9"
+          },
+          "prompt": {
+            "path": "themes/11-dance-edm/11-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 988,
+            "sha256": "3b9df91a5526c9867885f2aeb3780807b24e5ca7f7be23e2c8deba569636d96e"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122906,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 119.8,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "dc8118a7-62e0-47e0-b98b-9f3977398a03",
+          "created": "2026-12-29T20:36:00+08:00",
+          "elapsed_s": 36.2,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 12981059,
+              "sha256": "23275ed5cddccaef9424a1863de08463233d892de6a11835d01fda68f4268037"
+            },
+            "master.wav": {
+              "bytes": 34502538,
+              "sha256": "b655e62fcc8f8f223d18855e91c1e5cd102b2f79213c0050f52a2ab661a96008"
+            },
+            "music_320k.mp3": {
+              "bytes": 4794284,
+              "sha256": "35b579f9f46bb5201fb04645a78882f3cc18c10da5b4a5b14ab6dd9cee5950c5"
+            }
+          },
+          "preview": {
+            "path": "previews/11-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "6c08356d5afe0cbf332e7e0982a5b67dbb79cb33c9a01087d95d10d708959a6f"
+          }
+        },
+        {
+          "model_slug": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "recipe": {
+            "path": "themes/11-dance-edm/11-01/models/stable-audio-3-medium-base/recipe.json",
+            "bytes": 5797,
+            "sha256": "67cf31a7cf2e9fb697e656cced008a4c8ae52b61ce7ed1ec720bf71ab01ab18a"
+          },
+          "workflow": {
+            "path": "themes/11-dance-edm/11-01/models/stable-audio-3-medium-base/workflow.json",
+            "bytes": 2436,
+            "sha256": "2cb97d7bf0b4f5902c40124290053369e9e53e73c833bbf334fd4884acd5a008"
+          },
+          "prompt": {
+            "path": "themes/11-dance-edm/11-01/prompts/stable-audio-3-medium-base.txt",
+            "bytes": 843,
+            "sha256": "c185e703b0d4dd65bed0bde5ce1699d586e65cfa0b0031b2c457484af02f8f0a"
+          },
+          "license": {
+            "name": "Stability AI Community License Agreement",
+            "short": "Stability AI Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+            "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+            "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
+          },
+          "seed": 2026122906,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.001,
+          "steps": 50,
+          "cfg": 7.0,
+          "sampler": "lcm",
+          "prompt_id": "e06d62b4-3299-415d-bd85-1be3c28625d1",
+          "created": "2026-12-29T20:36:28+08:00",
+          "elapsed_s": 21.06,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 13085652,
+              "sha256": "ab14a79fa949bbaa3e14ef74d3c090e61a97c9b5f521ee4d11996964aee4a029"
+            },
+            "master.wav": {
+              "bytes": 34560348,
+              "sha256": "cdff96112057518c6f556f54c62994fcb477a18f3ab62ac1f59be6998c6ab069"
+            },
+            "music_320k.mp3": {
+              "bytes": 4802924,
+              "sha256": "47f5914e38283c2a6da81f7c04a470616cb489585d7ae924b34f9ee6302b6c85"
+            }
+          },
+          "preview": {
+            "path": "previews/11-01/stable-audio-3-medium-base.mp3",
+            "bytes": 300974,
+            "sha256": "527f66f8b05b72a8e59d5a2abf3523c8807d77c4949e5569fe4bbd261db5bbd5"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-29T22:10:13+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "weight_file": [
+            "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+            "text_encoders\\qwen_4b_ace15.safetensors",
+            "text_encoders\\qwen_0.6b_ace15.safetensors",
+            "vae\\ace_1.5_vae.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/ace-step-1-5-xl-turbo/master.wav",
+          "source_mp3": "models/ace-step-1-5-xl-turbo/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 120.0
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/11-dance-edm/11-01/mv/final/11-01_mv.mp4",
+          "bytes": 28258644,
+          "sha256": "8841bf65273563dc555ba81b25c176b72ebd1bd95d5092ef3747797629205373"
+        },
+        "cover": {
+          "path": "themes/11-dance-edm/11-01/mv/final/cover.jpg",
+          "bytes": 214243,
+          "sha256": "cfeb265d86b8978edc56dd22dee8fdee7910ad65c9be5a6b3eec5fda5ae2f28c"
+        },
+        "storyboard": {
+          "path": "themes/11-dance-edm/11-01/mv/storyboard.json",
+          "bytes": 20503,
+          "sha256": "a527a94ef1effd333675f7f6d9efc2448e462fc507ad8d917ca78d5f64bf31af"
+        },
+        "qa": {
+          "path": "themes/11-dance-edm/11-01/mv/qa.json",
+          "bytes": 1218,
+          "sha256": "de06025c6a99f9b9732881ea9efffe9463d5f899764221e523080cce943dbe49"
+        },
+        "license_card": {
+          "path": "themes/11-dance-edm/11-01/mv/license-card.md",
+          "bytes": 2753,
+          "sha256": "4bd4151164722b6b921fbe72f35810f80c81b10a52ab3bac3bbe4f82db204f46"
+        },
+        "subs": {
+          "path": "themes/11-dance-edm/11-01/mv/subs.ass",
+          "bytes": 2638,
+          "sha256": "89021cab5be9556195e935831555d2d92f5130f3f1113140f3940f14774668c1"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 8609,
+            "sha256": "ab62915c0f7e8e4f4aa29074239c2cf3eca53cf5af6abca74f03071c443c04ea"
+          },
+          "shots": {
+            "bytes": 10187,
+            "sha256": "21e7f6b950f3c22661e053cebc5fbb71d4737cc35570b556202acbf53cee7b99"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "12-01",
+      "title": "Synthwave·霓虹公路",
+      "category_slug": "12-electronic-ambient",
+      "vocal": false,
+      "seed": 2026122907,
+      "bpm": 104,
+      "keyscale": "E minor",
+      "duration_requested_s": 120.0,
+      "lyric_origin_assertion": null,
+      "lyrics_file": null,
+      "review": {
+        "compare": {
+          "path": "themes/12-electronic-ambient/12-01/review/compare.json",
+          "bytes": 10149,
+          "sha256": "6d8dfd0b3b4d7e8b36a2a1ed09931c989879050fa2e598f70b0b610dcbc8963a"
+        },
+        "best_pick": {
+          "path": "themes/12-electronic-ambient/12-01/review/best-pick.json",
+          "bytes": 4286,
+          "sha256": "11078005f28bae80b1cdd3f9af40eb7faa211cc84af4cf2c0961a599c7c8c8f1"
+        },
+        "lyric_check": null,
+        "best_model": "ace-step-1-5-xl-turbo",
+        "public_best_model": "ace-step-1-5-xl-turbo"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/12-electronic-ambient/12-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 5878,
+            "sha256": "0e188e6bc47bb855f7a63d8dfc552e86c2fb06767804b887fdd107a6776a399f"
+          },
+          "workflow": {
+            "path": "themes/12-electronic-ambient/12-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 3233,
+            "sha256": "1a1435d96a090056171b760c7f9ad1b0d40467573179cd000dcdaeb592d98bdd"
+          },
+          "prompt": {
+            "path": "themes/12-electronic-ambient/12-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 926,
+            "sha256": "c0496aa06f7a6af741739346367b6967cd65516c74387198eccd830181a5cdfa"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122907,
+          "bpm": 104,
+          "keyscale": "E minor",
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "605e4855-8a63-4df5-bbf1-740439429d3a",
+          "created": "2026-12-29T20:36:58+08:00",
+          "elapsed_s": 24.11,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 13903981,
+              "sha256": "68ff54e9d5c1a9a2aebfa33e41814ac595d2edf107f5543cb8ef41e22e9cc64a"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "3519c9b29ef863efb23472f936595d74f2c16b76eb7df9e99dc0ec310816ffd3"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "01bba8c7dbeceac40af9318696297e6fbe1b3731ca63915a5fc0c73645609b17"
+            }
+          },
+          "preview": {
+            "path": "previews/12-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "bddb6c25430a641c4a5eceb1b72d3c0a80efb46781046680a456635cdf24d097"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/12-electronic-ambient/12-01/models/minimax-music-3/recipe.json",
+            "bytes": 5825,
+            "sha256": "5356748ab11ae21fe1bfeec8d74002e51fa72c0f29f7504dc7198ff25b6a948a"
+          },
+          "workflow": {
+            "path": "themes/12-electronic-ambient/12-01/models/minimax-music-3/workflow.json",
+            "bytes": 3007,
+            "sha256": "42d2bccf1dd569fac078158383f3a04633a37b54e7bb7f2fcd9f80a10c2384ff"
+          },
+          "prompt": {
+            "path": "themes/12-electronic-ambient/12-01/prompts/minimax-music-3.txt",
+            "bytes": 1025,
+            "sha256": "e7ce94368da7afa4757171442906756920fe56b67783a66a981546aa407e2646"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122907,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 119.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "270419ef-3882-4e37-af98-ff81c6b9ec9a",
+          "created": "2026-12-29T20:38:50+08:00",
+          "elapsed_s": 105.39,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 12747239,
+              "sha256": "f495e3dd3f0624d5ad45104d2c80cae7311c6116ae7bf21fb0fabf0be0ce9e10"
+            },
+            "master.wav": {
+              "bytes": 34557006,
+              "sha256": "12f2dd7aa75017d2ea029ff6c0d6b05af94f440b773a116ca66eab94504d5220"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "1217b3d50bf8f59707774e6d801cc722b1c5f48985abfe83bac82d859aa2b361"
+            }
+          },
+          "preview": {
+            "path": "previews/12-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "26447032b261eb1a5096c26de2587b087a0338171e318b6952db9031ef5a198b"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/12-electronic-ambient/12-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 5909,
+            "sha256": "e973dad2dded5a75cdba069e1a7279994f9710d16a142bbba436d6e13af3893b"
+          },
+          "workflow": {
+            "path": "themes/12-electronic-ambient/12-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 2358,
+            "sha256": "ce5990d372f3a05294dc1945cd3a09329c734db2a0b8e8715fe00bb994411213"
+          },
+          "prompt": {
+            "path": "themes/12-electronic-ambient/12-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 956,
+            "sha256": "17eb6a722948e162f36663d2860a5c8b37320e6ad676246c4f5723aeaa2db0d2"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122907,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 119.6,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "b40a8eef-1973-4727-af65-8dd91c99973b",
+          "created": "2026-12-29T20:39:33+08:00",
+          "elapsed_s": 36.08,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 15005709,
+              "sha256": "74bc31d4f7fcab566383f771ccf2667e1b73f434d4274a0f6e2b3cd7e174ae90"
+            },
+            "master.wav": {
+              "bytes": 34444938,
+              "sha256": "12adeb178e95cc18c38aada656d2ac10f68ae1ab4e3637b7d21e4f8184b21996"
+            },
+            "music_320k.mp3": {
+              "bytes": 4786604,
+              "sha256": "724ed4068edd2ad3bd8bf6be0674b0e1cb9cefd48f40704166a58bff3dc30184"
+            }
+          },
+          "preview": {
+            "path": "previews/12-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "91b03efeb4608f166d52e5d5f0884db3b12a60c69f3462667ac5cf00698ce52b"
+          }
+        },
+        {
+          "model_slug": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "recipe": {
+            "path": "themes/12-electronic-ambient/12-01/models/stable-audio-3-medium-base/recipe.json",
+            "bytes": 5746,
+            "sha256": "09dbe263386f34e5959eea464a6545e3da414f549eda4d36369c3412217768c5"
+          },
+          "workflow": {
+            "path": "themes/12-electronic-ambient/12-01/models/stable-audio-3-medium-base/workflow.json",
+            "bytes": 2423,
+            "sha256": "e92a8763e08b48d0d3a4f6c1f4a49ce426185d49f2d60ddafd2843d3c0fc6c7b"
+          },
+          "prompt": {
+            "path": "themes/12-electronic-ambient/12-01/prompts/stable-audio-3-medium-base.txt",
+            "bytes": 830,
+            "sha256": "6ce55a8c3c27dccf7d3d1b5d0db28ea9e4046f7fdd282240ab48724b57189bb9"
+          },
+          "license": {
+            "name": "Stability AI Community License Agreement",
+            "short": "Stability AI Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+            "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+            "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
+          },
+          "seed": 2026122907,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.001,
+          "steps": 50,
+          "cfg": 7.0,
+          "sampler": "lcm",
+          "prompt_id": "2841a434-8bfd-4977-92df-bb86fd78f026",
+          "created": "2026-12-29T20:39:57+08:00",
+          "elapsed_s": 18.07,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 11876583,
+              "sha256": "92a285172551ecadaddd0612537881e108c49f670cad297b17b81f9ea7da4ef6"
+            },
+            "master.wav": {
+              "bytes": 34560348,
+              "sha256": "e3171d8096cc4dd0e9428e8c04adbbdbbf45cc90422212487a19c85130a981c2"
+            },
+            "music_320k.mp3": {
+              "bytes": 4802924,
+              "sha256": "4df1937378906bc6f90c69585f7576d2407ae82b14e505bd326898a9c040c4ed"
+            }
+          },
+          "preview": {
+            "path": "previews/12-01/stable-audio-3-medium-base.mp3",
+            "bytes": 300974,
+            "sha256": "6133b5097d41fd2d5b5874eca47b836ad1430d7397a7c8cf71a794c9e81eca69"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-29T22:22:06+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "weight_file": [
+            "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+            "text_encoders\\qwen_4b_ace15.safetensors",
+            "text_encoders\\qwen_0.6b_ace15.safetensors",
+            "vae\\ace_1.5_vae.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/ace-step-1-5-xl-turbo/master.wav",
+          "source_mp3": "models/ace-step-1-5-xl-turbo/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 120.0
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/12-electronic-ambient/12-01/mv/final/12-01_mv.mp4",
+          "bytes": 20011172,
+          "sha256": "925cb57e2048adcbf9efb7cc22ec89bc62a64e769f57931317ea3377cef7f5ff"
+        },
+        "cover": {
+          "path": "themes/12-electronic-ambient/12-01/mv/final/cover.jpg",
+          "bytes": 165549,
+          "sha256": "6e2f9b0c4b0c4c1c39974ec74dd5de2937545c3e040d630d0302b385da4a5ab2"
+        },
+        "storyboard": {
+          "path": "themes/12-electronic-ambient/12-01/mv/storyboard.json",
+          "bytes": 19942,
+          "sha256": "5db0db30fd71817f7728e76f17c2794629a494c474f34984c95e317b1e9afc9c"
+        },
+        "qa": {
+          "path": "themes/12-electronic-ambient/12-01/mv/qa.json",
+          "bytes": 1227,
+          "sha256": "a9fb010e04881b5decd654ca00b5dd67b29b4d6a0cb0a1db4b9acaee82efb6c0"
+        },
+        "license_card": {
+          "path": "themes/12-electronic-ambient/12-01/mv/license-card.md",
+          "bytes": 2757,
+          "sha256": "5f82bb557162a463ff452490e02a348ecb791cc40b681767cb73b80d1fffe346"
+        },
+        "subs": {
+          "path": "themes/12-electronic-ambient/12-01/mv/subs.ass",
+          "bytes": 2640,
+          "sha256": "0424a5bf4b8ef14fd5827470702a7907536f39a0603e5e2fe37ed43c3507f7eb"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 8802,
+            "sha256": "65b40341c38aea8746641fc3dfa627a20b29e73f2251f57b3902bf7f2d45087d"
+          },
+          "shots": {
+            "bytes": 9679,
+            "sha256": "5a80c3b6b0d9df27c24979f39bf39f2b85cfa46729dd8e10935a3d6757824ea0"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "13-01",
+      "title": "国风仙侠·御剑凌霄",
+      "category_slug": "13-chinese-traditional",
+      "vocal": false,
+      "seed": 2026122908,
+      "bpm": 92,
+      "keyscale": "D minor",
+      "duration_requested_s": 120.0,
+      "lyric_origin_assertion": null,
+      "lyrics_file": null,
+      "review": {
+        "compare": {
+          "path": "themes/13-chinese-traditional/13-01/review/compare.json",
+          "bytes": 9603,
+          "sha256": "54e25f2f8d7bdb61aa6f0a4e14e66d944108e194918d2783ca4a06ed68ccd583"
+        },
+        "best_pick": {
+          "path": "themes/13-chinese-traditional/13-01/review/best-pick.json",
+          "bytes": 4289,
+          "sha256": "927fb06694eac78b91fc0fddcb24532883f93854036ec5ebfe7402886f975da6"
+        },
+        "lyric_check": null,
+        "best_model": "ace-step-1-5-xl-turbo",
+        "public_best_model": "ace-step-1-5-xl-turbo"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/13-chinese-traditional/13-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 6142,
+            "sha256": "2ae54a4ad40422c2f6bac48939c0991188d3734107764762679a0e15ba03aa53"
+          },
+          "workflow": {
+            "path": "themes/13-chinese-traditional/13-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 3367,
+            "sha256": "c1e16861f67746890cadb06a96cc30db5d328bed89879429c7c88e947b340a65"
+          },
+          "prompt": {
+            "path": "themes/13-chinese-traditional/13-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 1061,
+            "sha256": "c6973b49f30e0cd17d0221deeb920c13737c83e7a673e66b8458a749462fd9bd"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122908,
+          "bpm": 92,
+          "keyscale": "D minor",
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "69730d62-01c8-49dc-bea6-39dfbfa54b2f",
+          "created": "2026-12-29T20:40:29+08:00",
+          "elapsed_s": 24.1,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 10513257,
+              "sha256": "dd7766ecc53f5274bb0173387cd4b5f1ba708c1cc65900e1dce48a8fbf6544bb"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "c5985282eadeedb62e6ab1c1c55c4c46b476face972b7630531ab9d3b001fa85"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "75b43dd22885e6e66883a4d65af05c966e20162d3cc1376afe6973e3843c898a"
+            }
+          },
+          "preview": {
+            "path": "previews/13-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "2c0963df3801f46c7279af232b0e44a40512e9fcc5385f4ab04346a40292dd75"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/13-chinese-traditional/13-01/models/minimax-music-3/recipe.json",
+            "bytes": 6099,
+            "sha256": "0ec6e4e3a1f6162d46d5fbf00b3d6903735125cfc85b77b3fc8e868bdc05476e"
+          },
+          "workflow": {
+            "path": "themes/13-chinese-traditional/13-01/models/minimax-music-3/workflow.json",
+            "bytes": 3142,
+            "sha256": "b1952009feb0cde6eade5ffa79550c0d31576eda6c080e3f7f8a5acf637b892d"
+          },
+          "prompt": {
+            "path": "themes/13-chinese-traditional/13-01/prompts/minimax-music-3.txt",
+            "bytes": 1160,
+            "sha256": "4cc4075511f030b6286a101f7213c989d87a8f9b513ceb5be1375bd415df476d"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122908,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 119.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "8a380071-ce8a-47a5-b792-0ef3b984b317",
+          "created": "2026-12-29T20:42:24+08:00",
+          "elapsed_s": 108.36,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 11771347,
+              "sha256": "bfd0bfd328fc06a00b70286e8373aba936f3f4c146b1afa80c7415ce2b2aea41"
+            },
+            "master.wav": {
+              "bytes": 34557006,
+              "sha256": "1349c9bee06506d559f2fa796392b681978064013735059530556ac8dff57ef6"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "990415325a7dc2944377ac18c0e51afb2e67664cf1a522b41774c4702ac4053f"
+            }
+          },
+          "preview": {
+            "path": "previews/13-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "7adf40d286f2916a1b75f40990481ad325a22c5812120d9efb100afb6a6e2db9"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/13-chinese-traditional/13-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 6572,
+            "sha256": "371d83a65e4c278d2866f2b5fc79389cbff00144bdce1e3a0d39591d836866d6"
+          },
+          "workflow": {
+            "path": "themes/13-chinese-traditional/13-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 2493,
+            "sha256": "30f76f0082cff6f99bb9faa810e38a8ee9c5f146ad6c4e2f9c3b9dce0bc6b2c2"
+          },
+          "prompt": {
+            "path": "themes/13-chinese-traditional/13-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 1091,
+            "sha256": "68d11f1870fe2171dc6274ac9d112d164365bb2d795e1303f440d43554c90893"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122908,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "4bda2858-6ca4-4369-8313-923156782f44",
+          "created": "2026-12-29T20:43:08+08:00",
+          "elapsed_s": 36.19,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 13478398,
+              "sha256": "23180d0a48c1b32b9d3cc4d640206deef71140b88528b7325881ff40fc150c76"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "aad8e063c7433a5d3cd81cd53d096890402590134f77e190ecfe1719c9c50a60"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "ddeabcf9825d7fb1da1372204b7c6e6d12dcf5a4e4372bab2eaac66616d3b0eb"
+            }
+          },
+          "preview": {
+            "path": "previews/13-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "ac965929f7880770398306517f18bc5bf8665bb9722187d2b0bb0eb46d53d254"
+          }
+        },
+        {
+          "model_slug": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "recipe": {
+            "path": "themes/13-chinese-traditional/13-01/models/stable-audio-3-medium-base/recipe.json",
+            "bytes": 6017,
+            "sha256": "998037305d5a6fe696cc91c0bae30d318fa5ed5f06c4a4899076f6b000e2b22c"
+          },
+          "workflow": {
+            "path": "themes/13-chinese-traditional/13-01/models/stable-audio-3-medium-base/workflow.json",
+            "bytes": 2561,
+            "sha256": "d6248125c7d6f6dffa4104d97be7efb5210c211902d4a86efd2c1fb97976f531"
+          },
+          "prompt": {
+            "path": "themes/13-chinese-traditional/13-01/prompts/stable-audio-3-medium-base.txt",
+            "bytes": 968,
+            "sha256": "f194062a741d0c71a86da0ba6330d934c709a6d8fc39a80df282fff01be53a40"
+          },
+          "license": {
+            "name": "Stability AI Community License Agreement",
+            "short": "Stability AI Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+            "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+            "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
+          },
+          "seed": 2026122908,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.001,
+          "steps": 50,
+          "cfg": 7.0,
+          "sampler": "lcm",
+          "prompt_id": "3dcb637d-7ab5-49e9-88e6-4299d27628b4",
+          "created": "2026-12-29T20:43:32+08:00",
+          "elapsed_s": 18.07,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 11072153,
+              "sha256": "c60088f21273bb29706bdd9eee153ebf90115379e9bec84eee657fe50c9b75dd"
+            },
+            "master.wav": {
+              "bytes": 34560348,
+              "sha256": "48680ee27112006103b13501de1718c2d4082fd4a7fd82b5239e10ad484ded89"
+            },
+            "music_320k.mp3": {
+              "bytes": 4802924,
+              "sha256": "46526b458e64945842d4644da1190287c04557e1204462266876dc0bb9840b51"
+            }
+          },
+          "preview": {
+            "path": "previews/13-01/stable-audio-3-medium-base.mp3",
+            "bytes": 300974,
+            "sha256": "4f18c0708123eda6ade77bd80a09f2d5221879b0dd4f8a7706a68a85a66582c1"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-29T22:37:24+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "weight_file": [
+            "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+            "text_encoders\\qwen_4b_ace15.safetensors",
+            "text_encoders\\qwen_0.6b_ace15.safetensors",
+            "vae\\ace_1.5_vae.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/ace-step-1-5-xl-turbo/master.wav",
+          "source_mp3": "models/ace-step-1-5-xl-turbo/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 120.0
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/13-chinese-traditional/13-01/mv/final/13-01_mv.mp4",
+          "bytes": 16721468,
+          "sha256": "2c1d474b817dce71888694dd2129ce5fc28e66537aec674ef6c8f631ad398ad4"
+        },
+        "cover": {
+          "path": "themes/13-chinese-traditional/13-01/mv/final/cover.jpg",
+          "bytes": 122709,
+          "sha256": "353ccdb1f587495067d1f069959a0a155d103df59f4473877da0fea642f0befd"
+        },
+        "storyboard": {
+          "path": "themes/13-chinese-traditional/13-01/mv/storyboard.json",
+          "bytes": 20673,
+          "sha256": "215854adc67490b1a66ff82b7040b156e8b00f338eb39b3cf3aa263ada5e393a"
+        },
+        "qa": {
+          "path": "themes/13-chinese-traditional/13-01/mv/qa.json",
+          "bytes": 1228,
+          "sha256": "66ffb3e0424198277782c6487bcc230397167da8f392accce4a5ee0d2c577f69"
+        },
+        "license_card": {
+          "path": "themes/13-chinese-traditional/13-01/mv/license-card.md",
+          "bytes": 2760,
+          "sha256": "9942559c0ac9f1715406a0838c5dd65fe726b9be000863113bedc62d3834ee2c"
+        },
+        "subs": {
+          "path": "themes/13-chinese-traditional/13-01/mv/subs.ass",
+          "bytes": 2629,
+          "sha256": "8aff9836dde7359ca10786d3e8f5faa5d1d83bab9a3287f638b10af4b7fc213d"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 9011,
+            "sha256": "28fd79bb50769c48e5ffa6e3c4e994a7d4cf08aaab0779c90eef748a1e42084b"
+          },
+          "shots": {
+            "bytes": 10245,
+            "sha256": "1c3913df669401126c97900a7b908bb3ff9de06dd21b7558f66d65097e855d2c"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "19-01",
+      "title": "雨夜书房·Lo-fi 学习",
+      "category_slug": "19-lifestyle-bgm",
+      "vocal": false,
+      "seed": 2026122909,
+      "bpm": 72,
+      "keyscale": "F major",
+      "duration_requested_s": 120.0,
+      "lyric_origin_assertion": null,
+      "lyrics_file": null,
+      "review": {
+        "compare": {
+          "path": "themes/19-lifestyle-bgm/19-01/review/compare.json",
+          "bytes": 10133,
+          "sha256": "da27db2ae704273585472c86ad4e8708f00347f0cea716a7da5161ed828d17dc"
+        },
+        "best_pick": {
+          "path": "themes/19-lifestyle-bgm/19-01/review/best-pick.json",
+          "bytes": 4248,
+          "sha256": "7238b16657c381a1935af37ea2d099e0dff9a81d4b0b98f1ce21f91b7ae0eb31"
+        },
+        "lyric_check": null,
+        "best_model": "ace-music-v1-flash",
+        "public_best_model": "minimax-music-3"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 5778,
+            "sha256": "a806b0345fe87506badb7003ab18132e1da3c1c2cdc6735b10e24f4ab9573474"
+          },
+          "workflow": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 3182,
+            "sha256": "a258b5367a465bf3ca325ffa52368646a61a0e02320af38b455a236acd3c853f"
+          },
+          "prompt": {
+            "path": "themes/19-lifestyle-bgm/19-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 876,
+            "sha256": "d8845a453d445f514964bdf420c99f4f2a2744c7877ce18b4ad9a405e2c1f3bc"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122909,
+          "bpm": 72,
+          "keyscale": "F major",
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "1aada045-bc65-4392-9d28-72b271484895",
+          "created": "2026-12-29T20:44:03+08:00",
+          "elapsed_s": 24.09,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 9571585,
+              "sha256": "96c78f93a20e0fa5f1864569aeb4634c78e74c02e785240e253fd810bc966b2d"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "352c7decb7ecc149deeb1f45123d5535fa1aa2fdfb405bc34290058d9d6203dc"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "6cbcdd43ea3fde07f134f934978d3804da0627a5fc31d94a314b011b6451a7e8"
+            }
+          },
+          "preview": {
+            "path": "previews/19-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "fdf384a5865f3005ac68012069cf2589f396b26ddc277ef77cc0f8dac7b5263d"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/minimax-music-3/recipe.json",
+            "bytes": 5727,
+            "sha256": "e37f950e0b7e3e34609a63d0ec4731271a78e7d27dcfabd3f307ed6380d10b36"
+          },
+          "workflow": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/minimax-music-3/workflow.json",
+            "bytes": 2957,
+            "sha256": "ff28f77996659ba29e43bdcc99c9a8c498440744dabf976aad6abca525f07e55"
+          },
+          "prompt": {
+            "path": "themes/19-lifestyle-bgm/19-01/prompts/minimax-music-3.txt",
+            "bytes": 975,
+            "sha256": "adc2ca11923cae2ced72aeaba8d41e1f648cc218a235697a40e4d7fa46fc173b"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122909,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 119.989,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "ddbe8576-48b6-44fe-9b7e-fd0ed47b2f8a",
+          "created": "2026-12-29T20:45:37+08:00",
+          "elapsed_s": 87.21,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 12575705,
+              "sha256": "1bd74a2543e5481ebb95e6e7ce8537804ba5c20a32de75ff067ee314dceecdcd"
+            },
+            "master.wav": {
+              "bytes": 34557006,
+              "sha256": "f826a5929feb321cefb2e56bc2198cf069728bcd1265fae902c062c15eea876b"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "355f759161aedd8d1a94cafedb8b706e61aac871fddb897bbc0fcbc41ea89138"
+            }
+          },
+          "preview": {
+            "path": "previews/19-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "b7733527db721a467a74189a737214e28a25200dd8e6224e33040b1328e691cb"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 5794,
+            "sha256": "35dbdfef555053d904b3b94d0087ecd36f777456193cfdd799269b2fb5c4c625"
+          },
+          "workflow": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 2308,
+            "sha256": "b044d91aa9043f6457c2587200dbee457d089480acd0f3ff27fd961d9ed84869"
+          },
+          "prompt": {
+            "path": "themes/19-lifestyle-bgm/19-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 906,
+            "sha256": "4b82e1b68c4655a6b752a571bd244b17b313d4b7fc97be0fe7162efa63a9618f"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122909,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.0,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "b29ac955-0255-4fe0-a5af-ef1bc91579ae",
+          "created": "2026-12-29T20:46:19+08:00",
+          "elapsed_s": 36.08,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 8096644,
+              "sha256": "253c9216515faaeb4d7e0cd1e320e829442e6e682ed3392712350cea649d4534"
+            },
+            "master.wav": {
+              "bytes": 34560138,
+              "sha256": "cba71a32948644008acaade9908f8efdc249ed42499b4226d39c068de09f671c"
+            },
+            "music_320k.mp3": {
+              "bytes": 4801964,
+              "sha256": "705583aac9d1c3d9a8597b6fbb02775ed13aa376ec8dc78ab98b45f456dc59be"
+            }
+          },
+          "preview": {
+            "path": "previews/19-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "f7e3f8edd702807d332c640f25225e309b61084618b76718509cfe32c04c06a8"
+          }
+        },
+        {
+          "model_slug": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "recipe": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/stable-audio-3-medium-base/recipe.json",
+            "bytes": 5636,
+            "sha256": "19bc39fee1b047b38fbfd511bd8332188b45d20eb9eb36a4328a1c7a6c3e126d"
+          },
+          "workflow": {
+            "path": "themes/19-lifestyle-bgm/19-01/models/stable-audio-3-medium-base/workflow.json",
+            "bytes": 2375,
+            "sha256": "cac440bb4f6b94f54f85c9e5371fac53aa13067389dc3af3f3e77280de14eefe"
+          },
+          "prompt": {
+            "path": "themes/19-lifestyle-bgm/19-01/prompts/stable-audio-3-medium-base.txt",
+            "bytes": 782,
+            "sha256": "9e0ee58cf81839e10766f866fe37a49d4ba83e0c654f76beebce14a3763db13e"
+          },
+          "license": {
+            "name": "Stability AI Community License Agreement",
+            "short": "Stability AI Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+            "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+            "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
+          },
+          "seed": 2026122909,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 120.0,
+          "duration_actual": 120.001,
+          "steps": 50,
+          "cfg": 7.0,
+          "sampler": "lcm",
+          "prompt_id": "9a285563-1533-44f4-b0a7-41ddf8c5bef0",
+          "created": "2026-12-29T20:46:43+08:00",
+          "elapsed_s": 18.03,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 8722565,
+              "sha256": "768717ed7ae7200b3fa128c0916f9094de0955b05f8d50f1ca87f87c0bcf092c"
+            },
+            "master.wav": {
+              "bytes": 34560348,
+              "sha256": "4ed00cf6d99cd15f07e6089b6f41a6b2179d9ead25ada0014ba8b04d3ee88a5c"
+            },
+            "music_320k.mp3": {
+              "bytes": 4802924,
+              "sha256": "10b10fc26315b30fcc923798a0703171b9677bcc9c7fecbcce4b9eae42f42248"
+            }
+          },
+          "preview": {
+            "path": "previews/19-01/stable-audio-3-medium-base.mp3",
+            "bytes": 300974,
+            "sha256": "eb7f3f099128f0d66281a706a68f6620cf7dfa9b3eaf2166e324ff7546c98732"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-29T22:48:49+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "weight_file": [
+            "checkpoints\\ace_music_v1_flash_int8_convrot.safetensors"
+          ],
+          "release_status": "pending_review",
+          "source_wav": "models/ace-music-v1-flash/master.wav",
+          "source_mp3": "models/ace-music-v1-flash/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 120.0
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/19-lifestyle-bgm/19-01/mv/final/19-01_mv.mp4",
+          "bytes": 18625469,
+          "sha256": "a8d6fd72ee46c68712caed0449e2728da2c7797bcbf07d53cfb706d415520689"
+        },
+        "cover": {
+          "path": "themes/19-lifestyle-bgm/19-01/mv/final/cover.jpg",
+          "bytes": 209879,
+          "sha256": "4c18fdc50913abfe39347d1e211bf3aaa09c5fe6903d273981a414b25546ee55"
+        },
+        "storyboard": {
+          "path": "themes/19-lifestyle-bgm/19-01/mv/storyboard.json",
+          "bytes": 19681,
+          "sha256": "e695babd00519f282a59bc9116864699b7a92ed9dd3477ae9db3df97fe86b7b0"
+        },
+        "qa": {
+          "path": "themes/19-lifestyle-bgm/19-01/mv/qa.json",
+          "bytes": 1222,
+          "sha256": "b23404f0822c830587b20c2682caca8b2d0a86900b78e4d8c76918ece5e78b32"
+        },
+        "license_card": {
+          "path": "themes/19-lifestyle-bgm/19-01/mv/license-card.md",
+          "bytes": 3021,
+          "sha256": "bb8931a089950b4c19f3e03c305e5b9e195984672c852521edba675b03373461"
+        },
+        "subs": {
+          "path": "themes/19-lifestyle-bgm/19-01/mv/subs.ass",
+          "bytes": 2629,
+          "sha256": "bc3af66ae7b2c360fbc6fad8d6a2902f02a5a44a65fa14043e96558fcd914fb9"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 8774,
+            "sha256": "57198c68b623b9118f1da8406b61d48395dbc8eef8df80c1ea5e791320ae5820"
+          },
+          "shots": {
+            "bytes": 9757,
+            "sha256": "e3ccee7a69d89c6a1329af390111602d4f39d9179eabd767ff01a19df6c40e6d"
+          }
+        }
+      }
+    },
+    {
+      "theme_id": "20-01",
+      "title": "像素冒险·启程",
+      "category_slug": "20-game-interactive",
+      "vocal": false,
+      "seed": 2026122910,
+      "bpm": 140,
+      "keyscale": "C major",
+      "duration_requested_s": 72.0,
+      "lyric_origin_assertion": null,
+      "lyrics_file": null,
+      "review": {
+        "compare": {
+          "path": "themes/20-game-interactive/20-01/review/compare.json",
+          "bytes": 10039,
+          "sha256": "49578bf2893dbc11c94750621d74138c225a65bf18fbeed039f0d9c4ba553f77"
+        },
+        "best_pick": {
+          "path": "themes/20-game-interactive/20-01/review/best-pick.json",
+          "bytes": 4157,
+          "sha256": "bc6e51b59db217da96301d8175bf99750d331f4b404516e656084005449964de"
+        },
+        "lyric_check": null,
+        "best_model": "minimax-music-3",
+        "public_best_model": "minimax-music-3"
+      },
+      "tracks": [
+        {
+          "model_slug": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "recipe": {
+            "path": "themes/20-game-interactive/20-01/models/ace-step-1-5-xl-turbo/recipe.json",
+            "bytes": 5823,
+            "sha256": "57296227bf3954dc6933df7d6f849ebade50ca0a1f902ab14e01b9912e879b0e"
+          },
+          "workflow": {
+            "path": "themes/20-game-interactive/20-01/models/ace-step-1-5-xl-turbo/workflow.json",
+            "bytes": 3207,
+            "sha256": "d7d9fcff67eef2b90891b8b6bc06cc01b8f6368ccb8e7b6a1d965c8ca03d36b3"
+          },
+          "prompt": {
+            "path": "themes/20-game-interactive/20-01/prompts/ace-step-1-5-xl-turbo.txt",
+            "bytes": 902,
+            "sha256": "7a094ac0483bbd6a614a96679f6f0c9147b1564790be2ec063fa7d374022d890"
+          },
+          "license": {
+            "name": "MIT License",
+            "short": "MIT",
+            "commercial_use": "allowed_unconditional",
+            "revenue_threshold": null,
+            "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+            "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+          },
+          "seed": 2026122910,
+          "bpm": 140,
+          "keyscale": "C major",
+          "duration_requested": 72.0,
+          "duration_actual": 72.0,
+          "steps": 8,
+          "cfg": 2.0,
+          "sampler": "euler",
+          "prompt_id": "a0cc3004-7300-47aa-a1db-063c0806c6ca",
+          "created": "2026-12-29T20:47:07+08:00",
+          "elapsed_s": 18.06,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 8559189,
+              "sha256": "7284418c9e3995416cdcc2ed18e81fb8f9a4ffe51fb6917790597b53fc68b10e"
+            },
+            "master.wav": {
+              "bytes": 20736138,
+              "sha256": "51c9734b8ff13c88a52826aae5bb18332500e487ba212870d4a3c1aef5ccafc6"
+            },
+            "music_320k.mp3": {
+              "bytes": 2881964,
+              "sha256": "4baf193662a2d83fc12987bc743cbc72cc6d437babd243b8fb7c2dda66b62734"
+            }
+          },
+          "preview": {
+            "path": "previews/20-01/ace-step-1-5-xl-turbo.mp3",
+            "bytes": 300974,
+            "sha256": "c03e3467cdcd55b72e5fcf6b61359974310423a09a7ee32d32fd4af543886151"
+          }
+        },
+        {
+          "model_slug": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "recipe": {
+            "path": "themes/20-game-interactive/20-01/models/minimax-music-3/recipe.json",
+            "bytes": 5773,
+            "sha256": "00a83b4567966a8089d7181d772ffa65e20601c2a0ee9e6ee45d2200dedea52b"
+          },
+          "workflow": {
+            "path": "themes/20-game-interactive/20-01/models/minimax-music-3/workflow.json",
+            "bytes": 2980,
+            "sha256": "3494b45c0ad3309b7277cbdc58d0b393733347c428c71a1c4a4c65038981d656"
+          },
+          "prompt": {
+            "path": "themes/20-game-interactive/20-01/prompts/minimax-music-3.txt",
+            "bytes": 1000,
+            "sha256": "bc068545e8eb06a77eea2666489c25fdac6b0c003c36ca5e3330cd6b8f3d52f5"
+          },
+          "license": {
+            "name": "MiniMax-Music3 Community License",
+            "short": "MiniMax-Music3 Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+            "attribution": "界面显著展示 “MiniMax-Music3”",
+            "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+          },
+          "seed": 2026122910,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 72.0,
+          "duration_actual": 71.993,
+          "steps": 30,
+          "cfg": 1.7,
+          "sampler": "euler",
+          "prompt_id": "0f04e5fa-281e-40ad-9eea-a00290375d77",
+          "created": "2026-12-29T20:51:16+08:00",
+          "elapsed_s": 69.38,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 5877866,
+              "sha256": "16d589742c3c7c335cd45501e25e1a59bcc318ada61b669fe8d5b9dfe1ccb550"
+            },
+            "master.wav": {
+              "bytes": 20734260,
+              "sha256": "687309dde7d920bcabe856c931f69b9cde91f501f3132930db9e80a4dae79904"
+            },
+            "music_320k.mp3": {
+              "bytes": 2881964,
+              "sha256": "655eb2e75033bd5346a8431065ca37a57e01fc25451d97a259d660ccc2fa2970"
+            }
+          },
+          "preview": {
+            "path": "previews/20-01/minimax-music-3.mp3",
+            "bytes": 300974,
+            "sha256": "71de5e306bf00fcea8cf00600ea32efb91018c2a75f08362989ce1abddca56ac"
+          }
+        },
+        {
+          "model_slug": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "recipe": {
+            "path": "themes/20-game-interactive/20-01/models/ace-music-v1-flash/recipe.json",
+            "bytes": 5853,
+            "sha256": "e351cccb2b10285cd5713b1b8c4d285fb0056ad3a8c195b1d2b5cfdb015c9d1f"
+          },
+          "workflow": {
+            "path": "themes/20-game-interactive/20-01/models/ace-music-v1-flash/workflow.json",
+            "bytes": 2332,
+            "sha256": "dde321a62626394c3c767073f431dd23d315ee26c49ff8c7add541526766d053"
+          },
+          "prompt": {
+            "path": "themes/20-game-interactive/20-01/prompts/ace-music-v1-flash.txt",
+            "bytes": 932,
+            "sha256": "d16417b6faec1609136c958c148506bd15017343518751fe879c3c158aafa9f1"
+          },
+          "license": {
+            "name": "ACE Music v1 Flash Community License Agreement",
+            "short": "ACE Music v1 Flash Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+            "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+            "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          "seed": 2026122910,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 72.0,
+          "duration_actual": 71.48,
+          "steps": 15,
+          "cfg": "n/a",
+          "sampler": "ab3",
+          "prompt_id": "edd20156-5ae8-4f1c-9e49-ae83ed6e3e58",
+          "created": "2026-12-29T20:48:54+08:00",
+          "elapsed_s": 24.03,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "pending_review",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 9801833,
+              "sha256": "52c3399fa76cc284885fa9cbb888339343c8ff995d45f1ed63653410c320740a"
+            },
+            "master.wav": {
+              "bytes": 20586378,
+              "sha256": "b00c2525798b67139ab44bc35cba71f53ef79984744d03887473f01dd2768100"
+            },
+            "music_320k.mp3": {
+              "bytes": 2861804,
+              "sha256": "fe45b09aa248078d4bd99b359d70549c1f558368b01436481fa3bfbc16aafedb"
+            }
+          },
+          "preview": {
+            "path": "previews/20-01/ace-music-v1-flash.mp3",
+            "bytes": 300974,
+            "sha256": "520cad0e0dc385515e3fc22463533588bbda1b09e0b00765cbea44e8214fc01b"
+          }
+        },
+        {
+          "model_slug": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "recipe": {
+            "path": "themes/20-game-interactive/20-01/models/stable-audio-3-medium-base/recipe.json",
+            "bytes": 5685,
+            "sha256": "bc2e87eec81cb1ec7e6daa4d715a5091763d00537d222d702b16b2bafb23529d"
+          },
+          "workflow": {
+            "path": "themes/20-game-interactive/20-01/models/stable-audio-3-medium-base/workflow.json",
+            "bytes": 2390,
+            "sha256": "4b1110d2be553d48c4eac16b6e771c03c53162d8adb26a94787ee6ba44027db4"
+          },
+          "prompt": {
+            "path": "themes/20-game-interactive/20-01/prompts/stable-audio-3-medium-base.txt",
+            "bytes": 798,
+            "sha256": "4192e755fa7f1601426e3d1133151d6e5e437eaa761a4199d100983cc43d2fcc"
+          },
+          "license": {
+            "name": "Stability AI Community License Agreement",
+            "short": "Stability AI Community",
+            "commercial_use": "allowed_with_conditions",
+            "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+            "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+            "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
+          },
+          "seed": 2026122910,
+          "bpm": null,
+          "keyscale": null,
+          "duration_requested": 72.0,
+          "duration_actual": 71.982,
+          "steps": 50,
+          "cfg": 7.0,
+          "sampler": "lcm",
+          "prompt_id": "eb746282-b6e5-4bc4-b5e7-cb78d70ce702",
+          "created": "2026-12-29T20:49:11+08:00",
+          "elapsed_s": 12.05,
+          "qa_status": "pass",
+          "lyric_gate_pass": null,
+          "release_status": "open",
+          "release_hold": null,
+          "release_status_history": null,
+          "artifacts": {
+            "raw.flac": {
+              "bytes": 6535736,
+              "sha256": "26c38b9f78f4c89d6e9d2add0014cd077aba8aec05e964752bea3b59a4f8e737"
+            },
+            "master.wav": {
+              "bytes": 20730918,
+              "sha256": "eed114ed9b531c0750f8eed50b1e6721a3c6ce3931e5320b99f20f3ecd648321"
+            },
+            "music_320k.mp3": {
+              "bytes": 2881964,
+              "sha256": "9896b0fa94b47c8694b65cc4d9d8103c6813f6f14e8e32be0592e9a9f7cccefa"
+            }
+          },
+          "preview": {
+            "path": "previews/20-01/stable-audio-3-medium-base.mp3",
+            "bytes": 300974,
+            "sha256": "db28b430a96389fe55bdabba99863cfa970c135d1ddfd11e8bb5dd54872d962d"
+          }
+        }
+      ],
+      "mv": {
+        "status": "pass",
+        "checked_at": "2026-12-29T23:02:17+08:00",
+        "shot_count": 12,
+        "total_s": 48.0,
+        "audio": {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "weight_file": [
+            "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+            "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+            "vae\\minimax_music3_dav.safetensors"
+          ],
+          "release_status": "open",
+          "source_wav": "models/minimax-music-3/master.wav",
+          "source_mp3": "models/minimax-music-3/music_320k.mp3",
+          "excerpt_start_s": 0.0,
+          "excerpt_end_s": 48.0,
+          "source_duration_s": 71.99
+        },
+        "keyframes_records": 12,
+        "shot_records": 12,
+        "workflow_files": 24,
+        "final": {
+          "path": "themes/20-game-interactive/20-01/mv/final/20-01_mv.mp4",
+          "bytes": 24001441,
+          "sha256": "50056f2c8d670254db2ecabc1226ce188009c7a42e8382fa2e8ab001ee18c049"
+        },
+        "cover": {
+          "path": "themes/20-game-interactive/20-01/mv/final/cover.jpg",
+          "bytes": 167079,
+          "sha256": "8bc75fc66d5d531f0da6a53f82116d624c5bc2569ac520e72e2f300db0f14921"
+        },
+        "storyboard": {
+          "path": "themes/20-game-interactive/20-01/mv/storyboard.json",
+          "bytes": 20483,
+          "sha256": "f9c6938275f8dd935e63ffd4f0f70fce2d2601222e2ca11099912bee6cdccd81"
+        },
+        "qa": {
+          "path": "themes/20-game-interactive/20-01/mv/qa.json",
+          "bytes": 1225,
+          "sha256": "728362fa3a4c84109426ea132b77282654608c4fe09cd5fae32d926fb912f7f0"
+        },
+        "license_card": {
+          "path": "themes/20-game-interactive/20-01/mv/license-card.md",
+          "bytes": 2782,
+          "sha256": "9f17ba314ace63561440217e2ff8aab643ab862a46b9c0897885f404a84fe98a"
+        },
+        "subs": {
+          "path": "themes/20-game-interactive/20-01/mv/subs.ass",
+          "bytes": 2633,
+          "sha256": "f35c141c90a6d79fde41bccde9ad77210c6b780c2c3829736d252cb777fa4841"
+        },
+        "records": {
+          "keyframes": {
+            "bytes": 8945,
+            "sha256": "37aaeebd9f1b953ac6a3228ffa1a9fc6677f6d08306ab6a23c626aceb0845aaf"
+          },
+          "shots": {
+            "bytes": 9998,
+            "sha256": "d72174b3b45486277a1e5569ac5fdb7883337bbbd93220b71d17f09c3741a4fb"
+          }
+        }
+      }
+    }
+  ],
+  "downloads": {
+    "release_tag": "studio-batch-01",
+    "base": "https://github.com/midicn/ai-music-studio/releases/download/studio-batch-01/",
+    "archives": {
+      "studio-batch-01-open-mp3.zip": {
+        "bytes": 107703347,
+        "sha256": "a437f2bb38714437f78628669b30d2f5da9b1ed41ed1c316c446aa53b40fb457",
+        "url": "https://github.com/midicn/ai-music-studio/releases/download/studio-batch-01/studio-batch-01-open-mp3.zip",
+        "count": 25,
+        "entries": 28,
+        "has_license": true,
+        "has_credits": true,
+        "manifest_schema": "studio-batch-01",
+        "manifest_entries_with_sha256": 25,
+        "pending_leak": []
+      },
+      "studio-batch-01-mv.zip": {
+        "bytes": 183310306,
+        "sha256": "a324f09416359d7ba99edd3784e223a671952918148d059a232eab0418ec20d6",
+        "url": "https://github.com/midicn/ai-music-studio/releases/download/studio-batch-01/studio-batch-01-mv.zip",
+        "count": 9,
+        "entries": 21,
+        "has_license": true,
+        "has_credits": true,
+        "manifest_schema": "v1",
+        "manifest_entries_with_sha256": 18,
+        "pending_leak": []
+      },
+      "studio-batch-01-records.zip": {
+        "self_contained": true,
+        "note": "records 包含本台账/报告，因此台账内不写入其自身 SHA-256/字节数；请以 site-data/downloads.json 与 releases/...zip.sha256 为准。",
+        "count": 625,
+        "entries": 626,
+        "manifest_schema": "music-studio-records/v2",
+        "manifest_entries_with_sha256": 625
+      }
+    }
+  },
+  "feedback": {
+    "ledger_count": 8,
+    "applied_count": 8,
+    "ids": [
+      "fb-2026-12-30-001",
+      "fb-2026-12-30-002",
+      "fb-2026-12-30-003",
+      "fb-2026-12-30-004",
+      "fb-2026-12-30-005",
+      "fb-2026-12-30-006",
+      "fb-2026-12-31-007",
+      "fb-2026-12-31-008"
+    ]
+  },
+  "logs_note": "batches/<batch>/logs 为 2026-12-29 初始轮次日志；4 个人声主题及修复的 MV 以 recipe/qa/records 最终时间戳与 SHA-256 为准。",
+  "checks": {
+    "errors": [],
+    "warnings": [
+      "Open tracks that failed lyric gate (legacy policy; review before next batch): 1-01/ace-step-1-5-xl-turbo, 17-01/minimax-music-3, 18-01/ace-step-1-5-xl-turbo"
+    ],
+    "verified": {
+      "recipes": 36,
+      "workflows_crosschecked": 36,
+      "themes": 10,
+      "mv_shots": 115,
+      "mv_workflows": 230,
+      "feedback_applied": 8,
+      "archives_verified": 3
+    }
+  },
+  "findings": [
+    {
+      "id": "resolved-01",
+      "severity": "high",
+      "status": "resolved_local_pending_release",
+      "title": "4-01 ACE-Step 开放曲目开头出现非预期真人署名且漏唱两行",
+      "evidence": "lyric-check.json + 2026-12-31 full vocal ASR scan; 0–2s “詞曲 李宗盛”; 22/24 lines; held pending_review, preview & export removed"
+    },
+    {
+      "id": "resolved-02",
+      "severity": "medium",
+      "status": "resolved_local",
+      "title": "视觉模型/工具许可未登记、字体缺 OFL、MV 包缺 LICENSE/CREDITS",
+      "evidence": "models/visual-tools-registry.json + licenses/ snapshots + core/fonts/OFL-*.txt + build_downloads.py"
+    },
+    {
+      "id": "resolved-03",
+      "severity": "medium",
+      "status": "resolved_local",
+      "title": "记录包缺少 QA/ASR/逐镜记录/提示词/日志/逐文件哈希；feedback 记录缺 2 条 applied",
+      "evidence": "core/build_downloads.py records v2 manifest; feedback/applied 8/8"
+    },
+    {
+      "id": "open-01",
+      "severity": "info",
+      "status": "disclosure",
+      "title": "并非所有模型都是 OSI 开源无条件商用",
+      "evidence": "仅 ACE-Step 1.5 XL Turbo 为 MIT；MiniMax Music 3 / ACE Music V1 Flash / Stable Audio 3 Medium Base / LTX-2.5 为社区许可（营收门槛、署名、服务化或 AI 透明义务）；Z-Image Turbo 为 Apache-2.0。"
+    },
+    {
+      "id": "open-02",
+      "severity": "info",
+      "status": "disclosure",
+      "title": "初始轮次日志与最终重跑稿不一致",
+      "evidence": "batches/batch-01/logs/README.md 已说明；最终证据为 recipe/workflow/QA/MV 记录与 SHA-256，未伪造重跑日志。"
+    },
+    {
+      "id": "open-03",
+      "severity": "low",
+      "status": "open_quality_note",
+      "title": "仍有 3 首未过歌词门禁的曲目按旧策略保留为 open（非本次法律问题项）",
+      "evidence": "1-01/ace-step-1-5-xl-turbo, 17-01/minimax-music-3, 18-01/ace-step-1-5-xl-turbo"
+    },
+    {
+      "id": "open-04",
+      "severity": "info",
+      "status": "disclosure",
+      "title": "审计与哈希只能证明记录一致与文件未被改动，不能保证零法律风险或版权不侵权",
+      "evidence": "模型输出存在随机性/训练数据记忆可能；AI 代理评审未做人工听审；商用前建议人工复听与律师审阅。"
+    }
+  ]
+}

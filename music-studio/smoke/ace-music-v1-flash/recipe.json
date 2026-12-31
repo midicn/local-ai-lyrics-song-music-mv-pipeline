@@ -1,0 +1,137 @@
+{
+  "theme_id": "smoke",
+  "model_id": "ace-music-v1-flash",
+  "model_name": "ACE Music V1 Flash INT8",
+  "weight_file": [
+    "checkpoints\\ace_music_v1_flash_int8_convrot.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-music-v1-flash",
+    "model_name": "ACE Music V1 Flash INT8",
+    "license": "ACE Music v1 Flash Community License Agreement",
+    "short": "ACE Music v1 Flash Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+    "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+    "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  "prompt_master": "Warm lo-fi hip-hop instrumental, 78 BPM, C major. Mellow electric piano chords, soft vinyl crackle, gentle round bass, laid-back boom-bap drums, subtle tape warmth. Pure instrumental, no vocals, no singing, no lyrics.",
+  "prompt_sent": "Warm lo-fi hip-hop instrumental, 78 BPM, C major. Mellow electric piano chords, soft vinyl crackle, gentle round bass, laid-back boom-bap drums, subtle tape warmth. Pure instrumental, no vocals, no singing, no lyrics.",
+  "lyrics": "",
+  "seed": 20261229,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 12.0,
+  "duration_actual": 12.0,
+  "native_sample_rate": 48000,
+  "steps": 15,
+  "cfg": null,
+  "sampler": "ab3",
+  "prompt_id": "97afbb2a-0863-43cb-92c8-b80d887f7855",
+  "elapsed_s": 12.19,
+  "lufs": -16.0,
+  "true_peak": -3.0,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -12.9,
+    "source_true_peak": 0.1,
+    "gain_db": -3.1,
+    "limiter_used": false,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -3.1,
+        "limiter": false,
+        "lufs": -16.0,
+        "tp": -3.0
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -3.0,
+    "master_lra": 1.0,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -3.0,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 12.0,
+    "seed": 20261229,
+    "sampler": "ab3",
+    "steps": 15,
+    "use_abc": false,
+    "plan_mode": "use supplied plan",
+    "music_temperature": 1.0,
+    "music_top_k": 100,
+    "music_top_p": 0.95,
+    "music_repetition_penalty": 1.2
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 12.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 12.0,
+        "sample_peak_dbfs": 0.0,
+        "clipped_samples": 119,
+        "rms_dbfs": -13.98,
+        "silent_ratio": 0.0
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 12.0,
+        "lufs": -16.0,
+        "true_peak": -3.0,
+        "lra": 1.0,
+        "sample_peak_dbfs": -3.1,
+        "clipped_samples": 0,
+        "rms_dbfs": -17.08,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          -0.00019,
+          -0.00018
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -3.0
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "pending_review",
+  "created": "2026-12-29T20:14:49+08:00",
+  "recipe_required_fields_missing": []
+}

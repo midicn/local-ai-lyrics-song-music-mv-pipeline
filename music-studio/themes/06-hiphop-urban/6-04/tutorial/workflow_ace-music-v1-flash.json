@@ -1,0 +1,75 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ace_music_v1_flash_int8_convrot.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "TextEncodeAceMusicFlash",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "caption": "Lo-fi hip-hop, chillhop instrumental beat, calm, cozy, sleepy, nostalgic, late-night study, 78 BPM, 4/4, F major. Instrumental.\nNo vocals, no singing, no lyrics.\nInstrumentation: mellow Rhodes electric piano chords, dusty vinyl crackle, warm round sub bass, laid-back boom-bap drums with soft swing, brushed snare rim, muted clean guitar licks, subtle tape wow and flutter.\nStructure: vinyl crackle and Rhodes chord loop fade in; relaxed drum groove enters after two bars; A section with Rhodes chords, bass and drums; B section adds soft guitar accents; short breakdown with filtered drums and vinyl sweep; return to full groove; minimal steady changes that loop seamlessly; no dramatic build.\nProduction: warm dusty lo-fi mix, low-pass filtered highs, soft tape saturation, vinyl noise, lazy swung drums, intimate bedroom-headphone atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no bright harsh highs, no EDM, no sudden loud drops.",
+      "lyrics": "",
+      "duration": 120.0,
+      "seed": 2026122905,
+      "use_abc": false,
+      "abc": "",
+      "plan_mode": "use supplied plan",
+      "music_temperature": 1.0,
+      "music_top_k": 100,
+      "music_top_p": 0.95,
+      "music_repetition_penalty": 1.2
+    }
+  },
+  "3": {
+    "class_type": "EmptyAceMusicFlashLatentAudio",
+    "inputs": {
+      "seconds": 120.0,
+      "batch_size": 1
+    }
+  },
+  "4": {
+    "class_type": "SampleAceMusicFlash",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "conditioning": [
+        "2",
+        0
+      ],
+      "seed": 2026122905,
+      "sampler": "ab3",
+      "steps": 15
+    }
+  },
+  "5": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "4",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "5",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/6-04_M3",
+      "format": "flac"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "music-studio/model-id-map/v1",
+  "generated_at": "2026-12-30",
+  "note": "v2 旧代号 → v3 模型全名与稳定 slug 的历史映射。仅用于迁移与追溯，所有业务流程、目录、字段与页面一律使用 slug 或模型全名。",
+  "mappings": {
+    "M1": {
+      "slug": "ace-step-1-5-xl-turbo",
+      "name": "ACE-Step 1.5 XL Turbo",
+      "family": "ACE-Step 1.5",
+      "release_status_default": "open"
+    },
+    "M2": {
+      "slug": "minimax-music-3",
+      "name": "MiniMax Music 3",
+      "family": "MiniMax Music 3",
+      "release_status_default": "open"
+    },
+    "M3": {
+      "slug": "ace-music-v1-flash",
+      "name": "ACE Music V1 Flash INT8",
+      "family": "ACE Music v1 Flash",
+      "release_status_default": "pending_review"
+    },
+    "M4": {
+      "slug": "stable-audio-3-medium-base",
+      "name": "Stable Audio 3 Medium Base",
+      "family": "Stable Audio 3 Medium",
+      "release_status_default": "open"
+    }
+  }
+}

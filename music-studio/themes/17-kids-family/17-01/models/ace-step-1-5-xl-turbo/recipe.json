@@ -1,0 +1,149 @@
+{
+  "theme_id": "17-01",
+  "model_id": "ace-step-1-5-xl-turbo",
+  "model_slug": "ace-step-1-5-xl-turbo",
+  "model_name": "ACE-Step 1.5 XL Turbo",
+  "weight_file": [
+    "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+    "text_encoders\\qwen_4b_ace15.safetensors",
+    "text_encoders\\qwen_0.6b_ace15.safetensors",
+    "vae\\ace_1.5_vae.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "license": "MIT License",
+    "short": "MIT",
+    "commercial_use": "allowed_unconditional",
+    "revenue_threshold": null,
+    "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+    "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+  },
+  "prompt_master": "Chinese children's nursery-rhyme pop song, bright and playful. Mood: childlike, whimsical, sweet, curious, warm. 96 BPM, C major, 4/4 time, target length 75 seconds, language: Mandarin Chinese. Vocal: clear sweet young female lead vocal with a gentle childlike tone, joined by a small group of children singing along on the chorus, cheerful simple articulation, Mandarin Chinese lyrics. Instrumentation: music box and glockenspiel melody, ukulele and light acoustic guitar, bouncy pizzicato strings, soft round bass, light shakers and woodblock percussion, cute synth bells, xylophone. Arrangement: music-box intro with soft woodblock groove; Verse 1 in a simple bouncy lullaby rhythm with ukulele, glockenspiel and soft bass; Chorus adds children's call-and-response group vocals, shakers and pizzicato strings; short xylophone interlude; Verse 2 with light synth bells; final Chorus with full cute instrumentation and children's chorus; short music-box Outro. Production: clean bright children's music production, warm friendly mix, clear vocal, gentle dynamics, no harsh sounds. Avoid: no rap, no rock, no scary low bass, no electronic club beat, no adult romance.",
+  "prompt_sent": "Chinese children's nursery-rhyme pop song, bright and playful, childlike, whimsical, sweet, curious, warm, 96 BPM, C major, 4/4, Lead vocal: clear sweet young female lead vocal with a gentle childlike tone, joined by a small group of children singing along on the chorus, cheerful simple articulation, Mandarin Chinese lyrics, Instruments: music box and glockenspiel melody, ukulele and light acoustic guitar, bouncy pizzicato strings, soft round bass, light shakers and woodblock percussion, cute synth bells, xylophone, Arrangement: music-box intro with soft woodblock groove; Verse 1 in a simple bouncy lullaby rhythm with ukulele, glockenspiel and soft bass; Chorus adds children's call-and-response group vocals, shakers and pizzicato strings; short xylophone interlude; Verse 2 with light synth bells; final Chorus with full cute instrumentation and children's chorus; short music-box Outro, Production: clean bright children's music production, warm friendly mix, clear vocal, gentle dynamics, no harsh sounds, Avoid: no rap, no rock, no scary low bass, no electronic club beat, no adult romance",
+  "lyrics": "[Intro]\n\n[Verse 1]\n小小一朵云 住在山那边\n听见月亮说 今晚有点饿\n它把星星 一颗一颗数着\n踮起脚尖 飘过小河\n\n[Chorus]\n云朵找月亮 穿过彩虹桥\n飘过钟楼 飘过睡着的小镇\n云朵找月亮 月亮笑眯眯\n伸出手来说 我一直在这里\n\n[Verse 2]\n它又变成一只小白兔\n跳进池塘 洗了洗脚丫\n月亮轻轻 落在云朵身旁\n把银色的光 洒满小屋\n\n[Chorus]\n云朵找月亮 穿过彩虹桥\n飘过钟楼 飘过睡着的小镇\n云朵找月亮 月亮笑眯眯\n伸出手来说 我一直在这里\n\n[Outro]\n晚安 云朵 晚安 月亮\n",
+  "seed": 2026122905,
+  "bpm": 96,
+  "keyscale": "C major",
+  "duration_requested": 75.0,
+  "duration_actual": 75.0,
+  "native_sample_rate": 48000,
+  "steps": 8,
+  "cfg": 2.0,
+  "sampler": "euler",
+  "prompt_id": "f4dc8faa-1474-4f74-bc59-315e779553a6",
+  "elapsed_s": 18.04,
+  "lufs": -16.0,
+  "true_peak": -4.1,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -11.9,
+    "source_true_peak": 0.0,
+    "gain_db": -4.1,
+    "limiter_used": false,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -4.1,
+        "limiter": false,
+        "limit_margin_db": 0.6,
+        "lufs": -16.0,
+        "tp": -4.1
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -4.1,
+    "master_lra": 5.2,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -4.1,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "bpm": 96,
+    "keyscale": "C major",
+    "language": "zh",
+    "duration": 75.0,
+    "seed": 2026122905,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "shift": 3.0,
+    "encode_cfg_scale": 2.0,
+    "temperature": 0.85,
+    "top_p": 0.9,
+    "top_k": 0,
+    "min_p": 0.0,
+    "generate_audio_codes": true,
+    "timesignature": "4"
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 75.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 75.0,
+        "sample_peak_dbfs": 0.0,
+        "clipped_samples": 2,
+        "rms_dbfs": -14.54,
+        "silent_ratio": 0.0107
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 75.0,
+        "lufs": -16.0,
+        "true_peak": -4.1,
+        "lra": 5.2,
+        "sample_peak_dbfs": -4.1,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.64,
+        "silent_ratio": 0.016,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 1.2,
+        "dc_offset": [
+          8e-05,
+          0.00035
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -4.1
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "ai_generated": true,
+  "created": "2026-12-30T12:49:51+08:00"
+}

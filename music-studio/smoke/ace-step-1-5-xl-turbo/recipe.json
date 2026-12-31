@@ -1,0 +1,161 @@
+{
+  "theme_id": "smoke",
+  "model_id": "ace-step-1-5-xl-turbo",
+  "model_name": "ACE-Step 1.5 XL Turbo",
+  "weight_file": [
+    "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+    "text_encoders\\qwen_4b_ace15.safetensors",
+    "text_encoders\\qwen_0.6b_ace15.safetensors",
+    "vae\\ace_1.5_vae.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "license": "MIT License",
+    "short": "MIT",
+    "commercial_use": "allowed_unconditional",
+    "revenue_threshold": null,
+    "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+    "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+  },
+  "prompt_master": "Warm lo-fi hip-hop instrumental, 78 BPM, C major. Mellow electric piano chords, soft vinyl crackle, gentle round bass, laid-back boom-bap drums, subtle tape warmth. Pure instrumental, no vocals, no singing, no lyrics.",
+  "prompt_sent": "Warm lo-fi hip-hop instrumental, 78 BPM, C major. Mellow electric piano chords, soft vinyl crackle, gentle round bass, laid-back boom-bap drums, subtle tape warmth. Pure instrumental, no vocals, no singing, no lyrics.",
+  "lyrics": "",
+  "seed": 20261229,
+  "bpm": 78,
+  "keyscale": "C major",
+  "duration_requested": 12.0,
+  "duration_actual": 12.0,
+  "native_sample_rate": 48000,
+  "steps": 8,
+  "cfg": 1.0,
+  "sampler": "euler",
+  "prompt_id": "599dc4a8-7f94-4692-a768-3ee9b3c81a05",
+  "elapsed_s": 12.06,
+  "lufs": -15.8,
+  "true_peak": -1.6,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -17.8,
+    "source_true_peak": 0.0,
+    "gain_db": -1.3,
+    "limiter_used": true,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": 1.8,
+        "limiter": true,
+        "lufs": -16.9,
+        "tp": -1.6
+      },
+      {
+        "it": 1,
+        "gain_db": 2.7,
+        "limiter": false,
+        "lufs": -14.2,
+        "tp": 1.1
+      },
+      {
+        "it": 2,
+        "gain_db": -1.3,
+        "limiter": true,
+        "lufs": -15.8,
+        "tp": -1.6
+      }
+    ],
+    "master_lufs": -15.8,
+    "master_true_peak": -1.6,
+    "master_lra": 18.2,
+    "mp3_lufs": -15.8,
+    "mp3_true_peak": -1.6,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "bpm": 78,
+    "keyscale": "C major",
+    "language": "en",
+    "duration": 12.0,
+    "seed": 20261229,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "shift": 3.0,
+    "encode_cfg_scale": 2.0,
+    "temperature": 0.85,
+    "top_p": 0.9,
+    "top_k": 0,
+    "min_p": 0.0,
+    "generate_audio_codes": true,
+    "timesignature": "4"
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 12.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 12.0,
+        "sample_peak_dbfs": 0.0,
+        "clipped_samples": 360,
+        "rms_dbfs": -20.67,
+        "silent_ratio": 0.1667
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 12.0,
+        "lufs": -15.8,
+        "true_peak": -1.6,
+        "lra": 18.2,
+        "sample_peak_dbfs": -1.6,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.74,
+        "silent_ratio": 0.1667,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 2.0,
+        "dc_offset": [
+          0.00069,
+          0.001
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -15.8,
+        "true_peak": -1.6
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "created": "2026-12-29T20:14:10+08:00",
+  "recipe_required_fields_missing": []
+}

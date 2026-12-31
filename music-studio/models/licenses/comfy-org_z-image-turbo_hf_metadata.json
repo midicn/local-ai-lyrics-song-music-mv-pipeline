@@ -1,0 +1,133 @@
+{
+ "_id": "692651442d28dcd60d675b85",
+ "id": "Comfy-Org/Z-Image-Turbo",
+ "private": false,
+ "library_name": "diffusion-single-file",
+ "tags": [
+  "diffusion-single-file",
+  "comfyui",
+  "base_model:Tongyi-MAI/Z-Image-Turbo",
+  "base_model:finetune:Tongyi-MAI/Z-Image-Turbo",
+  "license:apache-2.0",
+  "region:us"
+ ],
+ "downloads": 21327932,
+ "likes": 1127,
+ "modelId": "Comfy-Org/Z-Image-Turbo",
+ "author": "Comfy-Org",
+ "sha": "6fc90a3b1b653e935a0d175e260736de25b84df5",
+ "lastModified": "2026-09-23T08:02:57.000Z",
+ "gated": false,
+ "disabled": false,
+ "model-index": null,
+ "config": {},
+ "cardData": {
+  "license": "apache-2.0",
+  "tags": [
+   "comfyui",
+   "diffusion-single-file"
+  ],
+  "base_model": [
+   "Tongyi-MAI/Z-Image-Turbo"
+  ]
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes"
+  },
+  {
+   "rfilename": "README.md"
+  },
+  {
+   "rfilename": "split_files/diffusion_models/z_image_turbo_bf16.safetensors"
+  },
+  {
+   "rfilename": "split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors"
+  },
+  {
+   "rfilename": "split_files/diffusion_models/z_image_turbo_nvfp4.safetensors"
+  },
+  {
+   "rfilename": "split_files/loras/z_image_turbo_distill_patch_lora_bf16.safetensors"
+  },
+  {
+   "rfilename": "split_files/text_encoders/qwen_3_4b.safetensors"
+  },
+  {
+   "rfilename": "split_files/text_encoders/qwen_3_4b_fp4_mixed.safetensors"
+  },
+  {
+   "rfilename": "split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors"
+  },
+  {
+   "rfilename": "split_files/vae/ae.safetensors"
+  },
+  {
+   "rfilename": "z_image_convert_original_to_comfy.py"
+  }
+ ],
+ "spaces": [
+  "RioShiina/ImageGen",
+  "dennny123/synth-id-remover",
+  "Kanameishi/ImageGen",
+  "stayexpert/synth-id-remover",
+  "qayotik/ImageGen",
+  "mariaomelchenko/synth-id-remover",
+  "markwil17/ImageGen",
+  "shayanalibakhsh/image-to-image-converter",
+  "ActuallySky/synth-id-remover",
+  "E-Labs-AI/comfyui-text-encoder-vae-list",
+  "ItNero/ImageGen-32",
+  "emanforhelp/model-pulse",
+  "Gramlin/ImageGennew",
+  "Dekonstruktio/Fluxus",
+  "FingerNail/synth-id-remover",
+  "Or1290/LP12",
+  "Ferdi811/synth-id-remover",
+  "Tinchote/ImageGen",
+  "LostBeard/spawngen",
+  "Madras1/Imagineai",
+  "averysmithroll/synth-id-remover",
+  "sa21a/synth-id-remover",
+  "programmersd/zimageturbogguf",
+  "Clock070303/synth-id-remover",
+  "runebloodstone/img_test",
+  "Gramlin/ImageGen",
+  "MuntasirMalek/FreeFakeStudio",
+  "sfdhfdjfg/zzz",
+  "2423eeeraf/synth-id-remover",
+  "jing96963/zzz",
+  "fortyfourforty/synth",
+  "BadDevil/Audiqo",
+  "dippoo/content-engine",
+  "Yumehcaik/synth-id-remover",
+  "Gcuore/synth-id-remover",
+  "oookto/z-image-turbo",
+  "SpaceNugget/virtual-try-on",
+  "8ta67ryfsdas9d78g6fvty/synth-id-remover",
+  "ISAAC1982/ImageGen",
+  "ryuki0x1/synth-id-remover",
+  "mikimikilost/synth-id-remover",
+  "mrhangetsbetter/ImageGen",
+  "ibnetabassum/synth-id-remover261",
+  "ibnetabassum/synth-id-remover",
+  "areyouforrealman/synth-id-remover",
+  "desirel/ImageGen",
+  "Rabger666/ImageGen",
+  "BlueSkyXN/ImageGen-Studio",
+  "Nklin261/ImageGen",
+  "albertobarnabo/free-logo-maker",
+  "shinkinokishin/ImageGen2",
+  "krymwsym4/ImageGen",
+  "Sonicxo/synth-id-remover2",
+  "DollasAndSpence/LP12",
+  "P-ShawsterFR/ImageGen",
+  "TY19980928/My_ImageGen",
+  "MandyDeep/ImageGen",
+  "Gramlin/Image"
+ ],
+ "createdAt": "2025-11-26T01:00:52.000Z",
+ "usedStorage": 42083656464,
+ "hashAlgorithm": "sha1",
+ "storageVersion": 1
+}

@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 704
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Noto Serif SC,42,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,2,0,1,1.8,1.2,2,70,70,44,1
+Style: LyricSmall,Noto Serif SC,34,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,1,0,1,1.6,1.0,2,70,70,44,1
+Style: Title,Noto Serif SC,64,&H00FFFFFF,&H000000FF,&H00201410,&H90000000,-1,0,0,0,100,100,6,0,1,2.2,2.0,7,64,0,52,1
+Style: SubTitle,Noto Sans SC,22,&H00F2F2F2,&H000000FF,&H00201812,&H80000000,0,0,0,0,100,100,2,0,1,1.2,0.8,7,68,0,136,1
+Style: EndCard,Noto Sans SC,22,&H00FFFFFF,&H000000FF,&H00181210,&H90000000,0,0,0,0,100,100,1,0,1,1.2,1.0,2,70,70,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:03.40,Title,,0,0,0,,{\fad(450,500)}新品上架
+Dialogue: 1,0:00:00.35,0:00:03.40,SubTitle,,0,0,0,,{\fad(450,500)}New Arrival  ·  AI 音乐工坊 示范 MV
+Dialogue: 0,0:00:00.12,0:00:02.26,Lyric,,0,0,0,,{\fad(180,220)}叮咚 新品来报到
+Dialogue: 0,0:00:02.32,0:00:04.60,Lyric,,0,0,0,,{\fad(180,220)}好物上架 手快的人先挑
+Dialogue: 0,0:00:04.66,0:00:07.06,Lyric,,0,0,0,,{\fad(180,220)}今天下单 明天就微笑
+Dialogue: 0,0:00:07.12,0:00:10.32,Lyric,,0,0,0,,{\fad(180,220)}点亮生活 每一秒
+Dialogue: 0,0:00:14.34,0:00:16.92,Lyric,,0,0,0,,{\fad(180,220)}叮咚 新品来报到
+Dialogue: 0,0:00:16.98,0:00:19.34,Lyric,,0,0,0,,{\fad(180,220)}好物上架 手快的人先挑
+Dialogue: 0,0:00:19.40,0:00:21.40,Lyric,,0,0,0,,{\fad(180,220)}品质好价 一个都不少
+Dialogue: 0,0:00:21.46,0:00:24.10,Lyric,,0,0,0,,{\fad(180,220)}现在就把快乐打包
+Dialogue: 0,0:00:24.16,0:00:24.95,Lyric,,0,0,0,,{\fad(180,220)}上新啦！
+Dialogue: 2,0:00:25.20,0:00:27.95,EndCard,,0,0,0,,{\fad(400,700)}本地开源模型生成 · 音乐 minimax-music-3 MiniMax Music 3 · 关键帧 Z-Image Turbo · 视频 LTX-2.5\N{\fs20}AI 生成内容 · 模型许可允许免费商用（附条件）· 不保证独占版权

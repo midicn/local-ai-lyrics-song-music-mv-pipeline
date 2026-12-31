@@ -1,0 +1,94 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "stable_audio_3_medium_base.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "t5gemma_b_b_ul2.safetensors",
+      "type": "stable_audio",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Instrumental, no vocals, no singing, no lyrics, no rap. Classic vocal-free house music, four-on-the-floor club house, energetic, euphoric, hypnotic, confident, midnight dancefloor. 124 BPM, A minor, 4/4, 120 seconds. punchy four-on-the-floor kick, off-beat open hi-hat, tight claps and shakers, rubbery synth bassline, plucky piano stab chords, filtered warm chord pads, risers and white-noise sweeps, cowbell accents. sparse filtered intro with pad; kick and bass enter with steady groove; piano stab hook drops at sixteen bars; breakdown with filtered pads, riser and snare roll; main drop returns with full drums, bass and piano stabs; second break with percussive fills; steady club DJ loop outro on the groove. tight modern club house mix, heavy but clean kick, wide stereo synths, bright open hats, deep controlled bass, club PA punch.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "EmptyLatentAudio",
+    "inputs": {
+      "seconds": 120.0,
+      "batch_size": 1
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 2026122906,
+      "steps": 50,
+      "cfg": 7.0,
+      "sampler_name": "lcm",
+      "scheduler": "simple",
+      "positive": [
+        "3",
+        0
+      ],
+      "negative": [
+        "4",
+        0
+      ],
+      "latent_image": [
+        "5",
+        0
+      ],
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "8": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "7",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/11-01_M4",
+      "format": "flac"
+    }
+  }
+}

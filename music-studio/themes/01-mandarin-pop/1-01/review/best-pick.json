@@ -1,0 +1,166 @@
+{
+  "theme_id": "1-01",
+  "title": "甜系流行情歌·夏夜告白",
+  "best_model": "minimax-music-3",
+  "model_slug": "minimax-music-3",
+  "model_name": "MiniMax Music 3",
+  "total": 45.0,
+  "dimensions": {
+    "fit": 8.3,
+    "arrangement": 8.6,
+    "vocal_or_melody": 8.9,
+    "dynamics": 9.7,
+    "flaw_control": 9.5
+  },
+  "release_status": "open",
+  "lyric": {
+    "coverage": 1.0,
+    "lines_matched": 25,
+    "lines_total": 25,
+    "gate_pass": true,
+    "gate_threshold": 1.0,
+    "missing_lines": [],
+    "token_coverage": 0.98
+  },
+  "audio": {
+    "master_wav": "models/minimax-music-3/master.wav",
+    "mp3": "models/minimax-music-3/music_320k.mp3",
+    "raw_flac": "models/minimax-music-3/raw.flac"
+  },
+  "reason": "自动评审首选 minimax-music-3（MiniMax Music 3）：五维合计 45.0/50，风格/场景贴合度 8.3、编曲层次 8.6、人声/旋律质量 8.9、动态与情绪推进 9.7、瑕疵控制 9.5；本地 ASR 歌词检查 25/25 行（覆盖率 100%，门禁 通过，缺失行 []）。说明：本批次无人工试听，五维评分为基于声学代理指标（BPM/时长/循环衔接、频段平衡与立体声宽度、人声频段占比与调制、动态推进、客观瑕疵）的自动评审；人声主题优先要求歌词完整度（缺失行越少越优先），建议定稿前人工复听确认。",
+  "rejected_models": [],
+  "decided_at": "2026-12-30T12:53:39+08:00",
+  "selection_basis": "automated_proxy_review+local_lyric_check",
+  "best_pick": {
+    "model_slug": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "total": 45.0,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 8.6,
+      "vocal_or_melody": 8.9,
+      "dynamics": 9.7,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "lyric": {
+      "coverage": 1.0,
+      "lines_matched": 25,
+      "lines_total": 25,
+      "gate_pass": true,
+      "gate_threshold": 1.0,
+      "missing_lines": [],
+      "token_coverage": 0.98
+    },
+    "audio": {
+      "master_wav": "models/minimax-music-3/master.wav",
+      "mp3": "models/minimax-music-3/music_320k.mp3",
+      "raw_flac": "models/minimax-music-3/raw.flac"
+    }
+  },
+  "public_best_pick": {
+    "model_slug": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "total": 45.0,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 8.6,
+      "vocal_or_melody": 8.9,
+      "dynamics": 9.7,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "lyric": {
+      "coverage": 1.0,
+      "lines_matched": 25,
+      "lines_total": 25,
+      "gate_pass": true,
+      "gate_threshold": 1.0,
+      "missing_lines": [],
+      "token_coverage": 0.98
+    },
+    "audio": {
+      "master_wav": "models/minimax-music-3/master.wav",
+      "mp3": "models/minimax-music-3/music_320k.mp3",
+      "raw_flac": "models/minimax-music-3/raw.flac"
+    }
+  },
+  "public_best_model": "minimax-music-3",
+  "scores": {
+    "ace-step-1-5-xl-turbo": {
+      "total": 45.6,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false,
+      "lyric": {
+        "coverage": 0.92,
+        "lines_matched": 23,
+        "lines_total": 25,
+        "gate_pass": false,
+        "gate_threshold": 1.0,
+        "missing_lines": [
+          2,
+          3
+        ],
+        "token_coverage": 0.8756
+      }
+    },
+    "minimax-music-3": {
+      "total": 45.0,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 8.6,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false,
+      "lyric": {
+        "coverage": 1.0,
+        "lines_matched": 25,
+        "lines_total": 25,
+        "gate_pass": true,
+        "gate_threshold": 1.0,
+        "missing_lines": [],
+        "token_coverage": 0.98
+      }
+    },
+    "ace-music-v1-flash": {
+      "total": 45.0,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.1,
+        "flaw_control": 9.5
+      },
+      "release_status": "pending_review",
+      "rejected": false,
+      "lyric": {
+        "coverage": 1.0,
+        "lines_matched": 25,
+        "lines_total": 25,
+        "gate_pass": true,
+        "gate_threshold": 1.0,
+        "missing_lines": [],
+        "token_coverage": 0.9664
+      }
+    }
+  },
+  "lyric_check": {
+    "enabled": true,
+    "gate_threshold": 1.0,
+    "asr_model": "faster-whisper-small"
+  },
+  "method": "automated five-dimension proxy review (no human listening) + local ASR lyric completeness gate",
+  "notes": [
+    "自动首选仅供参考，建议人工复听确认；人声主题先过本地 ASR 歌词完整度门禁（全部歌词行被唱到，漏行即不通过），再按五维总分排序；公开首选只在 release_status=open 且过歌词门禁的合格曲目中排序。"
+  ]
+}

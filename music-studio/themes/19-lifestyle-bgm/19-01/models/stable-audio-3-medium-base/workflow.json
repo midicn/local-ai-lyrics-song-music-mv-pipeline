@@ -1,0 +1,94 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "stable_audio_3_medium_base.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "t5gemma_b_b_ul2.safetensors",
+      "type": "stable_audio",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Instrumental, no vocals, no singing, no lyrics, no rap. Rainy-night study lo-fi beat, ambient lo-fi hip-hop with soft piano, calm, focused, cozy, quiet, rainy midnight. 72 BPM, F major, 4/4, 120 seconds. soft felt piano melody, warm vinyl crackle, gentle rain-on-window ambience, soft kick and rimshot lo-fi drums, mellow upright bass, subtle warm pad, distant soft thunder. rain ambience and felt piano intro; soft lo-fi beat enters with upright bass; A section piano melody with rain and drums; B section adds warm pad and sparse guitar harmonics; gentle breakdown with rain and piano only; soft groove returns; fade back into rain for a seamless loop. soft warm lo-fi mix, rain ambience blended tastefully, gentle compression, cozy study atmosphere, non-distracting, no vocals.",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "",
+      "clip": [
+        "2",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "EmptyLatentAudio",
+    "inputs": {
+      "seconds": 120.0,
+      "batch_size": 1
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 2026122909,
+      "steps": 50,
+      "cfg": 7.0,
+      "sampler_name": "lcm",
+      "scheduler": "simple",
+      "positive": [
+        "3",
+        0
+      ],
+      "negative": [
+        "4",
+        0
+      ],
+      "latent_image": [
+        "5",
+        0
+      ],
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "6",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "8": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "7",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/19-01_M4",
+      "format": "flac"
+    }
+  }
+}

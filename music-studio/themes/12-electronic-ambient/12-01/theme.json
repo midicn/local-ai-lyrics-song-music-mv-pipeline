@@ -1,0 +1,95 @@
+{
+  "theme_id": "12-01",
+  "name": "12-01 Synthwave·霓虹公路",
+  "title": "Synthwave·霓虹公路",
+  "category_id": "12",
+  "category_name": "电子氛围 / Synthwave / Chill / 实验",
+  "category_slug": "12-electronic-ambient",
+  "batch": 1,
+  "vocal": false,
+  "vocal_type": "器乐",
+  "vocal_desc": "",
+  "language": "unknown",
+  "language_name": "none",
+  "bpm": 104,
+  "keyscale": "E minor",
+  "timesignature": "4",
+  "duration_requested_s": 120.0,
+  "loop": true,
+  "seed": 2026122907,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "tracks_expected": 4,
+  "structure": [
+    "Pad arpeggio intro",
+    "Drum machine + bass",
+    "Main synth lead theme",
+    "B: octave arps + toms",
+    "Filtered breakdown",
+    "Full main theme",
+    "Loop outro groove"
+  ],
+  "lyrics_file": null,
+  "brief": {
+    "style": "Retro 1980s synthwave, outrun electronic instrumental",
+    "mood": "nostalgic, futuristic, cinematic, driving, neon night",
+    "vocal_details": "Instrumental only, no vocals, no singing, no lyrics, no rap",
+    "instrumentation": "analog synth bass arpeggio, gated-reverb snare, punchy 80s drum machine kick, glossy Juno-style pad chords, bright saw-wave lead melody, bell pluck arpeggios, tom fills",
+    "arrangement": "intro with shimmering pad and filtered arpeggio; drum machine and bass arpeggio enter; main synth lead melody soars after eight bars; B section adds octave arpeggios and tom fills; short filtered breakdown with pad and reverse cymbal; full main theme returns with layered saw lead and gated snare; loop-friendly outro groove",
+    "production": "glossy retro 80s mix, gated-reverb snare, wide chorus pads, tape saturation, analog warmth, cinematic neon night-drive atmosphere",
+    "avoid": "no vocals, no singing, no lyrics, no rap, no modern dubstep, no acoustic drums, no harsh noise"
+  },
+  "prompt_master": "Retro 1980s synthwave, outrun electronic instrumental. Mood: nostalgic, futuristic, cinematic, driving, neon night. 104 BPM, E minor, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: analog synth bass arpeggio, gated-reverb snare, punchy 80s drum machine kick, glossy Juno-style pad chords, bright saw-wave lead melody, bell pluck arpeggios, tom fills. Arrangement: intro with shimmering pad and filtered arpeggio; drum machine and bass arpeggio enter; main synth lead melody soars after eight bars; B section adds octave arpeggios and tom fills; short filtered breakdown with pad and reverse cymbal; full main theme returns with layered saw lead and gated snare; loop-friendly outro groove. Production: glossy retro 80s mix, gated-reverb snare, wide chorus pads, tape saturation, analog warmth, cinematic neon night-drive atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no modern dubstep, no acoustic drums, no harsh noise.",
+  "mv_direction": {
+    "concept": "霓虹公路夜行：80 年代跑车沿笔直公路驶向落日网格地平线，棕榈树与霓虹路牌向后掠过，磁带卡座与后视镜反光穿插。",
+    "scenes": [
+      "跑车驶向落日地平线",
+      "网格山脉与紫红夕阳",
+      "棕榈树剪影与霓虹路牌",
+      "车内磁带卡座与仪表盘",
+      "后视镜里的霓虹灯带",
+      "远景激光公路"
+    ],
+    "palette": "紫红夕阳、霓虹青、热粉与深蓝",
+    "style": "80 年代复古未来主义 outrun 美学，CRT 扫描线、轻微色差、合成波插画与实拍感结合"
+  },
+  "tags": {
+    "purpose": [
+      "纯欣赏",
+      "车载"
+    ],
+    "style": [
+      "Synthwave"
+    ],
+    "region": [
+      "全球/无地域"
+    ],
+    "form": [
+      "场景循环 BGM"
+    ],
+    "mood": [
+      "未来",
+      "复古",
+      "自由"
+    ],
+    "mv_scene": [
+      "赛博夜景",
+      "复古胶片"
+    ],
+    "spec": {
+      "duration_s": 120,
+      "duration_bin": "1-2min",
+      "loop": "可循环",
+      "bpm": 104,
+      "bpm_bin": "100-120",
+      "language": "unknown",
+      "vocal_type": "器乐"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00"
+}

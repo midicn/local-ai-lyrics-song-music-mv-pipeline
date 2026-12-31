@@ -1,0 +1,20 @@
+{
+  "id": "fb-2026-12-30-002",
+  "kind": "bug_fix",
+  "subsystem": "mv_compose",
+  "title": "MV 合成 ffmpeg concat 相对路径失败（18-01）",
+  "theme_ids": ["18-01"],
+  "model_slugs": ["ace-music-v1-flash"],
+  "found_in": "batch-01",
+  "symptom": "18-01 在拼接镜头片段阶段 ffmpeg concat 报相对路径无法定位输入文件，MV 合成中断。",
+  "root_cause": "concat 列表里写入的是相对工作目录的路径；调用 ffmpeg 时 cwd 与列表期望目录不一致。",
+  "fix": "mv_worker.py 写 concat 列表前把片段路径统一解析为绝对路径。",
+  "files_changed": ["core/mv_worker.py"],
+  "verification": "18-01 MV 重跑合成成功，成片 QA 通过。",
+  "status": "applied",
+  "verified_on": "2026-12-29",
+  "backfilled_on": "2026-12-30",
+  "reusable_lesson": "交给外部 CLI 的清单文件一律写绝对路径，避免 cwd 变化导致不可复现的路径错误。",
+  "site_targets": ["ai:/studio/fixes/mv-concat-relative-path", "studio:/pipelines/"],
+  "evidence": ["batches/batch-01/验收报告.md", "themes/18-commercial-brand/18-01/mv/qa.json"]
+}

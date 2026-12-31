@@ -1,0 +1,140 @@
+{
+  "theme_id": "6-04",
+  "model_id": "minimax-music-3",
+  "model_name": "MiniMax Music 3",
+  "weight_file": [
+    "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+    "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+    "vae\\minimax_music3_dav.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "license": "MiniMax-Music3 Community License",
+    "short": "MiniMax-Music3 Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+    "attribution": "界面显著展示 “MiniMax-Music3”",
+    "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+  },
+  "prompt_master": "Lo-fi hip-hop, chillhop instrumental beat. Mood: calm, cozy, sleepy, nostalgic, late-night study. 78 BPM, F major, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: mellow Rhodes electric piano chords, dusty vinyl crackle, warm round sub bass, laid-back boom-bap drums with soft swing, brushed snare rim, muted clean guitar licks, subtle tape wow and flutter. Arrangement: vinyl crackle and Rhodes chord loop fade in; relaxed drum groove enters after two bars; A section with Rhodes chords, bass and drums; B section adds soft guitar accents; short breakdown with filtered drums and vinyl sweep; return to full groove; minimal steady changes that loop seamlessly; no dramatic build. Production: warm dusty lo-fi mix, low-pass filtered highs, soft tape saturation, vinyl noise, lazy swung drums, intimate bedroom-headphone atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no bright harsh highs, no EDM, no sudden loud drops.",
+  "prompt_sent": "Global Metadata: Lo-fi hip-hop, chillhop instrumental beat. Mood: calm, cozy, sleepy, nostalgic, late-night study. 78 BPM, F major, 4/4. Target length 120 seconds.\nVocal Details: Instrumental only, no vocals, no lyrics.\nArrangement: Instrumentation: mellow Rhodes electric piano chords, dusty vinyl crackle, warm round sub bass, laid-back boom-bap drums with soft swing, brushed snare rim, muted clean guitar licks, subtle tape wow and flutter. Structure: vinyl crackle and Rhodes chord loop fade in; relaxed drum groove enters after two bars; A section with Rhodes chords, bass and drums; B section adds soft guitar accents; short breakdown with filtered drums and vinyl sweep; return to full groove; minimal steady changes that loop seamlessly; no dramatic build. Production: warm dusty lo-fi mix, low-pass filtered highs, soft tape saturation, vinyl noise, lazy swung drums, intimate bedroom-headphone atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no bright harsh highs, no EDM, no sudden loud drops.",
+  "lyrics": "[Instrumental]",
+  "seed": 2026122905,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 120.0,
+  "duration_actual": 119.989,
+  "native_sample_rate": 44100,
+  "steps": 30,
+  "cfg": 1.7,
+  "sampler": "euler",
+  "prompt_id": "b00ea127-39e1-4d51-8814-8124d7d1b110",
+  "elapsed_s": 90.29,
+  "lufs": -16.1,
+  "true_peak": -1.4,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -16.7,
+    "source_true_peak": 0.0,
+    "gain_db": 0.7,
+    "limiter_used": true,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": 0.7,
+        "limiter": true,
+        "lufs": -16.1,
+        "tp": -1.4
+      }
+    ],
+    "master_lufs": -16.1,
+    "master_true_peak": -1.4,
+    "master_lra": 6.9,
+    "mp3_lufs": -16.1,
+    "mp3_true_peak": -1.4,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 120.0,
+    "seed": 2026122905,
+    "steps": 30,
+    "cfg": 1.7,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "encode_cfg_scale": 1.7,
+    "top_k": 50,
+    "tile_size": 1536,
+    "overlap": 64
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 120.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 44100,
+        "channels": 2,
+        "duration_actual": 119.989,
+        "sample_peak_dbfs": -0.0,
+        "clipped_samples": 6,
+        "rms_dbfs": -19.38,
+        "silent_ratio": 0.0
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 119.989,
+        "lufs": -16.1,
+        "true_peak": -1.4,
+        "lra": 6.9,
+        "sample_peak_dbfs": -1.6,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.79,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          0.0009,
+          0.00103
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.1,
+        "true_peak": -1.4
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "ai_generated": true,
+  "created": "2026-12-29T20:31:48+08:00",
+  "model_slug": "minimax-music-3"
+}

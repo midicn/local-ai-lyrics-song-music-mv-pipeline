@@ -1,0 +1,96 @@
+{
+  "theme_id": "19-01",
+  "name": "19-01 雨夜书房·Lo-fi 学习",
+  "title": "雨夜书房·Lo-fi 学习",
+  "category_id": "19",
+  "category_name": "生活 / 功能 / 疗愈 BGM",
+  "category_slug": "19-lifestyle-bgm",
+  "batch": 1,
+  "vocal": false,
+  "vocal_type": "器乐",
+  "vocal_desc": "",
+  "language": "unknown",
+  "language_name": "none",
+  "bpm": 72,
+  "keyscale": "F major",
+  "timesignature": "4",
+  "duration_requested_s": 120.0,
+  "loop": true,
+  "seed": 2026122909,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "tracks_expected": 4,
+  "structure": [
+    "Rain + felt piano intro",
+    "A: soft beat + piano",
+    "B: pad + guitar harmonic",
+    "Rain + piano breakdown",
+    "A' soft groove",
+    "Rain fade loop"
+  ],
+  "lyrics_file": null,
+  "brief": {
+    "style": "Rainy-night study lo-fi beat, ambient lo-fi hip-hop with soft piano",
+    "mood": "calm, focused, cozy, quiet, rainy midnight",
+    "vocal_details": "Instrumental only, no vocals, no singing, no lyrics, no rap",
+    "instrumentation": "soft felt piano melody, warm vinyl crackle, gentle rain-on-window ambience, soft kick and rimshot lo-fi drums, mellow upright bass, subtle warm pad, distant soft thunder",
+    "arrangement": "rain ambience and felt piano intro; soft lo-fi beat enters with upright bass; A section piano melody with rain and drums; B section adds warm pad and sparse guitar harmonics; gentle breakdown with rain and piano only; soft groove returns; fade back into rain for a seamless loop",
+    "production": "soft warm lo-fi mix, rain ambience blended tastefully, gentle compression, cozy study atmosphere, non-distracting, no vocals",
+    "avoid": "no vocals, no singing, no lyrics, no rap, no loud drums, no harsh highs, no sudden jumpscare"
+  },
+  "prompt_master": "Rainy-night study lo-fi beat, ambient lo-fi hip-hop with soft piano. Mood: calm, focused, cozy, quiet, rainy midnight. 72 BPM, F major, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: soft felt piano melody, warm vinyl crackle, gentle rain-on-window ambience, soft kick and rimshot lo-fi drums, mellow upright bass, subtle warm pad, distant soft thunder. Arrangement: rain ambience and felt piano intro; soft lo-fi beat enters with upright bass; A section piano melody with rain and drums; B section adds warm pad and sparse guitar harmonics; gentle breakdown with rain and piano only; soft groove returns; fade back into rain for a seamless loop. Production: soft warm lo-fi mix, rain ambience blended tastefully, gentle compression, cozy study atmosphere, non-distracting, no vocals. Avoid: no vocals, no singing, no lyrics, no rap, no loud drums, no harsh highs, no sudden jumpscare.",
+  "mv_direction": {
+    "concept": "雨夜书房：暖黄台灯下翻开的书页与钢笔，窗上雨滴缓缓滑落，窗外街灯被雨晕开，热茶冒着白气，书架小灯安静亮着。",
+    "scenes": [
+      "雨夜书房全景",
+      "台灯与翻开的书页",
+      "钢笔在纸上写字",
+      "窗上雨滴与街灯散景",
+      "热茶蒸汽",
+      "书架与暖灯",
+      "窗外湿漉漉的巷子"
+    ],
+    "palette": "暖黄灯光、墨蓝夜色、木棕与雨雾灰",
+    "style": "安静治愈的细腻插画/写实混合风，柔和景深、慢镜头、雨丝与蒸汽细节"
+  },
+  "tags": {
+    "purpose": [
+      "学习办公",
+      "睡眠疗愈"
+    ],
+    "style": [
+      "Lo-fi Hip-Hop",
+      "Ambient"
+    ],
+    "region": [
+      "全球/无地域"
+    ],
+    "form": [
+      "场景循环 BGM"
+    ],
+    "mood": [
+      "平静",
+      "放松",
+      "孤独"
+    ],
+    "mv_scene": [
+      "城市街拍",
+      "抽象视觉"
+    ],
+    "spec": {
+      "duration_s": 120,
+      "duration_bin": "1-2min",
+      "loop": "可循环",
+      "bpm": 72,
+      "bpm_bin": "60-80",
+      "language": "unknown",
+      "vocal_type": "器乐"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00"
+}

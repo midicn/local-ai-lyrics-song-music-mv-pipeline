@@ -1,0 +1,49 @@
+{
+  "theme_id": "17-01",
+  "status": "pass",
+  "checks": {
+    "final_exists": true,
+    "decode_ok": true,
+    "resolution_1280x704": true,
+    "fps_24": true,
+    "has_audio_aac_48k": true,
+    "duration_within_0.6s": true,
+    "audio_loudness_ok": true,
+    "cover_exists": true,
+    "storyboard_exists": true,
+    "license_card_exists": true,
+    "all_keyframes": true,
+    "all_shots": true,
+    "subs_ass": true
+  },
+  "failed": [],
+  "details": {
+    "decode_error": "",
+    "video": {
+      "codec": "h264",
+      "width": 1280,
+      "height": 704,
+      "fps": 24.0
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "layout": "stereo"
+    },
+    "duration_s": 48.0,
+    "audio_lufs": -16.5,
+    "audio_true_peak": -4.1
+  },
+  "spec": {
+    "width": 1280,
+    "height": 704,
+    "fps": 24,
+    "shot_s": 4.0,
+    "total_s": 48.0,
+    "shot_count": 12,
+    "format": "MP4 H.264 yuv420p + AAC 320k"
+  },
+  "checked_at": "2026-12-30T12:54:45+08:00",
+  "file": "C:\\Users\\lingyan\\Desktop\\midicn\\content\\local-ai-lyrics-song-music-mv-pipeline\\music-studio\\themes\\17-kids-family\\17-01\\mv\\final\\17-01_mv.mp4",
+  "size_mb": 14.99
+}

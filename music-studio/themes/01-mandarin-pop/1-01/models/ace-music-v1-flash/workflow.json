@@ -1,0 +1,75 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ace_music_v1_flash_int8_convrot.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "TextEncodeAceMusicFlash",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "caption": "Sweet Mandarin pop love song, bright summery pop with light electro-pop sparkle, sweet, romantic, breezy, youthful, shy but excited, 96 BPM, 4/4, G major. Vocals in Mandarin Chinese.\nVocal: young female lead vocal, clear sweet light timbre, soft breathy intimacy in verses, lifted airy chorus with light doubled harmonies, natural vibrato, Mandarin Chinese lyrics.\nInstrumentation: clean electric guitar arpeggios, warm plucked synth pad, soft round bass, light acoustic-electronic pop drums with crisp claps and shakers, glockenspiel sparkles, subtle Rhodes chords.\nStructure: short gentle intro with summer-night ambience and guitar arpeggio; Verse 1 intimate with guitar, bass and soft kick; Pre-Chorus adds rising pad and tighter hats; Chorus opens with full pop drums, bass groove, sparkling glockenspiel and a catchy vocal harmony hook; Verse 2 fuller with Rhodes and light percussion; second Chorus adds synth answer phrases; Bridge drops to half-time with warm pad and piano; final Chorus big with layered harmonies and bright countermelody; short sweet Outro on guitar and a whispered vocal tag.\nProduction: modern glossy Mandarin pop mix, warm low end, crisp airy highs, wide stereo chorus, intimate vocal reverb with light delay, polished radio-ready master. Avoid: no rap, no heavy distortion, no rock guitars, no EDM drops, no sad or dark tone.",
+      "lyrics": "[Intro]\n\n[Verse 1]\n晚风把蝉声 吹得很轻\n你走在左边 影子靠得很近\n便利店门口 汽水冒着冰\n我数着路灯 不敢看你的眼睛\n\n[Pre-Chorus]\n你说今晚的星星 像谁的心事\n我攥紧了衣角 练习了千遍的句子\n\n[Chorus]\n趁这夏夜正好 我想对你告白\n把藏了一整个季节的喜欢 都说出来\n你笑起来 像橘子汽水冒泡的节拍\n每一个气泡 都是我心动的公开\n\n[Verse 2]\n操场边的秋千 还荡着余温\n单车后座 绕过慢慢亮起的城\n耳机分你一边 循环着晚风\n你说这条路 今晚好像特别短\n\n[Chorus]\n趁这夏夜正好 我想对你告白\n把藏了一整个季节的喜欢 都说出来\n你笑起来 像橘子汽水冒泡的节拍\n每一个气泡 都是我心动的公开\n\n[Bridge]\n如果明年的夏天 还能并肩走\n我想把这句话 再说一遍给你听\n\n[Chorus]\n趁这夏夜正好 我想对你告白\n把藏了一整个季节的喜欢 都说出来\n你笑起来 像星星落进汽水的节拍\n每一个气泡 都是我心动的公开\n\n[Outro]\n趁这夏夜正好 我喜欢你\n",
+      "duration": 150.0,
+      "seed": 2026122901,
+      "use_abc": false,
+      "abc": "",
+      "plan_mode": "use supplied plan",
+      "music_temperature": 1.0,
+      "music_top_k": 100,
+      "music_top_p": 0.95,
+      "music_repetition_penalty": 1.2
+    }
+  },
+  "3": {
+    "class_type": "EmptyAceMusicFlashLatentAudio",
+    "inputs": {
+      "seconds": 150.0,
+      "batch_size": 1
+    }
+  },
+  "4": {
+    "class_type": "SampleAceMusicFlash",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "conditioning": [
+        "2",
+        0
+      ],
+      "seed": 2026122901,
+      "sampler": "ab3",
+      "steps": 15
+    }
+  },
+  "5": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "4",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "5",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/1-01_ace-music-v1-flash",
+      "format": "flac"
+    }
+  }
+}

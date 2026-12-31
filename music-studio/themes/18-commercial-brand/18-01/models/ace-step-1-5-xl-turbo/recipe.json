@@ -1,0 +1,149 @@
+{
+  "theme_id": "18-01",
+  "model_id": "ace-step-1-5-xl-turbo",
+  "model_slug": "ace-step-1-5-xl-turbo",
+  "model_name": "ACE-Step 1.5 XL Turbo",
+  "weight_file": [
+    "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+    "text_encoders\\qwen_4b_ace15.safetensors",
+    "text_encoders\\qwen_0.6b_ace15.safetensors",
+    "vae\\ace_1.5_vae.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "license": "MIT License",
+    "short": "MIT",
+    "commercial_use": "allowed_unconditional",
+    "revenue_threshold": null,
+    "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+    "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+  },
+  "prompt_master": "Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle. Mood: energetic, cheerful, fresh, confident, instantly catchy. 120 BPM, F major, 4/4 time, target length 30 seconds, language: Mandarin Chinese. Vocal: young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics. Instrumentation: punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion. Arrangement: very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit. Production: modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second. Avoid: no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass.",
+  "prompt_sent": "Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle, energetic, cheerful, fresh, confident, instantly catchy, 120 BPM, F major, 4/4, Lead vocal: young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics, Instruments: punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion, Arrangement: very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit, Production: modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second, Avoid: no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass",
+  "lyrics": "[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n今天下单 明天就微笑\n点亮生活 每一秒\n\n[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n品质好价 一个都不少\n现在就把快乐打包\n\n[Outro]\n上新啦！\n",
+  "seed": 2026122905,
+  "bpm": 120,
+  "keyscale": "F major",
+  "duration_requested": 30.0,
+  "duration_actual": 30.0,
+  "native_sample_rate": 48000,
+  "steps": 8,
+  "cfg": 2.0,
+  "sampler": "euler",
+  "prompt_id": "56f5d1ed-05db-4048-b2c7-aedfda488c28",
+  "elapsed_s": 12.05,
+  "lufs": -16.0,
+  "true_peak": -5.1,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -11.5,
+    "source_true_peak": -0.6,
+    "gain_db": -4.5,
+    "limiter_used": false,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -4.5,
+        "limiter": false,
+        "limit_margin_db": 0.6,
+        "lufs": -16.0,
+        "tp": -5.1
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -5.1,
+    "master_lra": 3.2,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -5.0,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "bpm": 120,
+    "keyscale": "F major",
+    "language": "zh",
+    "duration": 30.0,
+    "seed": 2026122905,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "shift": 3.0,
+    "encode_cfg_scale": 2.0,
+    "temperature": 0.85,
+    "top_p": 0.9,
+    "top_k": 0,
+    "min_p": 0.0,
+    "generate_audio_codes": true,
+    "timesignature": "4"
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 30.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 30.0,
+        "sample_peak_dbfs": -0.6,
+        "clipped_samples": 0,
+        "rms_dbfs": -14.8,
+        "silent_ratio": 0.0533
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 30.0,
+        "lufs": -16.0,
+        "true_peak": -5.1,
+        "lra": 3.2,
+        "sample_peak_dbfs": -5.1,
+        "clipped_samples": 0,
+        "rms_dbfs": -19.3,
+        "silent_ratio": 0.0533,
+        "lead_silence_s": 0.4,
+        "tail_silence_s": 1.2,
+        "dc_offset": [
+          0.00073,
+          0.00071
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -5.0
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "ai_generated": true,
+  "created": "2026-12-30T12:48:08+08:00"
+}

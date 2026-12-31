@@ -1,0 +1,100 @@
+{
+  "theme_id": "1-01",
+  "name": "1-01 甜系流行情歌·夏夜告白",
+  "title": "甜系流行情歌·夏夜告白",
+  "category_id": "01",
+  "category_name": "华语流行人声",
+  "category_slug": "01-mandarin-pop",
+  "batch": 1,
+  "vocal": true,
+  "vocal_type": "女声",
+  "vocal_desc": "女声",
+  "language": "zh",
+  "language_name": "Mandarin Chinese",
+  "bpm": 96,
+  "keyscale": "G major",
+  "timesignature": "4",
+  "duration_requested_s": 150.0,
+  "loop": false,
+  "seed": 2026122901,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash"
+  ],
+  "tracks_expected": 3,
+  "structure": [
+    "Intro",
+    "Verse 1",
+    "Pre-Chorus",
+    "Chorus",
+    "Verse 2",
+    "Chorus",
+    "Bridge",
+    "Chorus",
+    "Outro"
+  ],
+  "lyrics_file": "lyrics/lyrics.txt",
+  "brief": {
+    "style": "Sweet Mandarin pop love song, bright summery pop with light electro-pop sparkle",
+    "mood": "sweet, romantic, breezy, youthful, shy but excited",
+    "vocal_details": "young female lead vocal, clear sweet light timbre, soft breathy intimacy in verses, lifted airy chorus with light doubled harmonies, natural vibrato, Mandarin Chinese lyrics",
+    "instrumentation": "clean electric guitar arpeggios, warm plucked synth pad, soft round bass, light acoustic-electronic pop drums with crisp claps and shakers, glockenspiel sparkles, subtle Rhodes chords",
+    "arrangement": "short gentle intro with summer-night ambience and guitar arpeggio; Verse 1 intimate with guitar, bass and soft kick; Pre-Chorus adds rising pad and tighter hats; Chorus opens with full pop drums, bass groove, sparkling glockenspiel and a catchy vocal harmony hook; Verse 2 fuller with Rhodes and light percussion; second Chorus adds synth answer phrases; Bridge drops to half-time with warm pad and piano; final Chorus big with layered harmonies and bright countermelody; short sweet Outro on guitar and a whispered vocal tag",
+    "production": "modern glossy Mandarin pop mix, warm low end, crisp airy highs, wide stereo chorus, intimate vocal reverb with light delay, polished radio-ready master",
+    "avoid": "no rap, no heavy distortion, no rock guitars, no EDM drops, no sad or dark tone"
+  },
+  "prompt_master": "Sweet Mandarin pop love song, bright summery pop with light electro-pop sparkle. Mood: sweet, romantic, breezy, youthful, shy but excited. 96 BPM, G major, 4/4 time, target length 150 seconds, language: Mandarin Chinese. Vocal: young female lead vocal, clear sweet light timbre, soft breathy intimacy in verses, lifted airy chorus with light doubled harmonies, natural vibrato, Mandarin Chinese lyrics. Instrumentation: clean electric guitar arpeggios, warm plucked synth pad, soft round bass, light acoustic-electronic pop drums with crisp claps and shakers, glockenspiel sparkles, subtle Rhodes chords. Arrangement: short gentle intro with summer-night ambience and guitar arpeggio; Verse 1 intimate with guitar, bass and soft kick; Pre-Chorus adds rising pad and tighter hats; Chorus opens with full pop drums, bass groove, sparkling glockenspiel and a catchy vocal harmony hook; Verse 2 fuller with Rhodes and light percussion; second Chorus adds synth answer phrases; Bridge drops to half-time with warm pad and piano; final Chorus big with layered harmonies and bright countermelody; short sweet Outro on guitar and a whispered vocal tag. Production: modern glossy Mandarin pop mix, warm low end, crisp airy highs, wide stereo chorus, intimate vocal reverb with light delay, polished radio-ready master. Avoid: no rap, no heavy distortion, no rock guitars, no EDM drops, no sad or dark tone.",
+  "mv_direction": {
+    "concept": "夏夜城市告白：女孩下班后穿过便利店与梧桐街灯，在河堤与男孩相遇，夜色渐深，烟花与星光下说出藏了一整个夏天的心事。",
+    "scenes": [
+      "夏日傍晚街角便利店",
+      "梧桐街道与路灯",
+      "天桥远景与城市晚霞",
+      "河堤步道与倒影",
+      "烟花下的告白",
+      "歌手演唱穿插镜头"
+    ],
+    "palette": "粉蓝暮色 + 暖橘霓虹 + 汽水色高光",
+    "style": "明亮清透的青春胶片感，柔和逆光、浅景深、轻微胶片颗粒",
+    "characters": "女主 22 岁清纯甜美（白衬衫/淡黄吊带裙，黑长直）；男主 24 岁干净阳光（白T+浅色衬衫）"
+  },
+  "tags": {
+    "purpose": [
+      "成歌发歌",
+      "短视频"
+    ],
+    "style": [
+      "流行",
+      "抒情"
+    ],
+    "region": [
+      "华语/普通话"
+    ],
+    "form": [
+      "完整人声歌曲"
+    ],
+    "mood": [
+      "甜蜜",
+      "浪漫",
+      "治愈"
+    ],
+    "mv_scene": [
+      "剧情叙事",
+      "城市街拍"
+    ],
+    "spec": {
+      "duration_s": 150,
+      "duration_bin": "2-3min",
+      "loop": "一次性",
+      "bpm": 96,
+      "bpm_bin": "80-100",
+      "language": "zh",
+      "vocal_type": "女声"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00",
+  "lyrics_chars": 397,
+  "lyrics_sha256_note": "原创歌词，未使用现成歌曲/歌手名/版权旋律"
+}

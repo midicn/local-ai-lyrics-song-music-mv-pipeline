@@ -1,0 +1,486 @@
+{
+  "schema": "music-studio-lyric-check/v1",
+  "theme_id": "17-01",
+  "theme_title": "儿歌·云朵找月亮",
+  "vocal": true,
+  "asr_model": "faster-whisper-small",
+  "method": "local faster-whisper word timestamps + pinyin token sequence alignment; no online API",
+  "gate_threshold": 1.0,
+  "line_match_frac": 0.45,
+  "checked_at": "2026-12-30T12:54:03+08:00",
+  "models": {
+    "ace-step-1-5-xl-turbo": {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "model_name": "ACE-Step 1.5 XL Turbo",
+      "status": "checked",
+      "wav_mtime": 1798606189.147,
+      "wav_size": 21600138,
+      "lines_total": 17,
+      "lines_matched": 17,
+      "coverage": 1.0,
+      "token_coverage": 0.9365,
+      "gate_threshold": 1.0,
+      "gate_pass": true,
+      "missing_lines": [],
+      "lines": [
+        {
+          "line": 1,
+          "text": "小小一朵云 住在山那边",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 5.86,
+          "end_s": 10.6
+        },
+        {
+          "line": 2,
+          "text": "听见月亮说 今晚有点饿",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 10.6,
+          "end_s": 15.24
+        },
+        {
+          "line": 3,
+          "text": "它把星星 一颗一颗数着",
+          "matched": true,
+          "frac": 0.81,
+          "start_s": 15.24,
+          "end_s": 20.74
+        },
+        {
+          "line": 4,
+          "text": "踮起脚尖 飘过小河",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 20.74,
+          "end_s": 24.28
+        },
+        {
+          "line": 5,
+          "text": "云朵找月亮 穿过彩虹桥",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 25.0,
+          "end_s": 28.08
+        },
+        {
+          "line": 6,
+          "text": "飘过钟楼 飘过睡着的小镇",
+          "matched": true,
+          "frac": 0.9,
+          "start_s": 28.08,
+          "end_s": 30.52
+        },
+        {
+          "line": 7,
+          "text": "云朵找月亮 月亮笑眯眯",
+          "matched": true,
+          "frac": 0.94,
+          "start_s": 30.52,
+          "end_s": 32.7
+        },
+        {
+          "line": 8,
+          "text": "伸出手来说 我一直在这里",
+          "matched": true,
+          "frac": 0.85,
+          "start_s": 33.1,
+          "end_s": 36.14
+        },
+        {
+          "line": 9,
+          "text": "它又变成一只小白兔",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 37.94,
+          "end_s": 41.44
+        },
+        {
+          "line": 10,
+          "text": "跳进池塘 洗了洗脚丫",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 42.8,
+          "end_s": 46.34
+        },
+        {
+          "line": 11,
+          "text": "月亮轻轻 落在云朵身旁",
+          "matched": true,
+          "frac": 0.89,
+          "start_s": 47.74,
+          "end_s": 52.8
+        },
+        {
+          "line": 12,
+          "text": "把银色的光 洒满小屋",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 52.74,
+          "end_s": 56.2
+        },
+        {
+          "line": 13,
+          "text": "云朵找月亮 穿过彩虹桥",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 57.64,
+          "end_s": 60.12
+        },
+        {
+          "line": 14,
+          "text": "飘过钟楼 飘过睡着的小镇",
+          "matched": true,
+          "frac": 0.85,
+          "start_s": 60.12,
+          "end_s": 62.46
+        },
+        {
+          "line": 15,
+          "text": "云朵找月亮 月亮笑眯眯",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 62.46,
+          "end_s": 64.7
+        },
+        {
+          "line": 16,
+          "text": "伸出手来说 我一直在这里",
+          "matched": true,
+          "frac": 0.85,
+          "start_s": 65.18,
+          "end_s": 68.12
+        },
+        {
+          "line": 17,
+          "text": "晚安 云朵 晚安 月亮",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 69.94,
+          "end_s": 73.02
+        }
+      ],
+      "asr_duration_s": 75.0,
+      "asr_text": "小小一朵雲 住在山那邊聽見月亮數 今晚有點恩他把星星一顆一顆數著點起腳尖飄過小河運動照月亮 穿過彩虹橋漂過鐘樓 漂過水球的鞋雲朵找月亮穿過彩虹橋漂過中樓漂過水澀的小鎮雲朵找月亮月亮小秘密深處說來說我一直在這裡它又變成一隻小白土跳進池塘吸了細腳牙月亮輕輕落在雲朵身旁把銀色的光灑在云朵身旁把映色的光灑满小雾云朵朝月亮转过彩虹桥飘过钟落飘过睡着的小剑云朵朝月亮月亮小秘密深处说来说我一直在这里晚安云朵晚安月亮",
+      "elapsed_s": 10.6
+    },
+    "minimax-music-3": {
+      "model_id": "minimax-music-3",
+      "model_name": "MiniMax Music 3",
+      "status": "checked",
+      "wav_mtime": 1798606290.241,
+      "wav_size": 21596928,
+      "lines_total": 17,
+      "lines_matched": 10,
+      "coverage": 0.5882,
+      "token_coverage": 0.5624,
+      "gate_threshold": 1.0,
+      "gate_pass": false,
+      "missing_lines": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "小小一朵云 住在山那边",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 21.22,
+          "end_s": 26.36
+        },
+        {
+          "line": 2,
+          "text": "听见月亮说 今晚有点饿",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 26.36,
+          "end_s": 31.04
+        },
+        {
+          "line": 3,
+          "text": "它把星星 一颗一颗数着",
+          "matched": true,
+          "frac": 0.85,
+          "start_s": 32.12,
+          "end_s": 37.14
+        },
+        {
+          "line": 4,
+          "text": "踮起脚尖 飘过小河",
+          "matched": true,
+          "frac": 0.96,
+          "start_s": 37.14,
+          "end_s": 41.3
+        },
+        {
+          "line": 5,
+          "text": "云朵找月亮 穿过彩虹桥",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 42.28,
+          "end_s": 46.42
+        },
+        {
+          "line": 6,
+          "text": "飘过钟楼 飘过睡着的小镇",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 47.62,
+          "end_s": 51.74
+        },
+        {
+          "line": 7,
+          "text": "云朵找月亮 月亮笑眯眯",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 52.68,
+          "end_s": 56.76
+        },
+        {
+          "line": 8,
+          "text": "伸出手来说 我一直在这里",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 58.72,
+          "end_s": 62.54
+        },
+        {
+          "line": 9,
+          "text": "它又变成一只小白兔",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 64.08,
+          "end_s": 68.22
+        },
+        {
+          "line": 10,
+          "text": "跳进池塘 洗了洗脚丫",
+          "matched": true,
+          "frac": 0.92,
+          "start_s": 69.72,
+          "end_s": 73.32
+        },
+        {
+          "line": 11,
+          "text": "月亮轻轻 落在云朵身旁",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 12,
+          "text": "把银色的光 洒满小屋",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 13,
+          "text": "云朵找月亮 穿过彩虹桥",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 14,
+          "text": "飘过钟楼 飘过睡着的小镇",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 15,
+          "text": "云朵找月亮 月亮笑眯眯",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 16,
+          "text": "伸出手来说 我一直在这里",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 17,
+          "text": "晚安 云朵 晚安 月亮",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        }
+      ],
+      "asr_duration_s": 74.99,
+      "asr_text": "Zither Harp小小一朵雲竹在山那邊听见月亮说今晚有那边听见月亮说今晚有点饿他把星星一颗一颗数着剪起脚剪飘过小河云朵照月亮穿过彩虹墙飘过钟楼飘过睡着的小镇云敦少月亮我睡著的小鎮雲朵朝月亮 月亮小秘密伸出手來說我一直在這裡它又變成一隻小白兔條件這趟洗了洗腳呀",
+      "elapsed_s": 7.7
+    },
+    "ace-music-v1-flash": {
+      "model_id": "ace-music-v1-flash",
+      "model_name": "ACE Music V1 Flash INT8",
+      "status": "checked",
+      "wav_mtime": 1798606324.479,
+      "wav_size": 21565578,
+      "lines_total": 17,
+      "lines_matched": 17,
+      "coverage": 1.0,
+      "token_coverage": 0.9282,
+      "gate_threshold": 1.0,
+      "gate_pass": true,
+      "missing_lines": [],
+      "lines": [
+        {
+          "line": 1,
+          "text": "小小一朵云 住在山那边",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 9.24,
+          "end_s": 12.46
+        },
+        {
+          "line": 2,
+          "text": "听见月亮说 今晚有点饿",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 12.62,
+          "end_s": 15.26
+        },
+        {
+          "line": 3,
+          "text": "它把星星 一颗一颗数着",
+          "matched": true,
+          "frac": 0.73,
+          "start_s": 15.52,
+          "end_s": 17.74
+        },
+        {
+          "line": 4,
+          "text": "踮起脚尖 飘过小河",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 18.2,
+          "end_s": 20.84
+        },
+        {
+          "line": 5,
+          "text": "云朵找月亮 穿过彩虹桥",
+          "matched": true,
+          "frac": 0.92,
+          "start_s": 22.12,
+          "end_s": 25.88
+        },
+        {
+          "line": 6,
+          "text": "飘过钟楼 飘过睡着的小镇",
+          "matched": true,
+          "frac": 0.9,
+          "start_s": 25.88,
+          "end_s": 29.2
+        },
+        {
+          "line": 7,
+          "text": "云朵找月亮 月亮笑眯眯",
+          "matched": true,
+          "frac": 0.88,
+          "start_s": 30.66,
+          "end_s": 34.22
+        },
+        {
+          "line": 8,
+          "text": "伸出手来说 我一直在这里",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 34.34,
+          "end_s": 37.76
+        },
+        {
+          "line": 9,
+          "text": "它又变成一只小白兔",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 39.26,
+          "end_s": 42.04
+        },
+        {
+          "line": 10,
+          "text": "跳进池塘 洗了洗脚丫",
+          "matched": true,
+          "frac": 0.85,
+          "start_s": 42.04,
+          "end_s": 44.18
+        },
+        {
+          "line": 11,
+          "text": "月亮轻轻 落在云朵身旁",
+          "matched": true,
+          "frac": 0.89,
+          "start_s": 44.18,
+          "end_s": 46.24
+        },
+        {
+          "line": 12,
+          "text": "把银色的光 洒满小屋",
+          "matched": true,
+          "frac": 0.96,
+          "start_s": 46.24,
+          "end_s": 48.64
+        },
+        {
+          "line": 13,
+          "text": "云朵找月亮 穿过彩虹桥",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 49.92,
+          "end_s": 53.8
+        },
+        {
+          "line": 14,
+          "text": "飘过钟楼 飘过睡着的小镇",
+          "matched": true,
+          "frac": 0.88,
+          "start_s": 53.8,
+          "end_s": 57.04
+        },
+        {
+          "line": 15,
+          "text": "云朵找月亮 月亮笑眯眯",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 58.46,
+          "end_s": 62.06
+        },
+        {
+          "line": 16,
+          "text": "伸出手来说 我一直在这里",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 62.34,
+          "end_s": 65.6
+        },
+        {
+          "line": 17,
+          "text": "晚安 云朵 晚安 月亮",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 66.8,
+          "end_s": 71.04
+        }
+      ],
+      "asr_duration_s": 74.88,
+      "asr_text": "小小一朵雲朱在山那邊 聽見月亮說盡了優點的 她把星星一顆一顆數著 點起腳尖飄過小河云朵角月亮 穿过彩虹笑飘过中楼飘过睡着的小姐穿过彩虹霄飘过中楼飘过睡着的小剑云朵朝月亮月亮下了迷迷伸出手来说我一直在这里它又变成一只小白兔跳进去躺起了细胶牙月亮轻轻落在云朵身旁把银色的光洒满下屋云朵朝月亮穿过彩虹霄飘过钟云朵朝月亮 穿过彩虹霄飘过中楼 飘过睡着的小剑云朵朝月亮 月亮小秘密伸出手来说我一直在这里晚安 云朵 晚安 月亮",
+      "elapsed_s": 9.8
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "fb-2026-12-30-004",
+  "kind": "bug_fix",
+  "subsystem": "mv_audio_segment",
+  "title": "MV 截段响度偏低（11-01 / 13-01）",
+  "theme_ids": ["11-01", "13-01"],
+  "model_slugs": ["ace-step-1-5-xl-turbo"],
+  "found_in": "batch-01",
+  "symptom": "11-01 与 13-01 截取 best-pick 前段音轨后响度分别为 -18.7 / -18.3 LUFS，低于成片 -16 ± 1.2 LU 的门禁。",
+  "root_cause": "母带整曲虽然 -16 LUFS，但开头段落本身偏安静；直接截取后整段响度不足。",
+  "fix": "mv_worker.py 合成阶段加截段响度守卫：先测截段响度，静态增益拉回 -16 LUFS；若真峰值超限则叠加 alimiter 并迭代增益。",
+  "files_changed": ["core/mv_worker.py"],
+  "verification": "重合成后 11-01 -16.1 LUFS、13-01 -16.3 LUFS，成片 QA 通过。",
+  "status": "applied",
+  "verified_on": "2026-12-29",
+  "backfilled_on": "2026-12-30",
+  "reusable_lesson": "整曲响度达标不等于截段达标；任何二次剪辑都要对截段重新做响度/真峰值闭环。",
+  "site_targets": ["ai:/studio/fixes/mv-segment-loudness", "studio:/pipelines/"],
+  "evidence": ["batches/batch-01/验收报告.md", "themes/11-dance-edm/11-01/mv/qa.json", "themes/13-chinese-traditional/13-01/mv/qa.json"]
+}

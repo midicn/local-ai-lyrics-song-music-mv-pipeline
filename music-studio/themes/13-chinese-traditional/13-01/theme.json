@@ -1,0 +1,97 @@
+{
+  "theme_id": "13-01",
+  "name": "13-01 国风仙侠·御剑凌霄",
+  "title": "国风仙侠·御剑凌霄",
+  "category_id": "13",
+  "category_name": "国风 / 中华传统 / 戏曲",
+  "category_slug": "13-chinese-traditional",
+  "batch": 1,
+  "vocal": false,
+  "vocal_type": "器乐",
+  "vocal_desc": "",
+  "language": "unknown",
+  "language_name": "none",
+  "bpm": 92,
+  "keyscale": "D minor",
+  "timesignature": "4",
+  "duration_requested_s": 120.0,
+  "loop": false,
+  "seed": 2026122908,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "tracks_expected": 4,
+  "structure": [
+    "Wind + guzheng intro",
+    "Dizi theme over strings",
+    "Pipa + erhu main theme",
+    "Big drums build",
+    "Soaring climax",
+    "Xiao ethereal bridge",
+    "Final heroic climax",
+    "Guzheng + wind ending"
+  ],
+  "lyrics_file": null,
+  "brief": {
+    "style": "Chinese guofeng xianxia orchestral epic, traditional Chinese instruments with modern cinematic production",
+    "mood": "epic, ethereal, heroic, mystical, soaring",
+    "vocal_details": "Instrumental only, no vocals, no singing, no lyrics, no rap",
+    "instrumentation": "guzheng runs and glissando, dizi and xiao bamboo flute melody, erhu solo lines, pipa tremolo, Chinese dagu and tanggu drums, deep taiko hits, orchestral strings pad, choir 'ah' pad, bells and chimes, deep sub bass rumble",
+    "arrangement": "intro with mountain wind and guzheng harmonics; dizi melody over a string pad; pipa and mid strings enter; erhu sings the main theme; big Chinese drums and taiko build into a soaring orchestral climax with guzheng cascades and choir; short ethereal bridge with xiao solo and bells; final heroic climax returns with full percussion and strings; ending on guzheng glissando and wind",
+    "production": "cinematic hybrid orchestral mix, wide soundstage, deep sub, crisp plucked instruments, soaring strings, epic hall reverb",
+    "avoid": "no vocals, no singing, no lyrics, no rap, no western electric guitar solo, no EDM club beat"
+  },
+  "prompt_master": "Chinese guofeng xianxia orchestral epic, traditional Chinese instruments with modern cinematic production. Mood: epic, ethereal, heroic, mystical, soaring. 92 BPM, D minor, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: guzheng runs and glissando, dizi and xiao bamboo flute melody, erhu solo lines, pipa tremolo, Chinese dagu and tanggu drums, deep taiko hits, orchestral strings pad, choir 'ah' pad, bells and chimes, deep sub bass rumble. Arrangement: intro with mountain wind and guzheng harmonics; dizi melody over a string pad; pipa and mid strings enter; erhu sings the main theme; big Chinese drums and taiko build into a soaring orchestral climax with guzheng cascades and choir; short ethereal bridge with xiao solo and bells; final heroic climax returns with full percussion and strings; ending on guzheng glissando and wind. Production: cinematic hybrid orchestral mix, wide soundstage, deep sub, crisp plucked instruments, soaring strings, epic hall reverb. Avoid: no vocals, no singing, no lyrics, no rap, no western electric guitar solo, no EDM club beat.",
+  "mv_direction": {
+    "concept": "仙侠奇幻：白衣剑客御剑穿过云海与青峰瀑布，掠过浮空仙岛和古亭，巨剑拖着流光尾迹，仙鹤成群飞过，落日为云海镀金。",
+    "scenes": [
+      "云海日出与远山",
+      "白衣剑客御剑飞行",
+      "青峰瀑布与古亭",
+      "浮空仙岛与虹桥",
+      "仙鹤群飞",
+      "剑光冲霄与落日"
+    ],
+    "palette": "青黛、月白、鎏金与云海暖橙",
+    "style": "电影感国风仙侠概念艺术，流体云海、体积光、衣袂与剑光动态"
+  },
+  "tags": {
+    "purpose": [
+      "文旅非遗",
+      "影视动画"
+    ],
+    "style": [
+      "国风",
+      "仙侠"
+    ],
+    "region": [
+      "华语/普通话"
+    ],
+    "form": [
+      "纯器乐曲"
+    ],
+    "mood": [
+      "史诗",
+      "空灵",
+      "燃"
+    ],
+    "mv_scene": [
+      "仙侠奇幻",
+      "国风古装"
+    ],
+    "spec": {
+      "duration_s": 120,
+      "duration_bin": "1-2min",
+      "loop": "一次性",
+      "bpm": 92,
+      "bpm_bin": "80-100",
+      "language": "unknown",
+      "vocal_type": "器乐"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00"
+}

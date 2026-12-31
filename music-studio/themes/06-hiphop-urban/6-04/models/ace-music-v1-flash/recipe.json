@@ -1,0 +1,138 @@
+{
+  "theme_id": "6-04",
+  "model_id": "ace-music-v1-flash",
+  "model_name": "ACE Music V1 Flash INT8",
+  "weight_file": [
+    "checkpoints\\ace_music_v1_flash_int8_convrot.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-music-v1-flash",
+    "model_name": "ACE Music V1 Flash INT8",
+    "license": "ACE Music v1 Flash Community License Agreement",
+    "short": "ACE Music v1 Flash Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+    "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+    "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  "prompt_master": "Lo-fi hip-hop, chillhop instrumental beat. Mood: calm, cozy, sleepy, nostalgic, late-night study. 78 BPM, F major, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: mellow Rhodes electric piano chords, dusty vinyl crackle, warm round sub bass, laid-back boom-bap drums with soft swing, brushed snare rim, muted clean guitar licks, subtle tape wow and flutter. Arrangement: vinyl crackle and Rhodes chord loop fade in; relaxed drum groove enters after two bars; A section with Rhodes chords, bass and drums; B section adds soft guitar accents; short breakdown with filtered drums and vinyl sweep; return to full groove; minimal steady changes that loop seamlessly; no dramatic build. Production: warm dusty lo-fi mix, low-pass filtered highs, soft tape saturation, vinyl noise, lazy swung drums, intimate bedroom-headphone atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no bright harsh highs, no EDM, no sudden loud drops.",
+  "prompt_sent": "Lo-fi hip-hop, chillhop instrumental beat, calm, cozy, sleepy, nostalgic, late-night study, 78 BPM, 4/4, F major. Instrumental.\nNo vocals, no singing, no lyrics.\nInstrumentation: mellow Rhodes electric piano chords, dusty vinyl crackle, warm round sub bass, laid-back boom-bap drums with soft swing, brushed snare rim, muted clean guitar licks, subtle tape wow and flutter.\nStructure: vinyl crackle and Rhodes chord loop fade in; relaxed drum groove enters after two bars; A section with Rhodes chords, bass and drums; B section adds soft guitar accents; short breakdown with filtered drums and vinyl sweep; return to full groove; minimal steady changes that loop seamlessly; no dramatic build.\nProduction: warm dusty lo-fi mix, low-pass filtered highs, soft tape saturation, vinyl noise, lazy swung drums, intimate bedroom-headphone atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no bright harsh highs, no EDM, no sudden loud drops.",
+  "lyrics": "",
+  "seed": 2026122905,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 120.0,
+  "duration_actual": 120.0,
+  "native_sample_rate": 48000,
+  "steps": 15,
+  "cfg": "n/a",
+  "sampler": "ab3",
+  "prompt_id": "a3e8e1f7-2e41-436c-9a79-6b4e0c0d03bd",
+  "elapsed_s": 36.1,
+  "lufs": -16.0,
+  "true_peak": -1.6,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -15.0,
+    "source_true_peak": 0.0,
+    "gain_db": -1.0,
+    "limiter_used": true,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -1.0,
+        "limiter": true,
+        "lufs": -16.0,
+        "tp": -1.6
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -1.6,
+    "master_lra": 8.0,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -1.6,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 120.0,
+    "seed": 2026122905,
+    "sampler": "ab3",
+    "steps": 15,
+    "use_abc": false,
+    "plan_mode": "use supplied plan",
+    "music_temperature": 1.0,
+    "music_top_k": 100,
+    "music_top_p": 0.95,
+    "music_repetition_penalty": 1.2
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 120.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 120.0,
+        "sample_peak_dbfs": 0.0,
+        "clipped_samples": 145,
+        "rms_dbfs": -16.45,
+        "silent_ratio": 0.0
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 120.0,
+        "lufs": -16.0,
+        "true_peak": -1.6,
+        "lra": 8.0,
+        "sample_peak_dbfs": -1.6,
+        "clipped_samples": 0,
+        "rms_dbfs": -17.48,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          3e-05,
+          4e-05
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -1.6
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "pending_review",
+  "ai_generated": true,
+  "created": "2026-12-29T20:32:30+08:00",
+  "model_slug": "ace-music-v1-flash"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "fb-2026-12-31-008",
+  "kind": "provenance_audit",
+  "subsystem": "records_ledger",
+  "title": "batch-01 生成台账缺少统一哈希链、视觉模型许可登记与完整记录包",
+  "theme_ids": [
+    "1-01",
+    "4-01",
+    "6-04",
+    "11-01",
+    "12-01",
+    "13-01",
+    "17-01",
+    "18-01",
+    "19-01",
+    "20-01"
+  ],
+  "model_slugs": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "found_in": "batch-01 provenance audit",
+  "symptom": "逐条 recipe/workflow/QA/MV 记录存在，但缺少统一索引与输出文件 SHA-256；records 包含 QA/ASR/逐镜记录/日志/提示词/许可原文不完整；MV 包无 LICENSE/CREDITS；视觉模型（Z-Image、LTX-2.5）与字体/工具许可未登记，字体目录缺 OFL 原文；初始轮次日志与 4 个人声主题最终重跑稿不一致且未说明；feedback README 写 4 条已回填但 ledger 已有 6 条。",
+  "root_cause": "台账由多个阶段脚本分别写出，没有收口审计脚本和统一 manifest；视觉模型许可未纳入 model-registry。",
+  "fix": "新增 core/audit_provenance.py 生成 provenance-ledger.json 与审计报告；登记 visual-tools-registry.json 并保存 LTX/Z-Image/Whisper/FFmpeg/OFL 许可快照与 8 个视觉权重 SHA-256；records 包加入 QA/ASR/逐镜记录、提示词、教程 workflow、许可原文、日志与逐文件 sha256；MV 包增加 LICENSE.json/CREDITS.md；补 logs/README.md 说明初始轮次日志与最终稿差异；回填 feedback 005/006 applied 记录。",
+  "files_changed": [
+    "core/audit_provenance.py",
+    "core/build_downloads.py",
+    "core/mv_worker.py",
+    "models/visual-tools-registry.json",
+    "models/licenses/README.md",
+    "core/fonts/OFL-NotoSansSC.txt",
+    "core/fonts/OFL-NotoSerifSC.txt",
+    "batches/batch-01/logs/README.md",
+    "feedback/README.md"
+  ],
+  "verification": "audit_provenance.py 全项核对 36 recipes / 36 workflows / 10 themes / 115 shots / 10 MVs；所有记录包条目带 sha256；check_catalog 与投影断言通过。",
+  "status": "applied",
+  "verified_on": "2026-12-31",
+  "reusable_lesson": "每批次收口时应生成一处 provenance-ledger 索引，把输入→模型权重哈希→参数/工作流→输出哈希→QA/ASR→发布包 SHA 串成闭环；原始日志与重跑稿需分版本说明，不能混用。",
+  "site_targets": [
+    "ai:/studio/how-it-works/",
+    "studio:/license.html"
+  ],
+  "evidence": [
+    "batches/batch-01/provenance-ledger.json",
+    "batches/batch-01/生成台账审计报告.md",
+    "models/visual-tools-registry.json"
+  ]
+}

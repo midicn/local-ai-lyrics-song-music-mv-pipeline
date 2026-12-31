@@ -1,0 +1,75 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ace_music_v1_flash_int8_convrot.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "TextEncodeAceMusicFlash",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "caption": "Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle, energetic, cheerful, fresh, confident, instantly catchy, 120 BPM, 4/4, F major. Vocals in Mandarin Chinese.\nVocal: young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics.\nInstrumentation: punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion.\nStructure: very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit.\nProduction: modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second. Avoid: no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass.",
+      "lyrics": "[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n今天下单 明天就微笑\n点亮生活 每一秒\n\n[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n品质好价 一个都不少\n现在就把快乐打包\n\n[Outro]\n上新啦！\n",
+      "duration": 30.0,
+      "seed": 2026122905,
+      "use_abc": false,
+      "abc": "",
+      "plan_mode": "use supplied plan",
+      "music_temperature": 1.0,
+      "music_top_k": 100,
+      "music_top_p": 0.95,
+      "music_repetition_penalty": 1.2
+    }
+  },
+  "3": {
+    "class_type": "EmptyAceMusicFlashLatentAudio",
+    "inputs": {
+      "seconds": 30.0,
+      "batch_size": 1
+    }
+  },
+  "4": {
+    "class_type": "SampleAceMusicFlash",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "conditioning": [
+        "2",
+        0
+      ],
+      "seed": 2026122905,
+      "sampler": "ab3",
+      "steps": 15
+    }
+  },
+  "5": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "4",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "5",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/18-01_ace-music-v1-flash",
+      "format": "flac"
+    }
+  }
+}

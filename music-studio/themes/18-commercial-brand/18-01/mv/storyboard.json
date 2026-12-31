@@ -1,0 +1,231 @@
+{
+  "theme_id": "18-01",
+  "title": "电商广告 Hook·新品上架",
+  "title_zh": "新品上架",
+  "title_en": "New Arrival",
+  "category_slug": "18-commercial-brand",
+  "vocal": true,
+  "loop": false,
+  "bpm": 120,
+  "keyscale": "F major",
+  "mv_spec": {
+    "width": 1280,
+    "height": 704,
+    "fps": 24,
+    "shot_s": 4.0,
+    "total_s": 28.0,
+    "shot_count": 7,
+    "format": "MP4 H.264 yuv420p + AAC 320k"
+  },
+  "audio": {
+    "model_id": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "weight_file": [
+      "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+      "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+      "vae\\minimax_music3_dav.safetensors"
+    ],
+    "release_status": "open",
+    "source_wav": "models/minimax-music-3/master.wav",
+    "source_mp3": "models/minimax-music-3/music_320k.mp3",
+    "excerpt_start_s": 0.0,
+    "excerpt_end_s": 28.0,
+    "source_duration_s": 29.99
+  },
+  "video_model": {
+    "keyframe": "Z-Image Turbo (z_image_turbo_nvfp4, 8 steps)",
+    "video": "LTX-2.5 22B distilled NVFP4 (two-stage i2v, 1280x704)"
+  },
+  "palette": "珊瑚粉、活力橙、柠檬黄、奶油白，高饱和明快",
+  "style": "干净商业棚拍灯光，动态图形贴纸与快节奏卡点，16:9 主片并预留 9:16 可裁切",
+  "concept": "新品上架广告：明亮粉橘色棚拍，女生手持新品在彩色几何布景中旋转展示，快切产品特写、开箱、彩带与水花、价格牌和点击下单的动效贴纸。",
+  "characters": "女主 22 岁元气甜美（亮色短上衣，高马尾），新品为无品牌的磨砂渐变保温杯与香薰小家电道具",
+  "negative": "text, letters, subtitles, watermark, logo, brand logo, dark, moody, lowres, blurry, deformed face, distorted hands, extra limbs, frame border, split image, collage",
+  "motion_negative": "dark, moody, low quality, blurry, distorted, deformed face, extra limbs, jump cut, scene change, camera shake, text, subtitles, watermark, logo",
+  "shots": [
+    {
+      "index": 1,
+      "id": "s01",
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "duration_s": 4.0,
+      "target_frames": 96,
+      "gen_len": 97,
+      "kf_seed": 202620300,
+      "ltx_seed": 202630300,
+      "scene": "Bright coral-pink studio set filled with playful colorful geometric blocks and arches, a cheerful 22-year-old Chinese female model with a high ponytail in a bright short top holding a matte gradient insulated tumbler (pink to orange) toward the camera, big bright smile, lemon yellow accent props, clean high-key commercial photography, hero shot.",
+      "motion": "Slow push-in on the model as she smiles brightly and turns the gradient tumbler slightly toward camera, colorful geometric props glint, ribbons sway in the background.",
+      "caption": "叮咚 新品来报到",
+      "kf_prompt": "Bright coral-pink studio set filled with playful colorful geometric blocks and arches, a cheerful 22-year-old Chinese female model with a high ponytail in a bright short top holding a matte gradient insulated tumbler (pink to orange) toward the camera, big bright smile, lemon yellow accent props, clean high-key commercial photography, hero shot. Clean commercial studio photography, coral pink, vibrant orange, lemon yellow and cream white, high-key bright lighting, playful geometric pop set, glossy and colorful, 16:9 widescreen product still.",
+      "motion_prompt": "Bright commercial studio advertising look, punchy colorful motion, confetti and water splash, crisp product lighting, smooth camera, one continuous shot, no cuts, no text, no watermark. Slow push-in on the model as she smiles brightly and turns the gradient tumbler slightly toward camera, colorful geometric props glint, ribbons sway in the background. Audio: soft natural ambience only, no music, no dialogue, no singing."
+    },
+    {
+      "index": 2,
+      "id": "s02",
+      "start_s": 4.0,
+      "end_s": 8.0,
+      "duration_s": 4.0,
+      "target_frames": 96,
+      "gen_len": 97,
+      "kf_seed": 202620301,
+      "ltx_seed": 202630307,
+      "scene": "Close-up product shot of a matte gradient insulated tumbler (coral pink fading to orange) standing on a rotating lemon-yellow pedestal, cream white studio background, soft glossy reflections, floating colorful geometric confetti, clean commercial product photography.",
+      "motion": "The pedestal rotates slowly showing every angle of the gradient tumbler, crisp highlights sweep across the matte surface, confetti pieces drift down softly.",
+      "caption": "今天下单 明天就微笑",
+      "kf_prompt": "Close-up product shot of a matte gradient insulated tumbler (coral pink fading to orange) standing on a rotating lemon-yellow pedestal, cream white studio background, soft glossy reflections, floating colorful geometric confetti, clean commercial product photography. Clean commercial studio photography, coral pink, vibrant orange, lemon yellow and cream white, high-key bright lighting, playful geometric pop set, glossy and colorful, 16:9 widescreen product still.",
+      "motion_prompt": "Bright commercial studio advertising look, punchy colorful motion, confetti and water splash, crisp product lighting, smooth camera, one continuous shot, no cuts, no text, no watermark. The pedestal rotates slowly showing every angle of the gradient tumbler, crisp highlights sweep across the matte surface, confetti pieces drift down softly. Audio: soft natural ambience only, no music, no dialogue, no singing."
+    },
+    {
+      "index": 3,
+      "id": "s03",
+      "start_s": 8.0,
+      "end_s": 12.0,
+      "duration_s": 4.0,
+      "target_frames": 96,
+      "gen_len": 97,
+      "kf_seed": 202620302,
+      "ltx_seed": 202630314,
+      "scene": "The cheerful 22-year-old Chinese female model with high ponytail in a bright short top spinning happily in the coral-pink geometric studio set, holding the matte gradient tumbler, colorful confetti bursting in the air, joyful energetic expression, bright commercial photography, medium shot.",
+      "motion": "The model spins with the tumbler and confetti bursts around her in slow motion, hair and ribbon fly, bright studio lights glow.",
+      "caption": "点亮生活 每一秒",
+      "kf_prompt": "The cheerful 22-year-old Chinese female model with high ponytail in a bright short top spinning happily in the coral-pink geometric studio set, holding the matte gradient tumbler, colorful confetti bursting in the air, joyful energetic expression, bright commercial photography, medium shot. Clean commercial studio photography, coral pink, vibrant orange, lemon yellow and cream white, high-key bright lighting, playful geometric pop set, glossy and colorful, 16:9 widescreen product still.",
+      "motion_prompt": "Bright commercial studio advertising look, punchy colorful motion, confetti and water splash, crisp product lighting, smooth camera, one continuous shot, no cuts, no text, no watermark. The model spins with the tumbler and confetti bursts around her in slow motion, hair and ribbon fly, bright studio lights glow. Audio: soft natural ambience only, no music, no dialogue, no singing."
+    },
+    {
+      "index": 4,
+      "id": "s04",
+      "start_s": 12.0,
+      "end_s": 16.0,
+      "duration_s": 4.0,
+      "target_frames": 96,
+      "gen_len": 97,
+      "kf_seed": 202620303,
+      "ltx_seed": 202630321,
+      "scene": "Top-down close-up of hands opening a pastel gift box on a cream studio table, revealing the matte gradient tumbler and a small cute aroma diffuser with soft mist, colorful tissue paper and ribbons, clean bright commercial product photography.",
+      "motion": "Slow top-down push-in as the box opens and colorful tissue paper flutters aside, the tumbler and aroma diffuser gleam, soft mist rises from the diffuser.",
+      "caption": "叮咚 新品来报到",
+      "kf_prompt": "Top-down close-up of hands opening a pastel gift box on a cream studio table, revealing the matte gradient tumbler and a small cute aroma diffuser with soft mist, colorful tissue paper and ribbons, clean bright commercial product photography. Clean commercial studio photography, coral pink, vibrant orange, lemon yellow and cream white, high-key bright lighting, playful geometric pop set, glossy and colorful, 16:9 widescreen product still.",
+      "motion_prompt": "Bright commercial studio advertising look, punchy colorful motion, confetti and water splash, crisp product lighting, smooth camera, one continuous shot, no cuts, no text, no watermark. Slow top-down push-in as the box opens and colorful tissue paper flutters aside, the tumbler and aroma diffuser gleam, soft mist rises from the diffuser. Audio: soft natural ambience only, no music, no dialogue, no singing."
+    },
+    {
+      "index": 5,
+      "id": "s05",
+      "start_s": 16.0,
+      "end_s": 20.0,
+      "duration_s": 4.0,
+      "target_frames": 96,
+      "gen_len": 97,
+      "kf_seed": 202620304,
+      "ltx_seed": 202630328,
+      "scene": "High-speed commercial shot of a colorful water splash and glossy ribbons swirling around the matte gradient tumbler on a lemon-yellow background, droplets frozen in the air catching coral and orange light, bright clean studio look.",
+      "motion": "Slow-motion water splash swirls around the tumbler, droplets sparkle and drift, ribbons curl through the air, bright studio light glints.",
+      "caption": "好物上架 手快的人先挑",
+      "kf_prompt": "High-speed commercial shot of a colorful water splash and glossy ribbons swirling around the matte gradient tumbler on a lemon-yellow background, droplets frozen in the air catching coral and orange light, bright clean studio look. Clean commercial studio photography, coral pink, vibrant orange, lemon yellow and cream white, high-key bright lighting, playful geometric pop set, glossy and colorful, 16:9 widescreen product still.",
+      "motion_prompt": "Bright commercial studio advertising look, punchy colorful motion, confetti and water splash, crisp product lighting, smooth camera, one continuous shot, no cuts, no text, no watermark. Slow-motion water splash swirls around the tumbler, droplets sparkle and drift, ribbons curl through the air, bright studio light glints. Audio: soft natural ambience only, no music, no dialogue, no singing."
+    },
+    {
+      "index": 6,
+      "id": "s06",
+      "start_s": 20.0,
+      "end_s": 24.0,
+      "duration_s": 4.0,
+      "target_frames": 96,
+      "gen_len": 97,
+      "kf_seed": 202620305,
+      "ltx_seed": 202630335,
+      "scene": "The cheerful 22-year-old Chinese female model with high ponytail in a bright short top holding the matte gradient tumbler toward the camera with both hands and a big joyful smile, colorful pops of orange and lemon yellow behind her, clean commercial studio photography, close medium shot.",
+      "motion": "Smooth push-in as she presents the tumbler toward camera and laughs joyfully, colorful paper confetti pops softly behind her, studio light sparkles.",
+      "caption": "现在就把快乐打包",
+      "kf_prompt": "The cheerful 22-year-old Chinese female model with high ponytail in a bright short top holding the matte gradient tumbler toward the camera with both hands and a big joyful smile, colorful pops of orange and lemon yellow behind her, clean commercial studio photography, close medium shot. Clean commercial studio photography, coral pink, vibrant orange, lemon yellow and cream white, high-key bright lighting, playful geometric pop set, glossy and colorful, 16:9 widescreen product still.",
+      "motion_prompt": "Bright commercial studio advertising look, punchy colorful motion, confetti and water splash, crisp product lighting, smooth camera, one continuous shot, no cuts, no text, no watermark. Smooth push-in as she presents the tumbler toward camera and laughs joyfully, colorful paper confetti pops softly behind her, studio light sparkles. Audio: soft natural ambience only, no music, no dialogue, no singing."
+    },
+    {
+      "index": 7,
+      "id": "s07",
+      "start_s": 24.0,
+      "end_s": 28.0,
+      "duration_s": 4.0,
+      "target_frames": 96,
+      "gen_len": 97,
+      "kf_seed": 202620306,
+      "ltx_seed": 202630342,
+      "scene": "Final commercial end-card still life: the matte gradient tumbler and cute aroma diffuser standing on a cream white pedestal, surrounded by coral, orange and lemon balloons and curled ribbons, confetti drifting, bright high-key studio lighting, no text.",
+      "motion": "Slow push-in on the product lineup as balloons bob slightly and confetti drifts down, soft studio glow blooms, ribbons curl gently.",
+      "caption": "上新啦！",
+      "kf_prompt": "Final commercial end-card still life: the matte gradient tumbler and cute aroma diffuser standing on a cream white pedestal, surrounded by coral, orange and lemon balloons and curled ribbons, confetti drifting, bright high-key studio lighting, no text. Clean commercial studio photography, coral pink, vibrant orange, lemon yellow and cream white, high-key bright lighting, playful geometric pop set, glossy and colorful, 16:9 widescreen product still.",
+      "motion_prompt": "Bright commercial studio advertising look, punchy colorful motion, confetti and water splash, crisp product lighting, smooth camera, one continuous shot, no cuts, no text, no watermark. Slow push-in on the product lineup as balloons bob slightly and confetti drifts down, soft studio glow blooms, ribbons curl gently. Audio: soft natural ambience only, no music, no dialogue, no singing."
+    }
+  ],
+  "notes": "人声主题歌词字幕来自 lyrics/lyrics.txt 中实际唱到且对齐到演唱时间的行（本地 ASR）；未唱到的行不会显示；视频模型自带音频不采用，成片音轨仅使用最佳曲目音乐。",
+  "created_at": "2026-12-30T12:54:03+08:00",
+  "lyric_cues": [
+    {
+      "start_s": 0.12,
+      "end_s": 2.26,
+      "text": "叮咚 新品来报到",
+      "line": 1
+    },
+    {
+      "start_s": 2.32,
+      "end_s": 4.6,
+      "text": "好物上架 手快的人先挑",
+      "line": 2
+    },
+    {
+      "start_s": 4.66,
+      "end_s": 7.06,
+      "text": "今天下单 明天就微笑",
+      "line": 3
+    },
+    {
+      "start_s": 7.12,
+      "end_s": 10.32,
+      "text": "点亮生活 每一秒",
+      "line": 4
+    },
+    {
+      "start_s": 14.34,
+      "end_s": 16.92,
+      "text": "叮咚 新品来报到",
+      "line": 5
+    },
+    {
+      "start_s": 16.98,
+      "end_s": 19.34,
+      "text": "好物上架 手快的人先挑",
+      "line": 6
+    },
+    {
+      "start_s": 19.4,
+      "end_s": 21.4,
+      "text": "品质好价 一个都不少",
+      "line": 7
+    },
+    {
+      "start_s": 21.46,
+      "end_s": 24.1,
+      "text": "现在就把快乐打包",
+      "line": 8
+    },
+    {
+      "start_s": 24.16,
+      "end_s": 24.95,
+      "text": "上新啦！",
+      "line": 9
+    }
+  ],
+  "lyric_alignment": {
+    "source": "review/lyric-check.json",
+    "method": "local faster-whisper word timestamps + pinyin token sequence alignment; no online API",
+    "model_id": "minimax-music-3",
+    "lines_total": 9,
+    "lines_matched": 9,
+    "coverage": 1.0,
+    "gate_pass": true,
+    "missing_lines": [],
+    "cues_in_excerpt": 9,
+    "excerpt_start_s": 0.0,
+    "excerpt_end_s": 28.0,
+    "synced_at": "2026-12-30T12:54:03+08:00"
+  }
+}

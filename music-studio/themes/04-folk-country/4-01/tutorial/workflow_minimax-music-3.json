@@ -1,0 +1,107 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_music3_dit_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_music3_dav.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "MiniMaxMusic3TextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "caption": "Global Metadata: Chinese city folk singer-songwriter ballad, gentle acoustic folk. Mood: nostalgic, warm, reflective, slightly wistful, ultimately hopeful. 84 BPM, D major, 4/4. Target length 120 seconds.\nVocal Details: Lead vocal: warm young adult male lead vocal, slightly husky folksy timbre, natural storytelling delivery, subtle breathiness, Mandarin Chinese lyrics. Language: Mandarin Chinese\nArrangement: Instrumentation: fingerpicked steel-string acoustic guitar lead, second acoustic guitar strumming, upright bass, soft brushed snare and shaker, harmonica answers in intro and bridge, warm organ pad, light tambourine in choruses. Structure: solo acoustic guitar intro with a short harmonica melody; Verse 1 voice and fingerpicked guitar; Chorus opens with strummed guitar, upright bass, brushed drums and light tambourine; Verse 2 adds warm organ pad; Chorus 2 fuller; Bridge features acoustic guitar solo with harmonica; final Chorus with double-tracked vocal and warm string pad; gentle Outro on fingerpicked guitar. Production: intimate acoustic folk mix, natural room reverb, warm analog tone, vocal forward, realistic organic instruments, uncluttered arrangement. Avoid: no drum machine, no autotune, no rap, no electronic synths, no heavy compression, no rock distortion.",
+      "lyrics": "[Verse 1]\n十六岁的车站 背着旧行囊\n绿皮火车的窗 装着一整个远方\n父亲沉默的背影 站在月台边上\n那一年我以为 远方就是成长\n\n[Chorus]\n走过的路 有风有雨有阳光\n每一步都算数 每道疤都是奖赏\n那些说再见的人 教会我坚强\n那些回不去的路 都开满了花香\n\n[Verse 2]\n二十岁的城市 霓虹亮到天亮\n出租屋的窗外 月亮瘦成一行\n我把故乡的月 折进旧皮箱\n才懂牵挂是 一碗热汤的重量\n\n[Chorus]\n走过的路 有风有雨有阳光\n每一步都算数 每道疤都是奖赏\n那些说再见的人 教会我坚强\n那些回不去的路 都开满了花香\n\n[Bridge]\n如果青春回头望 我想对它讲\n别怕慢一点 别急着变成大人模样\n你看那条老街 梧桐还在路旁\n\n[Chorus]\n走过的路 有风有雨有阳光\n每一步都算数 每道疤都是奖赏\n那些爱过我的人 让我学会原谅\n那些正在走的路 依然值得歌唱\n\n[Outro]\n慢慢走 别回头 前面还有光\n",
+      "seed": 2026122902,
+      "max_duration": 165.0,
+      "cfg_scale": 1.7,
+      "top_k": 50
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyMiniMaxMusic3LatentAudio",
+    "inputs": {
+      "seconds": 165.0,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 2026122902,
+      "steps": 30,
+      "cfg": 1.7,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecodeAudioTiled",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "tile_size": 1536,
+      "overlap": 64
+    }
+  },
+  "9": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "8",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/4-01_minimax-music-3",
+      "format": "flac"
+    }
+  }
+}

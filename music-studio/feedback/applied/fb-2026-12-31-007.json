@@ -1,0 +1,37 @@
+{
+  "id": "fb-2026-12-31-007",
+  "kind": "content_legal_hold",
+  "subsystem": "release_gate",
+  "title": "4-01 ACE-Step 开放曲目开头出现非预期真人署名“词曲 李宗盛”并漏唱两行",
+  "theme_ids": [
+    "4-01"
+  ],
+  "model_slugs": [
+    "ace-step-1-5-xl-turbo"
+  ],
+  "found_in": "batch-01 provenance audit",
+  "symptom": "12 首人声主题全曲 ASR 复核发现：4-01 ACE-Step 1.5 XL Turbo 在 0–2 秒出现“詞曲 李宗盛”，且 24 行歌词仅匹配 22 行（漏第 1–2 行）；该曲当时 release_status=open，25 秒试听与公开 MP3 包均包含此音频。其余 11 首人声未发现真人署名/词曲/字幕等异常。",
+  "root_cause": "歌词门禁此前只拦截 best-pick / MV 配乐，未同步撤销所有未过门禁曲目的 open 发布状态；泄漏检查只覆盖歌词匹配，未扫描 ASR 文本中的真人姓名/署名类关键词。",
+  "fix": "将该曲 release_status 改为 pending_review，在 recipe 写入 release_hold 与状态历史；删除公开预览及 exports 文件；重建 open MP3 包（26→25 首）、记录包与站点统计（25 open / 11 pending）；补入反馈台账并保留本地生成记录供审计。",
+  "files_changed": [
+    "themes/04-folk-country/4-01/models/ace-step-1-5-xl-turbo/recipe.json",
+    "themes/04-folk-country/4-01/review/compare.json",
+    "themes/04-folk-country/4-01/review/best-pick.json",
+    "batches/batch-01/summary.json",
+    "core/build_site_projection.py",
+    "core/build_downloads.py"
+  ],
+  "verification": "全量 12 首人声 ASR 复核仅此曲命中真人署名；4-01 公开首选仍为 MiniMax Music 3（24/24）；open 包与记录包重建后断言无 pending 音频/预览。",
+  "status": "applied",
+  "verified_on": "2026-12-31",
+  "reusable_lesson": "发布门禁不能只检查“是否被选为首选”；任何公开 open 曲目都应通过歌词门禁与敏感实体（真人姓名、词曲署名、第三方品牌/歌词）扫描。",
+  "site_targets": [
+    "ai:/studio/updates/",
+    "studio:/library/"
+  ],
+  "evidence": [
+    "themes/04-folk-country/4-01/models/ace-step-1-5-xl-turbo/recipe.json",
+    "themes/04-folk-country/4-01/review/lyric-check.json",
+    "batches/batch-01/provenance-ledger.json"
+  ]
+}

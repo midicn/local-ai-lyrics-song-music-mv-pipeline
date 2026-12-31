@@ -1,0 +1,269 @@
+{
+  "schema": "music-studio-visual-tools-registry/v1",
+  "updated": "2026-12-31",
+  "scope": "batch-01 示范 MV 使用的关键帧模型、图生视频模型、字幕/质检工具与字体。仅为许可摘要与来源证据，不构成法律意见；不替代许可原文。",
+  "shared_note": "对外统一口径：AI 生成内容；模型许可允许免费商用（附条件）；不保证独占版权，也不承诺零法律风险。除 Z-Image Turbo（Apache-2.0）外，其余模型/工具并非 OSI 认证的开源无条件商用许可。",
+  "visual_models": [
+    {
+      "id": "z-image-turbo",
+      "name": "Z-Image Turbo（NVFP4 量化，ComfyUI 打包）",
+      "role": "demo MV 关键帧图像生成（8 steps）",
+      "upstream": "Tongyi-MAI/Z-Image-Turbo",
+      "distribution": "Comfy-Org/z_image_turbo（split_files 打包，与本地文件字节数一致）",
+      "license": {
+        "name": "Apache License 2.0",
+        "short": "Apache-2.0",
+        "osi_open_source": true,
+        "free_commercial": "允许免费商用、修改与再分发；须保留版权、许可与 NOTICE 声明（如适用）",
+        "revenue_threshold": "none",
+        "service_clause": "无服务化/营收门槛；不得使用其商标暗示背书",
+        "attribution": "成片建议标注 AI 生成；分发权重或代码时保留 Apache-2.0 许可与版权声明",
+        "conditions": [
+          "保留版权与许可声明",
+          "修改文件须显著标注修改",
+          "不得使用商标暗示背书",
+          "成片无强制署名要求，但平台建议统一标注 AI 生成"
+        ],
+        "source_url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+        "distribution_url": "https://huggingface.co/Comfy-Org/z_image_turbo",
+        "snapshot_files": [
+          {
+            "file": "models/licenses/z-image-turbo_hf_metadata.json",
+            "bytes": 5174,
+            "sha256": "f7e9a6b30dc10c4fcd4b33d7c4e69c9d7d67f755569e2ea360991a3621f70073"
+          },
+          {
+            "file": "models/licenses/z-image-turbo_README.md",
+            "bytes": 13684,
+            "sha256": "87af5e1d7933dbfe091c4048a20805541130690ee813b8039b7f396b47e64338"
+          },
+          {
+            "file": "models/licenses/comfy-org_z-image-turbo_hf_metadata.json",
+            "bytes": 3525,
+            "sha256": "d77f319af4b39d391e3829fe0b0648aedaced8877d0cdb1d71178ad6999881b8"
+          },
+          {
+            "file": "models/licenses/apache-2.0_LICENSE.txt",
+            "bytes": 11358,
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+          }
+        ]
+      },
+      "weights": [
+        {
+          "rel": "diffusion_models/z_image_turbo_nvfp4.safetensors",
+          "path": "C:/comfyui-models/diffusion_models/z_image_turbo_nvfp4.safetensors",
+          "bytes": 4509509600,
+          "sha256": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8",
+          "source_repo": "Comfy-Org/z_image_turbo",
+          "sha256_verified_on": "2026-12-31"
+        },
+        {
+          "rel": "text_encoders/qwen_3_4b_fp4_mixed.safetensors",
+          "path": "C:/comfyui-models/text_encoders/qwen_3_4b_fp4_mixed.safetensors",
+          "bytes": 3479416193,
+          "sha256": "7ca32dcf07dfe7692945d80fff86e3a74cb83c6206b9b223ac6836b939bb85d6",
+          "source_repo": "Comfy-Org/z_image_turbo",
+          "sha256_verified_on": "2026-12-31"
+        },
+        {
+          "rel": "vae/ae.safetensors",
+          "path": "C:/comfyui-models/vae/ae.safetensors",
+          "bytes": 335304388,
+          "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+          "source_repo": "Comfy-Org/z_image_turbo",
+          "sha256_verified_on": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "ltx-2.5-22b-distilled-nvfp4",
+      "name": "LTX-2.5 22B distilled NVFP4（two-stage image-to-video，1280×704）",
+      "role": "demo MV 图生视频（含 latent spatial upscaler；成片音轨来自 best-pick 音乐，未使用生成音频）",
+      "upstream": "Lightricks/LTX-2.5",
+      "distribution": "Lightricks/LTX-2.5（split / ComfyUI 打包，与本地文件字节数一致）",
+      "license": {
+        "name": "LTX-2.x Community License Agreement（2026-08-11；2026-11-11 修订）",
+        "short": "LTX-2.x Community",
+        "osi_open_source": false,
+        "license_category": "开放权重 + 社区许可（非 OSI 认证开源）",
+        "free_commercial": "年营收（含子公司、关联方合并计算）低于 1000 万美元的实体可免费用于商业与生产；达到或超过 1000 万美元须先取得付费商业许可",
+        "revenue_threshold": "USD 10,000,000（含关联实体合计，达到即需付费许可）",
+        "service_clause": "允许托管/远程访问，但须遵守许可及 Attachment A 使用限制；分发模型权重/衍生模型须附完整许可文本与使用限制",
+        "attribution": "成片不强制署名 LTX；不得暗示背书；须遵守适用 AI 透明度/标注/内容凭证法定义务，不得移除或绕开水印、元数据、安全措施",
+        "conditions": [
+          "年营收 ≥ 1000 万美元需付费商业许可",
+          "不得用于 Attachment A 禁止用途",
+          "遵守 AI 法规的透明度/标注义务",
+          "不得移除/绕过安全与内容凭证机制",
+          "分发权重/衍生模型须附完整许可与使用限制",
+          "输出由使用者自行负责"
+        ],
+        "source_url": "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+        "distribution_url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "snapshot_files": [
+          {
+            "file": "models/licenses/ltx-2.5_LICENSE-2_x.txt",
+            "bytes": 36002,
+            "sha256": "f0a06b1bf9228b2964477f0964e83ab1fd4f0c69807350fd1914de86c2543961"
+          },
+          {
+            "file": "models/licenses/ltx-2.5_hf_metadata.json",
+            "bytes": 7239,
+            "sha256": "99700d2448cb70f7aec246a645a458cd15ff29850a70a3dceb293cc09cea8269"
+          }
+        ]
+      },
+      "weights": [
+        {
+          "rel": "diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+          "path": "C:/comfyui-models/diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+          "bytes": 18721548408,
+          "sha256": "4b94231e734c1950f8f6826cb8bd8715d94be5b3e04f8256ee060c5bc3886c30",
+          "source_repo": "Lightricks/LTX-2.5",
+          "sha256_verified_on": "2026-12-31"
+        },
+        {
+          "rel": "text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+          "path": "C:/comfyui-models/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+          "bytes": 15372969374,
+          "sha256": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "source_repo": "Lightricks/LTX-2.5",
+          "sha256_verified_on": "2026-12-31"
+        },
+        {
+          "rel": "vae/ltx-2.5-video-vae-bf16.safetensors",
+          "path": "C:/comfyui-models/vae/ltx-2.5-video-vae-bf16.safetensors",
+          "bytes": 1472223346,
+          "sha256": "847e14ca7f3355debca0cea4eaa24ac0fbcdf0061da054ac89ca638a869ddba3",
+          "source_repo": "Lightricks/LTX-2.5",
+          "sha256_verified_on": "2026-12-31"
+        },
+        {
+          "rel": "vae/ltx-2.5-audio-vae-bf16.safetensors",
+          "path": "C:/comfyui-models/vae/ltx-2.5-audio-vae-bf16.safetensors",
+          "bytes": 364866540,
+          "sha256": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "source_repo": "Lightricks/LTX-2.5",
+          "sha256_verified_on": "2026-12-31"
+        },
+        {
+          "rel": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+          "path": "C:/comfyui-models/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+          "bytes": 995778752,
+          "sha256": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "source_repo": "Lightricks/LTX-2.5",
+          "sha256_verified_on": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "tools_and_assets": [
+    {
+      "id": "faster-whisper-small",
+      "name": "faster-whisper-small（本地 ASR / 歌词检查）",
+      "role": "本地字幕对时与歌词完整度门禁（不随素材包分发）",
+      "license": "MIT",
+      "osi_open_source": true,
+      "source_url": "https://huggingface.co/Systran/faster-whisper-small",
+      "conditions": [
+        "保留版权与许可声明（如分发软件/模型）"
+      ],
+      "snapshot_files": [
+        {
+          "file": "models/licenses/faster-whisper-small_hf_metadata.json",
+          "bytes": 3337,
+          "sha256": "919f35c2e92fb1d1a11a19e077b0f99777c6bad092b66780222a3ee8b585a56f"
+        }
+      ]
+    },
+    {
+      "id": "ffmpeg-9.0.2",
+      "name": "FFmpeg 9.0.2-essentials_build-www.gyan.dev",
+      "role": "本地母带/转码/字幕合成 CLI 工具（不随素材包分发二进制）",
+      "license": "GPL-3.0（构建配置 --enable-gpl --enable-version3）",
+      "osi_open_source": true,
+      "source_url": "https://ffmpeg.org/legal.html",
+      "conditions": [
+        "本地工具，不随成片/记录包分发二进制；工具许可不改变成片归属"
+      ],
+      "snapshot_files": [
+        {
+          "file": "models/licenses/ffmpeg-9.0.2-version.txt",
+          "bytes": 1643,
+          "sha256": "c0fca9ae27eb1b30804e8198ef2dd745be60d38d3d9816338208564943e3a132"
+        }
+      ]
+    },
+    {
+      "id": "noto-serif-sc",
+      "name": "Noto Serif SC（可变字体）",
+      "role": "MV 字幕字体（仅渲染进画面；仓库保留字体及 OFL 原文）",
+      "license": "SIL Open Font License 1.1",
+      "osi_open_source": true,
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notoserifsc",
+      "conditions": [
+        "随仓库分发字体须附 OFL 原文",
+        "不得单独出售字体"
+      ],
+      "snapshot_files": [
+        {
+          "file": "core/fonts/OFL-NotoSerifSC.txt",
+          "bytes": 4350,
+          "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+        }
+      ]
+    },
+    {
+      "id": "noto-sans-sc",
+      "name": "Noto Sans SC（可变字体）",
+      "role": "MV 字幕字体（仅渲染进画面；仓库保留字体及 OFL 原文）",
+      "license": "SIL Open Font License 1.1",
+      "osi_open_source": true,
+      "source_url": "https://github.com/google/fonts/tree/main/ofl/notosanssc",
+      "conditions": [
+        "随仓库分发字体须附 OFL 原文",
+        "不得单独出售字体"
+      ],
+      "snapshot_files": [
+        {
+          "file": "core/fonts/OFL-NotoSansSC.txt",
+          "bytes": 4388,
+          "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+        }
+      ]
+    },
+    {
+      "id": "mp4-muxer-5.2.2",
+      "name": "mp4-muxer 5.2.2",
+      "role": "在线工作台浏览器端 MP4 封装（仅工作台使用）",
+      "license": "MIT",
+      "osi_open_source": true,
+      "source_url": "https://github.com/Vanilagy/mp4-muxer",
+      "conditions": [
+        "保留版权与 MIT 许可声明"
+      ],
+      "snapshot_files": [
+        {
+          "file": "workbench/src/vendor/mp4-muxer.LICENSE.txt",
+          "bytes": 1065,
+          "sha256": "75c54aae7ef6ad652f684f9dd3b71e4dcef86ccebd88cf441ceed7f5eec037c5"
+        }
+      ]
+    }
+  ],
+  "excluded_models": [
+    {
+      "name": "Qwen-Image 2.1 (Research)",
+      "reason": "仅限研究用途，不得用于新 MV；batch-01 未使用"
+    },
+    {
+      "name": "YuE 系列",
+      "reason": "仅限个人非商业使用，未进入公开商用主轴；batch-01 未使用"
+    },
+    {
+      "name": "Windows 系统字体",
+      "reason": "不用于新 MV 字幕；已改用 Noto Serif/Sans SC（OFL-1.1）"
+    }
+  ]
+}

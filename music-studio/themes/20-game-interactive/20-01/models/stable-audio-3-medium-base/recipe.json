@@ -1,0 +1,137 @@
+{
+  "theme_id": "20-01",
+  "model_id": "stable-audio-3-medium-base",
+  "model_name": "Stable Audio 3 Medium Base",
+  "weight_file": [
+    "checkpoints\\stable_audio_3_medium_base.safetensors",
+    "text_encoders\\t5gemma_b_b_ul2.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "stable-audio-3-medium-base",
+    "model_name": "Stable Audio 3 Medium Base",
+    "license": "Stability AI Community License Agreement",
+    "short": "Stability AI Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 1,000,000 年收入（超出许可终止，需企业授权）",
+    "attribution": "“Powered by Stability AI”；NOTICE: “This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved”",
+    "source_url": "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
+  },
+  "prompt_master": "8-bit chiptune adventure game music, upbeat pixel RPG overworld theme. Mood: hopeful, adventurous, cheerful, playful, energetic. 140 BPM, C major, 4/4 time, target length 72 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: square-wave lead melody, pulse-wave arpeggio harmony, triangle-wave bass, noise-channel snare and hi-hat, classic NES-style drums, 8-bit fanfare stabs. Arrangement: short fanfare intro; main chiptune melody A with square lead, triangle bass and noise drums; B section with arpeggio countermelody; A repeats with added octave lead; bridge in the relative minor with marching pulse bass; triumphant return of A; crisp loop-friendly end. Production: authentic 8-bit chiptune mix, crisp but not harsh, bright melody, punchy noise percussion, slightly nostalgic game-console warmth, clear separation of channels. Avoid: no vocals, no singing, no lyrics, no modern EDM synths, no orchestra, no guitars, no harsh distortion.",
+  "prompt_sent": "Instrumental, no vocals, no singing, no lyrics, no rap. 8-bit chiptune adventure game music, upbeat pixel RPG overworld theme, hopeful, adventurous, cheerful, playful, energetic. 140 BPM, C major, 4/4, 72 seconds. square-wave lead melody, pulse-wave arpeggio harmony, triangle-wave bass, noise-channel snare and hi-hat, classic NES-style drums, 8-bit fanfare stabs. short fanfare intro; main chiptune melody A with square lead, triangle bass and noise drums; B section with arpeggio countermelody; A repeats with added octave lead; bridge in the relative minor with marching pulse bass; triumphant return of A; crisp loop-friendly end. authentic 8-bit chiptune mix, crisp but not harsh, bright melody, punchy noise percussion, slightly nostalgic game-console warmth, clear separation of channels.",
+  "lyrics": null,
+  "seed": 2026122910,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 72.0,
+  "duration_actual": 71.982,
+  "native_sample_rate": 44100,
+  "steps": 50,
+  "cfg": 7.0,
+  "sampler": "lcm",
+  "prompt_id": "eb746282-b6e5-4bc4-b5e7-cb78d70ce702",
+  "elapsed_s": 12.05,
+  "lufs": -16.0,
+  "true_peak": -3.0,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -14.4,
+    "source_true_peak": -1.4,
+    "gain_db": -1.6,
+    "limiter_used": false,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -1.6,
+        "limiter": false,
+        "lufs": -16.0,
+        "tp": -3.0
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -3.0,
+    "master_lra": 1.5,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -2.9,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 72.0,
+    "seed": 2026122910,
+    "steps": 50,
+    "cfg": 7.0,
+    "sampler_name": "lcm",
+    "scheduler": "simple",
+    "negative": "",
+    "weight": "stable_audio_3_medium_base.safetensors"
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 72.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 44100,
+        "channels": 2,
+        "duration_actual": 71.982,
+        "sample_peak_dbfs": -1.4,
+        "clipped_samples": 0,
+        "rms_dbfs": -16.71,
+        "silent_ratio": 0.0391
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 71.982,
+        "lufs": -16.0,
+        "true_peak": -3.0,
+        "lra": 1.5,
+        "sample_peak_dbfs": -2.96,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.31,
+        "silent_ratio": 0.0391,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 2.8,
+        "dc_offset": [
+          0.00575,
+          0.00577
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -2.9
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "ai_generated": true,
+  "created": "2026-12-29T20:49:11+08:00",
+  "model_slug": "stable-audio-3-medium-base"
+}

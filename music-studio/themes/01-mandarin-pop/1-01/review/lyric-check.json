@@ -1,0 +1,673 @@
+{
+  "schema": "music-studio-lyric-check/v1",
+  "theme_id": "1-01",
+  "theme_title": "甜系流行情歌·夏夜告白",
+  "vocal": true,
+  "asr_model": "faster-whisper-small",
+  "method": "local faster-whisper word timestamps + pinyin token sequence alignment; no online API",
+  "gate_threshold": 1.0,
+  "line_match_frac": 0.45,
+  "checked_at": "2026-12-30T12:54:02+08:00",
+  "models": {
+    "ace-step-1-5-xl-turbo": {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "model_name": "ACE-Step 1.5 XL Turbo",
+      "status": "checked",
+      "wav_mtime": 1798605595.769,
+      "wav_size": 43200138,
+      "lines_total": 25,
+      "lines_matched": 23,
+      "coverage": 0.92,
+      "token_coverage": 0.8756,
+      "gate_threshold": 1.0,
+      "gate_pass": false,
+      "missing_lines": [
+        2,
+        3
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "晚风把蝉声 吹得很轻",
+          "matched": true,
+          "frac": 0.87,
+          "start_s": 10.8,
+          "end_s": 15.08
+        },
+        {
+          "line": 2,
+          "text": "你走在左边 影子靠得很近",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 3,
+          "text": "便利店门口 汽水冒着冰",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 4,
+          "text": "我数着路灯 不敢看你的眼睛",
+          "matched": true,
+          "frac": 0.76,
+          "start_s": 16.12,
+          "end_s": 20.08
+        },
+        {
+          "line": 5,
+          "text": "你说今晚的星星 像谁的心事",
+          "matched": true,
+          "frac": 0.82,
+          "start_s": 20.08,
+          "end_s": 25.06
+        },
+        {
+          "line": 6,
+          "text": "我攥紧了衣角 练习了千遍的句子",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 25.0,
+          "end_s": 30.32
+        },
+        {
+          "line": 7,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 31.48,
+          "end_s": 36.04
+        },
+        {
+          "line": 8,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 36.04,
+          "end_s": 41.86
+        },
+        {
+          "line": 9,
+          "text": "你笑起来 像橘子汽水冒泡的节拍",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 41.86,
+          "end_s": 46.98
+        },
+        {
+          "line": 10,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 46.98,
+          "end_s": 52.46
+        },
+        {
+          "line": 11,
+          "text": "操场边的秋千 还荡着余温",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 54.94,
+          "end_s": 57.5
+        },
+        {
+          "line": 12,
+          "text": "单车后座 绕过慢慢亮起的城",
+          "matched": true,
+          "frac": 0.89,
+          "start_s": 57.5,
+          "end_s": 59.84
+        },
+        {
+          "line": 13,
+          "text": "耳机分你一边 循环着晚风",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 59.84,
+          "end_s": 62.36
+        },
+        {
+          "line": 14,
+          "text": "你说这条路 今晚好像特别短",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 62.36,
+          "end_s": 65.12
+        },
+        {
+          "line": 15,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 66.54,
+          "end_s": 70.98
+        },
+        {
+          "line": 16,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 70.98,
+          "end_s": 76.78
+        },
+        {
+          "line": 17,
+          "text": "你笑起来 像橘子汽水冒泡的节拍",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 76.78,
+          "end_s": 82.04
+        },
+        {
+          "line": 18,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 82.04,
+          "end_s": 87.56
+        },
+        {
+          "line": 19,
+          "text": "如果明年的夏天 还能并肩走",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 97.94,
+          "end_s": 102.76
+        },
+        {
+          "line": 20,
+          "text": "我想把这句话 再说一遍给你听",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 102.76,
+          "end_s": 109.1
+        },
+        {
+          "line": 21,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 111.36,
+          "end_s": 116.44
+        },
+        {
+          "line": 22,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 116.44,
+          "end_s": 121.82
+        },
+        {
+          "line": 23,
+          "text": "你笑起来 像星星落进汽水的节拍",
+          "matched": true,
+          "frac": 0.86,
+          "start_s": 121.82,
+          "end_s": 126.96
+        },
+        {
+          "line": 24,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 0.94,
+          "start_s": 126.96,
+          "end_s": 132.8
+        },
+        {
+          "line": 25,
+          "text": "趁这夏夜正好 我喜欢你",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 134.18,
+          "end_s": 140.24
+        }
+      ],
+      "asr_duration_s": 150.0,
+      "asr_text": "哼哼哼 哼哼哼哼哼哼 哼哼哼晚风把揚聲吹的很近你走着路但不看看你的眼睛你说今晚的星星笑谁的心事我散见了一脚我練習了前邊的趨勢我攥緊了一腳 練習了前邊的句子趁著夏夜正好 我想對你告白把藏了一整個 姐姐的喜歡都說出來你笑起來 像橘子氣水 冒泡的街牌每一個起泡都是我 心動的公開心动的公开操场变得秋千海 当着愚闻单车后座 绕过满两级的城二级饭你一杯讯 换着晚风你说这条路 今晚好像特别短趁着下夜正好 我想对你告白把藏了一整个季节的喜欢都说出来你笑起來 想去自欺睡都说出来 你笑起来像狙子起水 冒泡的街牌每一个起跑 都是我 心动的公开如果明年的夏天 还能并肩走我想把這句話天还能并肩走我想把这句话再说一遍给你听趁着下夜正好我想对你告白把藏了一整个姐姐的喜欢都说出来你笑起来相信寂寞进去睡的街牌每個氣泡都是我起睡的街牌每颗旗袍都是我心动的公开盛着夏夜正好我喜欢你",
+      "elapsed_s": 33.2
+    },
+    "minimax-music-3": {
+      "model_id": "minimax-music-3",
+      "model_name": "MiniMax Music 3",
+      "status": "checked",
+      "wav_mtime": 1798605782.821,
+      "wav_size": 43197060,
+      "lines_total": 25,
+      "lines_matched": 25,
+      "coverage": 1.0,
+      "token_coverage": 0.98,
+      "gate_threshold": 1.0,
+      "gate_pass": true,
+      "missing_lines": [],
+      "lines": [
+        {
+          "line": 1,
+          "text": "晚风把蝉声 吹得很轻",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 13.96,
+          "end_s": 17.08
+        },
+        {
+          "line": 2,
+          "text": "你走在左边 影子靠得很近",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 17.08,
+          "end_s": 19.84
+        },
+        {
+          "line": 3,
+          "text": "便利店门口 汽水冒着冰",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 19.84,
+          "end_s": 23.4
+        },
+        {
+          "line": 4,
+          "text": "我数着路灯 不敢看你的眼睛",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 23.4,
+          "end_s": 27.08
+        },
+        {
+          "line": 5,
+          "text": "你说今晚的星星 像谁的心事",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 27.84,
+          "end_s": 32.84
+        },
+        {
+          "line": 6,
+          "text": "我攥紧了衣角 练习了千遍的句子",
+          "matched": true,
+          "frac": 0.92,
+          "start_s": 32.84,
+          "end_s": 37.86
+        },
+        {
+          "line": 7,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 37.86,
+          "end_s": 43.92
+        },
+        {
+          "line": 8,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 43.92,
+          "end_s": 48.12
+        },
+        {
+          "line": 9,
+          "text": "你笑起来 像橘子汽水冒泡的节拍",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 48.12,
+          "end_s": 51.62
+        },
+        {
+          "line": 10,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 0.94,
+          "start_s": 51.62,
+          "end_s": 58.1
+        },
+        {
+          "line": 11,
+          "text": "操场边的秋千 还荡着余温",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 61.0,
+          "end_s": 63.78
+        },
+        {
+          "line": 12,
+          "text": "单车后座 绕过慢慢亮起的城",
+          "matched": true,
+          "frac": 0.92,
+          "start_s": 63.78,
+          "end_s": 66.54
+        },
+        {
+          "line": 13,
+          "text": "耳机分你一边 循环着晚风",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 66.94,
+          "end_s": 69.98
+        },
+        {
+          "line": 14,
+          "text": "你说这条路 今晚好像特别短",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 69.98,
+          "end_s": 72.8
+        },
+        {
+          "line": 15,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 72.8,
+          "end_s": 78.4
+        },
+        {
+          "line": 16,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 78.4,
+          "end_s": 82.12
+        },
+        {
+          "line": 17,
+          "text": "你笑起来 像橘子汽水冒泡的节拍",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 82.6,
+          "end_s": 86.14
+        },
+        {
+          "line": 18,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 0.94,
+          "start_s": 86.14,
+          "end_s": 92.64
+        },
+        {
+          "line": 19,
+          "text": "如果明年的夏天 还能并肩走",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 99.14,
+          "end_s": 103.48
+        },
+        {
+          "line": 20,
+          "text": "我想把这句话 再说一遍给你听",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 105.74,
+          "end_s": 109.88
+        },
+        {
+          "line": 21,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 109.88,
+          "end_s": 115.68
+        },
+        {
+          "line": 22,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 115.68,
+          "end_s": 119.42
+        },
+        {
+          "line": 23,
+          "text": "你笑起来 像星星落进汽水的节拍",
+          "matched": true,
+          "frac": 0.89,
+          "start_s": 120.08,
+          "end_s": 122.98
+        },
+        {
+          "line": 24,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 122.98,
+          "end_s": 128.48
+        },
+        {
+          "line": 25,
+          "text": "趁这夏夜正好 我喜欢你",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 129.04,
+          "end_s": 134.34
+        }
+      ],
+      "asr_duration_s": 149.99,
+      "asr_text": "啊晚风把产生吹得很轻你走在左边影子靠得很近便利点门口 起水冒着冰我数着路灯不敢看你的眼睛你说今晚的星星看看你的眼睛你说今晚的星星像谁的心事我曾经了一脚联系了前编的句子趁着下夜正好我想对你告白把藏了一整个季节的喜欢都说出来你笑起来像橘子起水冒泡的街拍每個氣泡都是我随忙跑的街牌每个机炮都是我心动的公开操场变得秋千海当着雨温单车后座绕过慢慢亮起的城耳机分你一遍循环着晚风你说这条路今晚好像特别短趁着下夜正好我想对你告白把藏了一整個記憶我想对你告白把藏了一整颗季节的喜欢都说出来你笑起来想去自己睡猫跑的街拍每个起跑都是我心动的公开如果明年的夏天还能平减走明年的夏天还能平减走我想把这句话再说一遍给你听趁着下夜正好我想对你告白把藏了一整个季节的喜欢都说出来你想起来像星星落进汽水的街牌每一个气泡都是我心动的公开是我心动的公开趁着下夜正好我喜欢你",
+      "elapsed_s": 17.9
+    },
+    "ace-music-v1-flash": {
+      "model_id": "ace-music-v1-flash",
+      "model_name": "ACE Music V1 Flash INT8",
+      "status": "checked",
+      "wav_mtime": 1798605834.312,
+      "wav_size": 43165578,
+      "lines_total": 25,
+      "lines_matched": 25,
+      "coverage": 1.0,
+      "token_coverage": 0.9664,
+      "gate_threshold": 1.0,
+      "gate_pass": true,
+      "missing_lines": [],
+      "lines": [
+        {
+          "line": 1,
+          "text": "晚风把蝉声 吹得很轻",
+          "matched": true,
+          "frac": 0.81,
+          "start_s": 8.94,
+          "end_s": 12.86
+        },
+        {
+          "line": 2,
+          "text": "你走在左边 影子靠得很近",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 12.86,
+          "end_s": 17.96
+        },
+        {
+          "line": 3,
+          "text": "便利店门口 汽水冒着冰",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 18.92,
+          "end_s": 22.94
+        },
+        {
+          "line": 4,
+          "text": "我数着路灯 不敢看你的眼睛",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 22.94,
+          "end_s": 27.92
+        },
+        {
+          "line": 5,
+          "text": "你说今晚的星星 像谁的心事",
+          "matched": true,
+          "frac": 0.9,
+          "start_s": 29.18,
+          "end_s": 34.48
+        },
+        {
+          "line": 6,
+          "text": "我攥紧了衣角 练习了千遍的句子",
+          "matched": true,
+          "frac": 0.92,
+          "start_s": 34.48,
+          "end_s": 39.66
+        },
+        {
+          "line": 7,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 39.66,
+          "end_s": 44.26
+        },
+        {
+          "line": 8,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 44.26,
+          "end_s": 49.88
+        },
+        {
+          "line": 9,
+          "text": "你笑起来 像橘子汽水冒泡的节拍",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 49.88,
+          "end_s": 55.42
+        },
+        {
+          "line": 10,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 55.42,
+          "end_s": 60.7
+        },
+        {
+          "line": 11,
+          "text": "操场边的秋千 还荡着余温",
+          "matched": true,
+          "frac": 0.92,
+          "start_s": 62.4,
+          "end_s": 67.0
+        },
+        {
+          "line": 12,
+          "text": "单车后座 绕过慢慢亮起的城",
+          "matched": true,
+          "frac": 0.89,
+          "start_s": 67.0,
+          "end_s": 72.46
+        },
+        {
+          "line": 13,
+          "text": "耳机分你一边 循环着晚风",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 72.46,
+          "end_s": 76.96
+        },
+        {
+          "line": 14,
+          "text": "你说这条路 今晚好像特别短",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 76.96,
+          "end_s": 81.9
+        },
+        {
+          "line": 15,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 81.9,
+          "end_s": 86.9
+        },
+        {
+          "line": 16,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 86.9,
+          "end_s": 92.42
+        },
+        {
+          "line": 17,
+          "text": "你笑起来 像橘子汽水冒泡的节拍",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 92.42,
+          "end_s": 97.9
+        },
+        {
+          "line": 18,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 97.9,
+          "end_s": 102.86
+        },
+        {
+          "line": 19,
+          "text": "如果明年的夏天 还能并肩走",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 102.88,
+          "end_s": 107.86
+        },
+        {
+          "line": 20,
+          "text": "我想把这句话 再说一遍给你听",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 107.86,
+          "end_s": 115.6
+        },
+        {
+          "line": 21,
+          "text": "趁这夏夜正好 我想对你告白",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 116.96,
+          "end_s": 121.64
+        },
+        {
+          "line": 22,
+          "text": "把藏了一整个季节的喜欢 都说出来",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 121.64,
+          "end_s": 127.26
+        },
+        {
+          "line": 23,
+          "text": "你笑起来 像星星落进汽水的节拍",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 127.26,
+          "end_s": 132.92
+        },
+        {
+          "line": 24,
+          "text": "每一个气泡 都是我心动的公开",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 132.92,
+          "end_s": 138.22
+        },
+        {
+          "line": 25,
+          "text": "趁这夏夜正好 我喜欢你",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 139.16,
+          "end_s": 147.78
+        }
+      ],
+      "asr_duration_s": 149.88,
+      "asr_text": "Zither Harp放鬆把纏繩吹到很盡你走在左邊影子靠的很近便利點門口起水冒著冰我數著路燈不更看你的眼睛你说不敢看你的眼睛你说今晚的信息像谁的心事我曾经了一脚练习了千变的句子唱着下夜正好我想对你告白把藏了一整个季节的喜欢都说出来你笑起来想取自己睡 冒泡的街你笑起來 像曲子起水 冒泡的街拍每一個起泡 都是我心動的公開操場點的秋千 還等著雨溫單車後座繞過 冒冒涼氣的城二級分你一遍 循環著晚風你说这条路尽循环这晚风你说这条路今晚好像特别短趁着下夜正好我想对你告白把散了一整个季节的喜欢都说出来你笑起来想去自起水冒泡的街拍每一个起泡都是我心动的公开如果明年的下都是我心动的公开路过明年的夏天还能比应见走我想把这句话再说一点给你听唱着下雨正好我想对你告白把藏了一整个季节的喜欢都说出来你笑起來 像星星喜歡都說出來你想起來相信星落進汽水的街派每一個起泡都是我心動的公開撐著撐著下夜正好我喜歡你",
+      "elapsed_s": 18.8
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ace_music_v1_flash_int8_convrot.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "TextEncodeAceMusicFlash",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "caption": "Retro 1980s synthwave, outrun electronic instrumental, nostalgic, futuristic, cinematic, driving, neon night, 104 BPM, 4/4, E minor. Instrumental.\nNo vocals, no singing, no lyrics.\nInstrumentation: analog synth bass arpeggio, gated-reverb snare, punchy 80s drum machine kick, glossy Juno-style pad chords, bright saw-wave lead melody, bell pluck arpeggios, tom fills.\nStructure: intro with shimmering pad and filtered arpeggio; drum machine and bass arpeggio enter; main synth lead melody soars after eight bars; B section adds octave arpeggios and tom fills; short filtered breakdown with pad and reverse cymbal; full main theme returns with layered saw lead and gated snare; loop-friendly outro groove.\nProduction: glossy retro 80s mix, gated-reverb snare, wide chorus pads, tape saturation, analog warmth, cinematic neon night-drive atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no modern dubstep, no acoustic drums, no harsh noise.",
+      "lyrics": "",
+      "duration": 120.0,
+      "seed": 2026122907,
+      "use_abc": false,
+      "abc": "",
+      "plan_mode": "use supplied plan",
+      "music_temperature": 1.0,
+      "music_top_k": 100,
+      "music_top_p": 0.95,
+      "music_repetition_penalty": 1.2
+    }
+  },
+  "3": {
+    "class_type": "EmptyAceMusicFlashLatentAudio",
+    "inputs": {
+      "seconds": 120.0,
+      "batch_size": 1
+    }
+  },
+  "4": {
+    "class_type": "SampleAceMusicFlash",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "conditioning": [
+        "2",
+        0
+      ],
+      "seed": 2026122907,
+      "sampler": "ab3",
+      "steps": 15
+    }
+  },
+  "5": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "4",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "5",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/12-01_M3",
+      "format": "flac"
+    }
+  }
+}

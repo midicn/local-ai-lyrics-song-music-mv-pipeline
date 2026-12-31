@@ -1,0 +1,20 @@
+{
+  "id": "fb-2026-12-30-001",
+  "kind": "bug_fix",
+  "subsystem": "audio_mastering",
+  "title": "母带限幅振荡导致响度未过（20-01 MiniMax Music 3）",
+  "theme_ids": ["20-01"],
+  "model_slugs": ["minimax-music-3"],
+  "found_in": "batch-01",
+  "symptom": "20-01 的 MiniMax Music 3 首次母带停在 -18.4 LUFS，限幅迭代在启用/关闭之间振荡，未进入 -16 ± 0.5 LUFS 目标带。",
+  "root_cause": "母带循环每轮重新判断限幅是否启用，单轮真峰值未超限就关闭限幅，导致下一轮响度回落并再次超限，形成振荡。",
+  "fix": "studio_common.master_audio：限幅一旦启用不再关闭；响度容差放宽到 0.4 LU；每轮保留最优迭代结果。",
+  "files_changed": ["core/studio_common.py"],
+  "verification": "重跑后 -16.3 LUFS / 真峰值 -1.4 dBTP，客观 QA 通过。",
+  "status": "applied",
+  "verified_on": "2026-12-29",
+  "backfilled_on": "2026-12-30",
+  "reusable_lesson": "闭环响度控制中的执行器状态要单调保持；用目标容差 + 保留最优迭代避免在边界来回抖动。",
+  "site_targets": ["ai:/studio/fixes/mastering-limiter-oscillation", "studio:/pipelines/"],
+  "evidence": ["batches/batch-01/验收报告.md", "themes/20-game-interactive/20-01/models/minimax-music-3/recipe.json"]
+}

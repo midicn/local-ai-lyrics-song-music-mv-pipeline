@@ -1,0 +1,75 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ace_music_v1_flash_int8_convrot.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "TextEncodeAceMusicFlash",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "caption": "8-bit chiptune adventure game music, upbeat pixel RPG overworld theme, hopeful, adventurous, cheerful, playful, energetic, 140 BPM, 4/4, C major. Instrumental.\nNo vocals, no singing, no lyrics.\nInstrumentation: square-wave lead melody, pulse-wave arpeggio harmony, triangle-wave bass, noise-channel snare and hi-hat, classic NES-style drums, 8-bit fanfare stabs.\nStructure: short fanfare intro; main chiptune melody A with square lead, triangle bass and noise drums; B section with arpeggio countermelody; A repeats with added octave lead; bridge in the relative minor with marching pulse bass; triumphant return of A; crisp loop-friendly end.\nProduction: authentic 8-bit chiptune mix, crisp but not harsh, bright melody, punchy noise percussion, slightly nostalgic game-console warmth, clear separation of channels. Avoid: no vocals, no singing, no lyrics, no modern EDM synths, no orchestra, no guitars, no harsh distortion.",
+      "lyrics": "",
+      "duration": 72.0,
+      "seed": 2026122910,
+      "use_abc": false,
+      "abc": "",
+      "plan_mode": "use supplied plan",
+      "music_temperature": 1.0,
+      "music_top_k": 100,
+      "music_top_p": 0.95,
+      "music_repetition_penalty": 1.2
+    }
+  },
+  "3": {
+    "class_type": "EmptyAceMusicFlashLatentAudio",
+    "inputs": {
+      "seconds": 72.0,
+      "batch_size": 1
+    }
+  },
+  "4": {
+    "class_type": "SampleAceMusicFlash",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "conditioning": [
+        "2",
+        0
+      ],
+      "seed": 2026122910,
+      "sampler": "ab3",
+      "steps": 15
+    }
+  },
+  "5": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "4",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "5",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/20-01_M3",
+      "format": "flac"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "theme_id": "13-01",
+  "model_id": "ace-music-v1-flash",
+  "model_name": "ACE Music V1 Flash INT8",
+  "weight_file": [
+    "checkpoints\\ace_music_v1_flash_int8_convrot.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-music-v1-flash",
+    "model_name": "ACE Music V1 Flash INT8",
+    "license": "ACE Music v1 Flash Community License Agreement",
+    "short": "ACE Music v1 Flash Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+    "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+    "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  "prompt_master": "Chinese guofeng xianxia orchestral epic, traditional Chinese instruments with modern cinematic production. Mood: epic, ethereal, heroic, mystical, soaring. 92 BPM, D minor, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: guzheng runs and glissando, dizi and xiao bamboo flute melody, erhu solo lines, pipa tremolo, Chinese dagu and tanggu drums, deep taiko hits, orchestral strings pad, choir 'ah' pad, bells and chimes, deep sub bass rumble. Arrangement: intro with mountain wind and guzheng harmonics; dizi melody over a string pad; pipa and mid strings enter; erhu sings the main theme; big Chinese drums and taiko build into a soaring orchestral climax with guzheng cascades and choir; short ethereal bridge with xiao solo and bells; final heroic climax returns with full percussion and strings; ending on guzheng glissando and wind. Production: cinematic hybrid orchestral mix, wide soundstage, deep sub, crisp plucked instruments, soaring strings, epic hall reverb. Avoid: no vocals, no singing, no lyrics, no rap, no western electric guitar solo, no EDM club beat.",
+  "prompt_sent": "Chinese guofeng xianxia orchestral epic, traditional Chinese instruments with modern cinematic production, epic, ethereal, heroic, mystical, soaring, 92 BPM, 4/4, D minor. Instrumental.\nNo vocals, no singing, no lyrics.\nInstrumentation: guzheng runs and glissando, dizi and xiao bamboo flute melody, erhu solo lines, pipa tremolo, Chinese dagu and tanggu drums, deep taiko hits, orchestral strings pad, choir 'ah' pad, bells and chimes, deep sub bass rumble.\nStructure: intro with mountain wind and guzheng harmonics; dizi melody over a string pad; pipa and mid strings enter; erhu sings the main theme; big Chinese drums and taiko build into a soaring orchestral climax with guzheng cascades and choir; short ethereal bridge with xiao solo and bells; final heroic climax returns with full percussion and strings; ending on guzheng glissando and wind.\nProduction: cinematic hybrid orchestral mix, wide soundstage, deep sub, crisp plucked instruments, soaring strings, epic hall reverb. Avoid: no vocals, no singing, no lyrics, no rap, no western electric guitar solo, no EDM club beat.",
+  "lyrics": "",
+  "seed": 2026122908,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 120.0,
+  "duration_actual": 120.0,
+  "native_sample_rate": 48000,
+  "steps": 15,
+  "cfg": "n/a",
+  "sampler": "ab3",
+  "prompt_id": "4bda2858-6ca4-4369-8313-923156782f44",
+  "elapsed_s": 36.19,
+  "lufs": -16.5,
+  "true_peak": -1.1,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -16.3,
+    "source_true_peak": 0.1,
+    "gain_db": 0.7,
+    "limiter_used": true,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": 0.3,
+        "limiter": true,
+        "lufs": -16.0,
+        "tp": -0.6
+      },
+      {
+        "it": 1,
+        "gain_db": -0.2,
+        "limiter": true,
+        "lufs": -16.2,
+        "tp": -0.8
+      },
+      {
+        "it": 2,
+        "gain_db": -0.5,
+        "limiter": true,
+        "lufs": -16.7,
+        "tp": -1.3
+      },
+      {
+        "it": 3,
+        "gain_db": 0.2,
+        "limiter": false,
+        "lufs": -16.5,
+        "tp": -1.1
+      }
+    ],
+    "master_lufs": -16.5,
+    "master_true_peak": -1.1,
+    "master_lra": 7.2,
+    "mp3_lufs": -16.5,
+    "mp3_true_peak": -1.0,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 120.0,
+    "seed": 2026122908,
+    "sampler": "ab3",
+    "steps": 15,
+    "use_abc": false,
+    "plan_mode": "use supplied plan",
+    "music_temperature": 1.0,
+    "music_top_k": 100,
+    "music_top_p": 0.95,
+    "music_repetition_penalty": 1.2
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 120.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 120.0,
+        "sample_peak_dbfs": 0.0,
+        "clipped_samples": 6,
+        "rms_dbfs": -18.75,
+        "silent_ratio": 0.0167
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 120.0,
+        "lufs": -16.5,
+        "true_peak": -1.1,
+        "lra": 7.2,
+        "sample_peak_dbfs": -2.1,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.98,
+        "silent_ratio": 0.0167,
+        "lead_silence_s": 2.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          -0.00023,
+          -0.00022
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.5,
+        "true_peak": -1.0
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "pending_review",
+  "ai_generated": true,
+  "created": "2026-12-29T20:43:08+08:00",
+  "model_slug": "ace-music-v1-flash"
+}

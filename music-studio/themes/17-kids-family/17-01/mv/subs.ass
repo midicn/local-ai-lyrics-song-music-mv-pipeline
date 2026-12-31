@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 704
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Noto Serif SC,42,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,2,0,1,1.8,1.2,2,70,70,44,1
+Style: LyricSmall,Noto Serif SC,34,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,1,0,1,1.6,1.0,2,70,70,44,1
+Style: Title,Noto Serif SC,64,&H00FFFFFF,&H000000FF,&H00201410,&H90000000,-1,0,0,0,100,100,6,0,1,2.2,2.0,7,64,0,52,1
+Style: SubTitle,Noto Sans SC,22,&H00F2F2F2,&H000000FF,&H00201812,&H80000000,0,0,0,0,100,100,2,0,1,1.2,0.8,7,68,0,136,1
+Style: EndCard,Noto Sans SC,22,&H00FFFFFF,&H000000FF,&H00181210,&H90000000,0,0,0,0,100,100,1,0,1,1.2,1.0,2,70,70,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:03.40,Title,,0,0,0,,{\fad(450,500)}云朵找月亮
+Dialogue: 1,0:00:00.35,0:00:03.40,SubTitle,,0,0,0,,{\fad(450,500)}The Little Cloud Finds the Moon  ·  AI 音乐工坊 示范 MV
+Dialogue: 0,0:00:05.86,0:00:10.54,Lyric,,0,0,0,,{\fad(180,220)}小小一朵云 住在山那边
+Dialogue: 0,0:00:10.60,0:00:15.18,Lyric,,0,0,0,,{\fad(180,220)}听见月亮说 今晚有点饿
+Dialogue: 0,0:00:15.24,0:00:20.68,Lyric,,0,0,0,,{\fad(180,220)}它把星星 一颗一颗数着
+Dialogue: 0,0:00:20.74,0:00:24.28,Lyric,,0,0,0,,{\fad(180,220)}踮起脚尖 飘过小河
+Dialogue: 0,0:00:25.00,0:00:28.02,Lyric,,0,0,0,,{\fad(180,220)}云朵找月亮 穿过彩虹桥
+Dialogue: 0,0:00:28.08,0:00:30.46,Lyric,,0,0,0,,{\fad(180,220)}飘过钟楼 飘过睡着的小镇
+Dialogue: 0,0:00:30.52,0:00:32.70,Lyric,,0,0,0,,{\fad(180,220)}云朵找月亮 月亮笑眯眯
+Dialogue: 0,0:00:33.10,0:00:36.14,Lyric,,0,0,0,,{\fad(180,220)}伸出手来说 我一直在这里
+Dialogue: 0,0:00:37.94,0:00:41.44,Lyric,,0,0,0,,{\fad(180,220)}它又变成一只小白兔
+Dialogue: 0,0:00:42.80,0:00:44.95,Lyric,,0,0,0,,{\fad(180,220)}跳进池塘 洗了洗脚丫
+Dialogue: 2,0:00:45.20,0:00:47.95,EndCard,,0,0,0,,{\fad(400,700)}本地开源模型生成 · 音乐 ace-step-1-5-xl-turbo ACE-Step 1.5 XL Turbo · 关键帧 Z-Image Turbo · 视频 LTX-2.5\N{\fs20}AI 生成内容 · 模型许可允许免费商用（附条件）· 不保证独占版权

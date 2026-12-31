@@ -1,0 +1,21 @@
+{
+  "theme_id": "17-01",
+  "updated": "2026-12-30T12:52:06+08:00",
+  "results": [
+    {
+      "model": "ace-step-1-5-xl-turbo",
+      "ok": true,
+      "failed": []
+    },
+    {
+      "model": "minimax-music-3",
+      "ok": true,
+      "failed": []
+    },
+    {
+      "model": "ace-music-v1-flash",
+      "ok": true,
+      "failed": []
+    }
+  ]
+}

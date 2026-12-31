@@ -1,0 +1,364 @@
+{
+  "theme_id": "20-01",
+  "theme_title": "像素冒险·启程",
+  "category": "20-game-interactive",
+  "vocal": false,
+  "reviewed_at": "2026-12-29T20:52:13+08:00",
+  "method": "automated five-dimension proxy review (no human listening); objective QA gating",
+  "dimension_names": {
+    "fit": "风格/场景贴合度",
+    "arrangement": "编曲层次",
+    "vocal_or_melody": "人声/旋律质量",
+    "dynamics": "动态与情绪推进",
+    "flaw_control": "瑕疵控制"
+  },
+  "models": {
+    "ace-step-1-5-xl-turbo": {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "model_name": "ACE-Step 1.5 XL Turbo",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -4.3,
+        "lra": 1.2,
+        "duration_actual": 72.0
+      },
+      "features": {
+        "duration_s": 72.0,
+        "bands_pct": {
+          "sub": 10.33,
+          "bass": 48.98,
+          "lowmid": 13.94,
+          "mid": 22.37,
+          "highmid": 2.86,
+          "air": 1.51
+        },
+        "spectral_centroid_hz": 606.4,
+        "spectral_flatness": 0.0016,
+        "stereo_width": 0.409,
+        "rms_profile_db": [
+          -19.7,
+          -19.5,
+          -19.3,
+          -19.3,
+          -18.5,
+          -18.6,
+          -19.0,
+          -18.9,
+          -19.4,
+          -35.0
+        ],
+        "dynamic_range_db": 2.41,
+        "build_db": 0.74,
+        "tail_drop_db": -16.16,
+        "onsets_per_s": 4.19,
+        "bpm_estimate": 127.7,
+        "bpm_error": 12.3,
+        "vocal_band_pct": 35.2,
+        "vocal_modulation_peak": 0.779,
+        "loop_head_tail_corr": -0.252,
+        "loop_level_diff_db": 49.88
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 8.0,
+        "flaw_control": 9.5
+      },
+      "total": 42.9,
+      "rejected": false,
+      "review_notes": [
+        "首尾包络相似度低，循环衔接需试听"
+      ],
+      "elapsed_s": 18.06,
+      "model_slug": "ace-step-1-5-xl-turbo"
+    },
+    "minimax-music-3": {
+      "model_id": "minimax-music-3",
+      "model_name": "MiniMax Music 3",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.3,
+        "true_peak": -1.4,
+        "lra": 8.8,
+        "duration_actual": 71.99
+      },
+      "features": {
+        "duration_s": 71.99,
+        "bands_pct": {
+          "sub": 17.93,
+          "bass": 43.81,
+          "lowmid": 8.91,
+          "mid": 23.57,
+          "highmid": 5.11,
+          "air": 0.52
+        },
+        "spectral_centroid_hz": 554.1,
+        "spectral_flatness": 0.0064,
+        "stereo_width": 0.607,
+        "rms_profile_db": [
+          -29.8,
+          -30.6,
+          -24.3,
+          -21.5,
+          -25.2,
+          -23.4,
+          -18.8,
+          -20.5,
+          -21.8,
+          -18.2
+        ],
+        "dynamic_range_db": 15.39,
+        "build_db": 9.28,
+        "tail_drop_db": 2.72,
+        "onsets_per_s": 3.32,
+        "bpm_estimate": 101.7,
+        "bpm_error": 38.3,
+        "vocal_band_pct": 33.4,
+        "vocal_modulation_peak": 0.649,
+        "loop_head_tail_corr": -0.186,
+        "loop_level_diff_db": -13.89
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 9.6,
+        "flaw_control": 9.5
+      },
+      "total": 44.5,
+      "rejected": false,
+      "review_notes": [
+        "首尾包络相似度低，循环衔接需试听"
+      ],
+      "elapsed_s": 69.38,
+      "model_slug": "minimax-music-3"
+    },
+    "ace-music-v1-flash": {
+      "model_id": "ace-music-v1-flash",
+      "model_name": "ACE Music V1 Flash INT8",
+      "release_status": "pending_review",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -1.3,
+        "lra": 1.0,
+        "duration_actual": 71.48
+      },
+      "features": {
+        "duration_s": 71.48,
+        "bands_pct": {
+          "sub": 16.63,
+          "bass": 49.54,
+          "lowmid": 7.31,
+          "mid": 13.5,
+          "highmid": 6.16,
+          "air": 5.79
+        },
+        "spectral_centroid_hz": 1205.6,
+        "spectral_flatness": 0.0191,
+        "stereo_width": 0.191,
+        "rms_profile_db": [
+          -19.2,
+          -18.8,
+          -18.7,
+          -18.5,
+          -18.3,
+          -18.7,
+          -18.6,
+          -18.6,
+          -18.7,
+          -25.2
+        ],
+        "dynamic_range_db": 1.88,
+        "build_db": 0.37,
+        "tail_drop_db": -6.63,
+        "onsets_per_s": 5.96,
+        "bpm_estimate": 127.7,
+        "bpm_error": 12.3,
+        "vocal_band_pct": 22.0,
+        "vocal_modulation_peak": 0.684,
+        "loop_head_tail_corr": -0.065,
+        "loop_level_diff_db": 29.89
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.1,
+        "dynamics": 8.0,
+        "flaw_control": 9.5
+      },
+      "total": 42.1,
+      "rejected": false,
+      "review_notes": [
+        "首尾包络相似度低，循环衔接需试听"
+      ],
+      "elapsed_s": 24.03,
+      "model_slug": "ace-music-v1-flash"
+    },
+    "stable-audio-3-medium-base": {
+      "model_id": "stable-audio-3-medium-base",
+      "model_name": "Stable Audio 3 Medium Base",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -3.0,
+        "lra": 1.5,
+        "duration_actual": 71.98
+      },
+      "features": {
+        "duration_s": 71.98,
+        "bands_pct": {
+          "sub": 2.11,
+          "bass": 69.92,
+          "lowmid": 6.29,
+          "mid": 16.02,
+          "highmid": 2.39,
+          "air": 0.89
+        },
+        "spectral_centroid_hz": 484.8,
+        "spectral_flatness": 0.0143,
+        "stereo_width": 0.002,
+        "rms_profile_db": [
+          -18.2,
+          -17.9,
+          -18.1,
+          -17.8,
+          -18.7,
+          -18.2,
+          -18.2,
+          -18.1,
+          -18.1,
+          -37.8
+        ],
+        "dynamic_range_db": 1.58,
+        "build_db": -0.14,
+        "tail_drop_db": -19.61,
+        "onsets_per_s": 4.74,
+        "bpm_estimate": 127.7,
+        "bpm_error": 12.3,
+        "vocal_band_pct": 21.0,
+        "vocal_modulation_peak": 0.673,
+        "loop_head_tail_corr": 0.23,
+        "loop_level_diff_db": 69.82
+      },
+      "dimensions": {
+        "fit": 8.5,
+        "arrangement": 8.4,
+        "vocal_or_melody": 7.9,
+        "dynamics": 7.5,
+        "flaw_control": 9.5
+      },
+      "total": 41.8,
+      "rejected": false,
+      "review_notes": [
+        "后半段未形成推进"
+      ],
+      "elapsed_s": 12.05,
+      "model_slug": "stable-audio-3-medium-base"
+    }
+  },
+  "ranking": [
+    "minimax-music-3",
+    "ace-step-1-5-xl-turbo",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "rejected_models": [],
+  "best": {
+    "model_slug": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "total": 44.5,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 9.2,
+      "vocal_or_melody": 7.9,
+      "dynamics": 9.6,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "audio": {
+      "master_wav": "models/minimax-music-3/master.wav",
+      "mp3": "models/minimax-music-3/music_320k.mp3",
+      "raw_flac": "models/minimax-music-3/raw.flac"
+    },
+    "reason": "自动评审首选 minimax-music-3（MiniMax Music 3）：五维合计 44.5/50，风格/场景贴合度 8.3、编曲层次 9.2、人声/旋律质量 7.9、动态与情绪推进 9.6、瑕疵控制 9.5。说明：本批次无人工试听，评分为基于声学代理指标（BPM/时长/循环衔接、频段平衡与立体声宽度、人声频段占比与调制、动态推进、客观瑕疵）的自动评审，建议定稿前人工复听确认。"
+  },
+  "scores": {
+    "ace-step-1-5-xl-turbo": {
+      "total": 42.9,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 8.0,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    },
+    "minimax-music-3": {
+      "total": 44.5,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 9.6,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    },
+    "ace-music-v1-flash": {
+      "total": 42.1,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.1,
+        "dynamics": 8.0,
+        "flaw_control": 9.5
+      },
+      "release_status": "pending_review",
+      "rejected": false
+    },
+    "stable-audio-3-medium-base": {
+      "total": 41.8,
+      "dimensions": {
+        "fit": 8.5,
+        "arrangement": 8.4,
+        "vocal_or_melody": 7.9,
+        "dynamics": 7.5,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    }
+  },
+  "public_best": {
+    "model_slug": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "total": 44.5,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 9.2,
+      "vocal_or_melody": 7.9,
+      "dynamics": 9.6,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "audio": {
+      "master_wav": "models/minimax-music-3/master.wav",
+      "mp3": "models/minimax-music-3/music_320k.mp3",
+      "raw_flac": "models/minimax-music-3/raw.flac"
+    },
+    "reason": "公开首选（仅在 release_status=open 的合格曲目中排序）"
+  }
+}

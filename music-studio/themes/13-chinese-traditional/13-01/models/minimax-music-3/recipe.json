@@ -1,0 +1,140 @@
+{
+  "theme_id": "13-01",
+  "model_id": "minimax-music-3",
+  "model_name": "MiniMax Music 3",
+  "weight_file": [
+    "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+    "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+    "vae\\minimax_music3_dav.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "license": "MiniMax-Music3 Community License",
+    "short": "MiniMax-Music3 Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+    "attribution": "界面显著展示 “MiniMax-Music3”",
+    "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+  },
+  "prompt_master": "Chinese guofeng xianxia orchestral epic, traditional Chinese instruments with modern cinematic production. Mood: epic, ethereal, heroic, mystical, soaring. 92 BPM, D minor, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: guzheng runs and glissando, dizi and xiao bamboo flute melody, erhu solo lines, pipa tremolo, Chinese dagu and tanggu drums, deep taiko hits, orchestral strings pad, choir 'ah' pad, bells and chimes, deep sub bass rumble. Arrangement: intro with mountain wind and guzheng harmonics; dizi melody over a string pad; pipa and mid strings enter; erhu sings the main theme; big Chinese drums and taiko build into a soaring orchestral climax with guzheng cascades and choir; short ethereal bridge with xiao solo and bells; final heroic climax returns with full percussion and strings; ending on guzheng glissando and wind. Production: cinematic hybrid orchestral mix, wide soundstage, deep sub, crisp plucked instruments, soaring strings, epic hall reverb. Avoid: no vocals, no singing, no lyrics, no rap, no western electric guitar solo, no EDM club beat.",
+  "prompt_sent": "Global Metadata: Chinese guofeng xianxia orchestral epic, traditional Chinese instruments with modern cinematic production. Mood: epic, ethereal, heroic, mystical, soaring. 92 BPM, D minor, 4/4. Target length 120 seconds.\nVocal Details: Instrumental only, no vocals, no lyrics.\nArrangement: Instrumentation: guzheng runs and glissando, dizi and xiao bamboo flute melody, erhu solo lines, pipa tremolo, Chinese dagu and tanggu drums, deep taiko hits, orchestral strings pad, choir 'ah' pad, bells and chimes, deep sub bass rumble. Structure: intro with mountain wind and guzheng harmonics; dizi melody over a string pad; pipa and mid strings enter; erhu sings the main theme; big Chinese drums and taiko build into a soaring orchestral climax with guzheng cascades and choir; short ethereal bridge with xiao solo and bells; final heroic climax returns with full percussion and strings; ending on guzheng glissando and wind. Production: cinematic hybrid orchestral mix, wide soundstage, deep sub, crisp plucked instruments, soaring strings, epic hall reverb. Avoid: no vocals, no singing, no lyrics, no rap, no western electric guitar solo, no EDM club beat.",
+  "lyrics": "[Instrumental]",
+  "seed": 2026122908,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 120.0,
+  "duration_actual": 119.989,
+  "native_sample_rate": 44100,
+  "steps": 30,
+  "cfg": 1.7,
+  "sampler": "euler",
+  "prompt_id": "8a380071-ce8a-47a5-b792-0ef3b984b317",
+  "elapsed_s": 108.36,
+  "lufs": -16.0,
+  "true_peak": -1.5,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -15.1,
+    "source_true_peak": 0.1,
+    "gain_db": -0.9,
+    "limiter_used": true,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -0.9,
+        "limiter": true,
+        "lufs": -16.0,
+        "tp": -1.5
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -1.5,
+    "master_lra": 10.4,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -1.4,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 120.0,
+    "seed": 2026122908,
+    "steps": 30,
+    "cfg": 1.7,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "encode_cfg_scale": 1.7,
+    "top_k": 50,
+    "tile_size": 1536,
+    "overlap": 64
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 120.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 44100,
+        "channels": 2,
+        "duration_actual": 119.989,
+        "sample_peak_dbfs": -0.0,
+        "clipped_samples": 37,
+        "rms_dbfs": -17.93,
+        "silent_ratio": 0.0
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 119.989,
+        "lufs": -16.0,
+        "true_peak": -1.5,
+        "lra": 10.4,
+        "sample_peak_dbfs": -1.6,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.86,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          0.00062,
+          0.00059
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -1.4
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "ai_generated": true,
+  "created": "2026-12-29T20:42:24+08:00",
+  "model_slug": "minimax-music-3"
+}

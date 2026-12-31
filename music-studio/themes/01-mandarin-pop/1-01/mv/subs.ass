@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 704
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Noto Serif SC,42,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,2,0,1,1.8,1.2,2,70,70,44,1
+Style: LyricSmall,Noto Serif SC,34,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,1,0,1,1.6,1.0,2,70,70,44,1
+Style: Title,Noto Serif SC,64,&H00FFFFFF,&H000000FF,&H00201410,&H90000000,-1,0,0,0,100,100,6,0,1,2.2,2.0,7,64,0,52,1
+Style: SubTitle,Noto Sans SC,22,&H00F2F2F2,&H000000FF,&H00201812,&H80000000,0,0,0,0,100,100,2,0,1,1.2,0.8,7,68,0,136,1
+Style: EndCard,Noto Sans SC,22,&H00FFFFFF,&H000000FF,&H00181210,&H90000000,0,0,0,0,100,100,1,0,1,1.2,1.0,2,70,70,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:03.40,Title,,0,0,0,,{\fad(450,500)}夏夜告白
+Dialogue: 1,0:00:00.35,0:00:03.40,SubTitle,,0,0,0,,{\fad(450,500)}Summer Night Confession  ·  AI 音乐工坊 示范 MV
+Dialogue: 0,0:00:13.96,0:00:17.02,Lyric,,0,0,0,,{\fad(180,220)}晚风把蝉声 吹得很轻
+Dialogue: 0,0:00:17.08,0:00:19.78,Lyric,,0,0,0,,{\fad(180,220)}你走在左边 影子靠得很近
+Dialogue: 0,0:00:19.84,0:00:23.34,Lyric,,0,0,0,,{\fad(180,220)}便利店门口 汽水冒着冰
+Dialogue: 0,0:00:23.40,0:00:27.08,Lyric,,0,0,0,,{\fad(180,220)}我数着路灯 不敢看你的眼睛
+Dialogue: 0,0:00:27.84,0:00:32.78,Lyric,,0,0,0,,{\fad(180,220)}你说今晚的星星 像谁的心事
+Dialogue: 0,0:00:32.84,0:00:37.80,Lyric,,0,0,0,,{\fad(180,220)}我攥紧了衣角 练习了千遍的句子
+Dialogue: 0,0:00:37.86,0:00:43.86,Lyric,,0,0,0,,{\fad(180,220)}趁这夏夜正好 我想对你告白
+Dialogue: 0,0:00:43.92,0:00:44.95,Lyric,,0,0,0,,{\fad(180,220)}把藏了一整个季节的喜欢 都说出来
+Dialogue: 2,0:00:45.20,0:00:47.95,EndCard,,0,0,0,,{\fad(400,700)}本地开源模型生成 · 音乐 minimax-music-3 MiniMax Music 3 · 关键帧 Z-Image Turbo · 视频 LTX-2.5\N{\fs20}AI 生成内容 · 模型许可允许免费商用（附条件）· 不保证独占版权

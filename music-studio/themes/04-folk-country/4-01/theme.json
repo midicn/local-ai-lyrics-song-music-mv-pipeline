@@ -1,0 +1,97 @@
+{
+  "theme_id": "4-01",
+  "name": "4-01 城市民谣·走过的路",
+  "title": "城市民谣·走过的路",
+  "category_id": "04",
+  "category_name": "民谣 / 乡村 / 唱作",
+  "category_slug": "04-folk-country",
+  "batch": 1,
+  "vocal": true,
+  "vocal_type": "男声",
+  "vocal_desc": "男声",
+  "language": "zh",
+  "language_name": "Mandarin Chinese",
+  "bpm": 84,
+  "keyscale": "D major",
+  "timesignature": "4",
+  "duration_requested_s": 165.0,
+  "loop": false,
+  "seed": 2026122902,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash"
+  ],
+  "tracks_expected": 3,
+  "structure": [
+    "Verse 1",
+    "Chorus",
+    "Verse 2",
+    "Chorus",
+    "Bridge",
+    "Chorus",
+    "Outro"
+  ],
+  "lyrics_file": "lyrics/lyrics.txt",
+  "brief": {
+    "style": "Chinese city folk singer-songwriter ballad, gentle acoustic folk",
+    "mood": "nostalgic, warm, reflective, slightly wistful, ultimately hopeful",
+    "vocal_details": "warm young adult male lead vocal, slightly husky folksy timbre, natural storytelling delivery, subtle breathiness, Mandarin Chinese lyrics",
+    "instrumentation": "fingerpicked steel-string acoustic guitar lead, second acoustic guitar strumming, upright bass, soft brushed snare and shaker, harmonica answers in intro and bridge, warm organ pad, light tambourine in choruses",
+    "arrangement": "solo acoustic guitar intro with a short harmonica melody; Verse 1 voice and fingerpicked guitar; Chorus opens with strummed guitar, upright bass, brushed drums and light tambourine; Verse 2 adds warm organ pad; Chorus 2 fuller; Bridge features acoustic guitar solo with harmonica; final Chorus with double-tracked vocal and warm string pad; gentle Outro on fingerpicked guitar",
+    "production": "intimate acoustic folk mix, natural room reverb, warm analog tone, vocal forward, realistic organic instruments, uncluttered arrangement",
+    "avoid": "no drum machine, no autotune, no rap, no electronic synths, no heavy compression, no rock distortion"
+  },
+  "prompt_master": "Chinese city folk singer-songwriter ballad, gentle acoustic folk. Mood: nostalgic, warm, reflective, slightly wistful, ultimately hopeful. 84 BPM, D major, 4/4 time, target length 165 seconds, language: Mandarin Chinese. Vocal: warm young adult male lead vocal, slightly husky folksy timbre, natural storytelling delivery, subtle breathiness, Mandarin Chinese lyrics. Instrumentation: fingerpicked steel-string acoustic guitar lead, second acoustic guitar strumming, upright bass, soft brushed snare and shaker, harmonica answers in intro and bridge, warm organ pad, light tambourine in choruses. Arrangement: solo acoustic guitar intro with a short harmonica melody; Verse 1 voice and fingerpicked guitar; Chorus opens with strummed guitar, upright bass, brushed drums and light tambourine; Verse 2 adds warm organ pad; Chorus 2 fuller; Bridge features acoustic guitar solo with harmonica; final Chorus with double-tracked vocal and warm string pad; gentle Outro on fingerpicked guitar. Production: intimate acoustic folk mix, natural room reverb, warm analog tone, vocal forward, realistic organic instruments, uncluttered arrangement. Avoid: no drum machine, no autotune, no rap, no electronic synths, no heavy compression, no rock distortion.",
+  "mv_direction": {
+    "concept": "城市民谣回忆之旅：男主角背着旧木吉他，走过老车站、梧桐老街、天桥、河堤与老校门，一路回望自己走过的路，穿插演唱镜头。",
+    "scenes": [
+      "老火车站月台",
+      "梧桐老街与修鞋摊",
+      "城市天桥与车流",
+      "黄昏河堤",
+      "老校门与旧照片",
+      "歌手路边弹唱"
+    ],
+    "palette": "暖棕、麦色、黄昏金与旧胶片绿",
+    "style": "复古 35mm 胶片质感，柔和逆光、轻微颗粒、街头纪实",
+    "characters": "男主 26 岁温和沉静（旧牛仔外套、白T、帆布包，背木吉他）"
+  },
+  "tags": {
+    "purpose": [
+      "成歌发歌",
+      "Vlog"
+    ],
+    "style": [
+      "民谣"
+    ],
+    "region": [
+      "华语/普通话"
+    ],
+    "form": [
+      "完整人声歌曲"
+    ],
+    "mood": [
+      "怀旧",
+      "温暖",
+      "思念"
+    ],
+    "mv_scene": [
+      "城市街拍",
+      "旅行风光"
+    ],
+    "spec": {
+      "duration_s": 165,
+      "duration_bin": "2-3min",
+      "loop": "一次性",
+      "bpm": 84,
+      "bpm_bin": "80-100",
+      "language": "zh",
+      "vocal_type": "男声"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00",
+  "lyrics_chars": 348,
+  "lyrics_sha256_note": "原创歌词，未使用现成歌曲/歌手名/版权旋律"
+}

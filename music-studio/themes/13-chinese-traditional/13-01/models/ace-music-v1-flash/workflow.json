@@ -1,0 +1,75 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ace_music_v1_flash_int8_convrot.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "TextEncodeAceMusicFlash",
+    "inputs": {
+      "clip": [
+        "1",
+        1
+      ],
+      "caption": "Chinese guofeng xianxia orchestral epic, traditional Chinese instruments with modern cinematic production, epic, ethereal, heroic, mystical, soaring, 92 BPM, 4/4, D minor. Instrumental.\nNo vocals, no singing, no lyrics.\nInstrumentation: guzheng runs and glissando, dizi and xiao bamboo flute melody, erhu solo lines, pipa tremolo, Chinese dagu and tanggu drums, deep taiko hits, orchestral strings pad, choir 'ah' pad, bells and chimes, deep sub bass rumble.\nStructure: intro with mountain wind and guzheng harmonics; dizi melody over a string pad; pipa and mid strings enter; erhu sings the main theme; big Chinese drums and taiko build into a soaring orchestral climax with guzheng cascades and choir; short ethereal bridge with xiao solo and bells; final heroic climax returns with full percussion and strings; ending on guzheng glissando and wind.\nProduction: cinematic hybrid orchestral mix, wide soundstage, deep sub, crisp plucked instruments, soaring strings, epic hall reverb. Avoid: no vocals, no singing, no lyrics, no rap, no western electric guitar solo, no EDM club beat.",
+      "lyrics": "",
+      "duration": 120.0,
+      "seed": 2026122908,
+      "use_abc": false,
+      "abc": "",
+      "plan_mode": "use supplied plan",
+      "music_temperature": 1.0,
+      "music_top_k": 100,
+      "music_top_p": 0.95,
+      "music_repetition_penalty": 1.2
+    }
+  },
+  "3": {
+    "class_type": "EmptyAceMusicFlashLatentAudio",
+    "inputs": {
+      "seconds": 120.0,
+      "batch_size": 1
+    }
+  },
+  "4": {
+    "class_type": "SampleAceMusicFlash",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "conditioning": [
+        "2",
+        0
+      ],
+      "seed": 2026122908,
+      "sampler": "ab3",
+      "steps": 15
+    }
+  },
+  "5": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "4",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "6": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "5",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/13-01_M3",
+      "format": "flac"
+    }
+  }
+}

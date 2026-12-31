@@ -1,0 +1,649 @@
+{
+  "schema": "music-studio-lyric-check/v1",
+  "theme_id": "4-01",
+  "theme_title": "城市民谣·走过的路",
+  "vocal": true,
+  "asr_model": "faster-whisper-small",
+  "method": "local faster-whisper word timestamps + pinyin token sequence alignment; no online API",
+  "gate_threshold": 1.0,
+  "line_match_frac": 0.45,
+  "checked_at": "2026-12-30T12:53:50+08:00",
+  "models": {
+    "ace-step-1-5-xl-turbo": {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "model_name": "ACE-Step 1.5 XL Turbo",
+      "status": "checked",
+      "wav_mtime": 1798602897.431,
+      "wav_size": 47520138,
+      "lines_total": 24,
+      "lines_matched": 22,
+      "coverage": 0.9167,
+      "token_coverage": 0.8917,
+      "gate_threshold": 1.0,
+      "gate_pass": false,
+      "missing_lines": [
+        1,
+        2
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "十六岁的车站 背着旧行囊",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 2,
+          "text": "绿皮火车的窗 装着一整个远方",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        },
+        {
+          "line": 3,
+          "text": "父亲沉默的背影 站在月台边上",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 25.0,
+          "end_s": 30.02
+        },
+        {
+          "line": 4,
+          "text": "那一年我以为 远方就是成长",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 30.54,
+          "end_s": 34.4
+        },
+        {
+          "line": 5,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 35.54,
+          "end_s": 39.96
+        },
+        {
+          "line": 6,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 0.98,
+          "start_s": 40.96,
+          "end_s": 46.64
+        },
+        {
+          "line": 7,
+          "text": "那些说再见的人 教会我坚强",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 47.0,
+          "end_s": 52.34
+        },
+        {
+          "line": 8,
+          "text": "那些回不去的路 都开满了花香",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 53.12,
+          "end_s": 57.46
+        },
+        {
+          "line": 9,
+          "text": "二十岁的城市 霓虹亮到天亮",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 62.34,
+          "end_s": 67.08
+        },
+        {
+          "line": 10,
+          "text": "出租屋的窗外 月亮瘦成一行",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 68.02,
+          "end_s": 72.62
+        },
+        {
+          "line": 11,
+          "text": "我把故乡的月 折进旧皮箱",
+          "matched": true,
+          "frac": 0.88,
+          "start_s": 73.38,
+          "end_s": 78.36
+        },
+        {
+          "line": 12,
+          "text": "才懂牵挂是 一碗热汤的重量",
+          "matched": true,
+          "frac": 0.93,
+          "start_s": 79.0,
+          "end_s": 82.7
+        },
+        {
+          "line": 13,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 84.08,
+          "end_s": 88.54
+        },
+        {
+          "line": 14,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 89.84,
+          "end_s": 95.24
+        },
+        {
+          "line": 15,
+          "text": "那些说再见的人 教会我坚强",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 95.54,
+          "end_s": 100.92
+        },
+        {
+          "line": 16,
+          "text": "那些回不去的路 都开满了花香",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 100.92,
+          "end_s": 105.8
+        },
+        {
+          "line": 17,
+          "text": "如果青春回头望 我想对它讲",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 107.22,
+          "end_s": 113.0
+        },
+        {
+          "line": 18,
+          "text": "别怕慢一点 别急着变成大人模样",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 113.0,
+          "end_s": 118.7
+        },
+        {
+          "line": 19,
+          "text": "你看那条老街 梧桐还在路旁",
+          "matched": true,
+          "frac": 0.94,
+          "start_s": 118.7,
+          "end_s": 126.04
+        },
+        {
+          "line": 20,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 126.7,
+          "end_s": 131.48
+        },
+        {
+          "line": 21,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 132.48,
+          "end_s": 138.12
+        },
+        {
+          "line": 22,
+          "text": "那些爱过我的人 让我学会原谅",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 138.12,
+          "end_s": 142.86
+        },
+        {
+          "line": 23,
+          "text": "那些正在走的路 依然值得歌唱",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 144.2,
+          "end_s": 148.3
+        },
+        {
+          "line": 24,
+          "text": "慢慢走 别回头 前面还有光",
+          "matched": true,
+          "frac": 0.92,
+          "start_s": 150.82,
+          "end_s": 155.9
+        }
+      ],
+      "asr_duration_s": 165.0,
+      "asr_text": "詞曲 李宗盛附近沉默的背影 站在月台面上那一年我以为远方就是成长走过的路有风有雨有阳光每一步都算数 每道坝都是江山那些说再见的人 交回我坚强那些回不去的要为我坚强那些回不去的路都开满了花香二十岁的城市泥洪凉到天亮出走的窗外月亮收成一行我把不想的月炸进就閉下 才斷線越着紧就闭下才断鲜瓜是一碗热汤的重量走过的路有风有雨有阳光每一步都算数每道霸道是枪伤那些说再见的人找回我坚强那些回不去的路都開滿了花那些回不去的路都开满了花香如果青春回头望 我想对它讲别把慢一点别急着变成大人模样你看那条老街毛痛 还在路旁走過的路有風有雨走過的路 有風 有雨 有陽光每一步都算數 每刀把都是將傷那些愛過我的人 讓我學會原諒那些正在走的路 依然值得歌唱慢慢走 別回頭前面字幕by索兰娅慢慢走 別回頭 前面 還有光",
+      "elapsed_s": 19.8
+    },
+    "minimax-music-3": {
+      "model_id": "minimax-music-3",
+      "model_name": "MiniMax Music 3",
+      "status": "checked",
+      "wav_mtime": 1798602832.63,
+      "wav_size": 47517084,
+      "lines_total": 24,
+      "lines_matched": 24,
+      "coverage": 1.0,
+      "token_coverage": 0.9667,
+      "gate_threshold": 1.0,
+      "gate_pass": true,
+      "missing_lines": [],
+      "lines": [
+        {
+          "line": 1,
+          "text": "十六岁的车站 背着旧行囊",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 11.86,
+          "end_s": 16.6
+        },
+        {
+          "line": 2,
+          "text": "绿皮火车的窗 装着一整个远方",
+          "matched": true,
+          "frac": 0.98,
+          "start_s": 17.96,
+          "end_s": 22.7
+        },
+        {
+          "line": 3,
+          "text": "父亲沉默的背影 站在月台边上",
+          "matched": true,
+          "frac": 0.98,
+          "start_s": 23.56,
+          "end_s": 28.14
+        },
+        {
+          "line": 4,
+          "text": "那一年我以为 远方就是成长",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 30.0,
+          "end_s": 34.6
+        },
+        {
+          "line": 5,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 36.06,
+          "end_s": 40.34
+        },
+        {
+          "line": 6,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 42.14,
+          "end_s": 46.46
+        },
+        {
+          "line": 7,
+          "text": "那些说再见的人 教会我坚强",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 48.12,
+          "end_s": 52.84
+        },
+        {
+          "line": 8,
+          "text": "那些回不去的路 都开满了花香",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 53.92,
+          "end_s": 59.12
+        },
+        {
+          "line": 9,
+          "text": "二十岁的城市 霓虹亮到天亮",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 66.8,
+          "end_s": 70.84
+        },
+        {
+          "line": 10,
+          "text": "出租屋的窗外 月亮瘦成一行",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 72.9,
+          "end_s": 76.7
+        },
+        {
+          "line": 11,
+          "text": "我把故乡的月 折进旧皮箱",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 78.52,
+          "end_s": 82.6
+        },
+        {
+          "line": 12,
+          "text": "才懂牵挂是 一碗热汤的重量",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 83.16,
+          "end_s": 89.3
+        },
+        {
+          "line": 13,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 90.36,
+          "end_s": 95.06
+        },
+        {
+          "line": 14,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 0.98,
+          "start_s": 96.42,
+          "end_s": 103.18
+        },
+        {
+          "line": 15,
+          "text": "那些说再见的人 教会我坚强",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 102.5,
+          "end_s": 107.54
+        },
+        {
+          "line": 16,
+          "text": "那些回不去的路 都开满了花香",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 108.56,
+          "end_s": 113.6
+        },
+        {
+          "line": 17,
+          "text": "如果青春回头望 我想对它讲",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 115.18,
+          "end_s": 119.24
+        },
+        {
+          "line": 18,
+          "text": "别怕慢一点 别急着变成大人模样",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 120.0,
+          "end_s": 125.3
+        },
+        {
+          "line": 19,
+          "text": "你看那条老街 梧桐还在路旁",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 127.22,
+          "end_s": 133.14
+        },
+        {
+          "line": 20,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 134.77,
+          "end_s": 139.3
+        },
+        {
+          "line": 21,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 140.85,
+          "end_s": 145.22
+        },
+        {
+          "line": 22,
+          "text": "那些爱过我的人 让我学会原谅",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 146.85,
+          "end_s": 151.16
+        },
+        {
+          "line": 23,
+          "text": "那些正在走的路 依然值得歌唱",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 152.54,
+          "end_s": 157.38
+        },
+        {
+          "line": 24,
+          "text": "慢慢走 别回头 前面还有光",
+          "matched": true,
+          "frac": 0.49,
+          "start_s": 159.38,
+          "end_s": 162.4
+        }
+      ],
+      "asr_duration_s": 164.99,
+      "asr_text": "Zither Harp十六歲的車站 背著舊性囊綠皮火車的窗 裝著一整個遠方附近沉默的背影站在月台边上我的背影站在月台边上那一年我以为远方就是成长走过的路有风有雨有阳光每一步都算数每道坝都是脚伤那些说再见的人教会我坚强那些回忆人教会我坚强那些回不去的路都开满了花香二十岁的城市霓虹亮到天亮出租的窗外月亮收成一行我把故乡的月亮收成倚航我把故乡的月折金舊皮箱才懂牽掛是一碗热汤的重量走过的路有风有雨有阳光每一步都算数每道吧都是江沙那些說再見的人那些说再见的人交回我坚强那些回不去的路都开满了花香如果青春回头忘我想对它讲别把慢一点别急着变成大人模样你看那条老街字幕by索兰娅你看那條老街 無童還在路旁走過的路 有風有雨有陽光每一步都算數 每刀把都是降傷那些愛過的人 讓我學會原諒那些正在走的路我会原谅那些正在走的路依然值得歌唱慢慢走 别回头",
+      "elapsed_s": 20.0
+    },
+    "ace-music-v1-flash": {
+      "model_id": "ace-music-v1-flash",
+      "model_name": "ACE Music V1 Flash INT8",
+      "status": "checked",
+      "wav_mtime": 1798605010.396,
+      "wav_size": 47404938,
+      "lines_total": 24,
+      "lines_matched": 24,
+      "coverage": 1.0,
+      "token_coverage": 0.9587,
+      "gate_threshold": 1.0,
+      "gate_pass": true,
+      "missing_lines": [],
+      "lines": [
+        {
+          "line": 1,
+          "text": "十六岁的车站 背着旧行囊",
+          "matched": true,
+          "frac": 0.89,
+          "start_s": 5.58,
+          "end_s": 26.12
+        },
+        {
+          "line": 2,
+          "text": "绿皮火车的窗 装着一整个远方",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 27.84,
+          "end_s": 31.76
+        },
+        {
+          "line": 3,
+          "text": "父亲沉默的背影 站在月台边上",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 32.94,
+          "end_s": 37.98
+        },
+        {
+          "line": 4,
+          "text": "那一年我以为 远方就是成长",
+          "matched": true,
+          "frac": 0.87,
+          "start_s": 38.68,
+          "end_s": 43.32
+        },
+        {
+          "line": 5,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 44.32,
+          "end_s": 49.08
+        },
+        {
+          "line": 6,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 50.0,
+          "end_s": 54.64
+        },
+        {
+          "line": 7,
+          "text": "那些说再见的人 教会我坚强",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 55.8,
+          "end_s": 60.52
+        },
+        {
+          "line": 8,
+          "text": "那些回不去的路 都开满了花香",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 61.5,
+          "end_s": 66.3
+        },
+        {
+          "line": 9,
+          "text": "二十岁的城市 霓虹亮到天亮",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 67.96,
+          "end_s": 71.76
+        },
+        {
+          "line": 10,
+          "text": "出租屋的窗外 月亮瘦成一行",
+          "matched": true,
+          "frac": 0.93,
+          "start_s": 74.04,
+          "end_s": 77.18
+        },
+        {
+          "line": 11,
+          "text": "我把故乡的月 折进旧皮箱",
+          "matched": true,
+          "frac": 0.94,
+          "start_s": 78.56,
+          "end_s": 83.0
+        },
+        {
+          "line": 12,
+          "text": "才懂牵挂是 一碗热汤的重量",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 84.64,
+          "end_s": 89.0
+        },
+        {
+          "line": 13,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 90.0,
+          "end_s": 94.78
+        },
+        {
+          "line": 14,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 0.98,
+          "start_s": 95.76,
+          "end_s": 102.06
+        },
+        {
+          "line": 15,
+          "text": "那些说再见的人 教会我坚强",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 102.06,
+          "end_s": 106.1
+        },
+        {
+          "line": 16,
+          "text": "那些回不去的路 都开满了花香",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 107.28,
+          "end_s": 111.9
+        },
+        {
+          "line": 17,
+          "text": "如果青春回头望 我想对它讲",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 113.82,
+          "end_s": 116.8
+        },
+        {
+          "line": 18,
+          "text": "别怕慢一点 别急着变成大人模样",
+          "matched": true,
+          "frac": 0.93,
+          "start_s": 116.8,
+          "end_s": 119.76
+        },
+        {
+          "line": 19,
+          "text": "你看那条老街 梧桐还在路旁",
+          "matched": true,
+          "frac": 0.89,
+          "start_s": 119.76,
+          "end_s": 122.74
+        },
+        {
+          "line": 20,
+          "text": "走过的路 有风有雨有阳光",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 126.96,
+          "end_s": 132.02
+        },
+        {
+          "line": 21,
+          "text": "每一步都算数 每道疤都是奖赏",
+          "matched": true,
+          "frac": 0.95,
+          "start_s": 132.88,
+          "end_s": 137.68
+        },
+        {
+          "line": 22,
+          "text": "那些爱过我的人 让我学会原谅",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 138.54,
+          "end_s": 142.84
+        },
+        {
+          "line": 23,
+          "text": "那些正在走的路 依然值得歌唱",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 144.22,
+          "end_s": 149.14
+        },
+        {
+          "line": 24,
+          "text": "慢慢走 别回头 前面还有光",
+          "matched": true,
+          "frac": 0.84,
+          "start_s": 151.3,
+          "end_s": 154.66
+        }
+      ],
+      "asr_duration_s": 164.6,
+      "asr_text": "Zither Harp16岁的车站背着旧行囊绿笔火车的装装就醒了鋁皮火车的床 装着一整个远方父亲沉默的背影 站在月太边上那一年无悔 远方就是成长走过的路 有风 有雨 有阳光每一步都算數 每刀把都是槍殺每一步都算數 每刀把都是槳梢那些說再見的人 教會我堅強那些回不去的路 都開滿了花香二十歲的城市 霓虹亮到天亮處宿的窗外 月亮收成衣行我把故乡窗外越了舟城一航我把故乡的月折尽就披霞彩虹牵挂是一碗热汤的重量走过的路有风有雨有阳光每一步都算数每道坝都是江沙那些说再见的人那些说再见的人 教会我坚强那些回不去的路 都开满了花香如果轻重回头望 我想对他讲别放慢 一定别急着 变成大人模样你看他到老街路通 还在路旁走過的路又瘋走过的路 有风 有雨 有阳光每一步都算数 每道坝都是脚上那些爱过我的人 让我却会原谅那些正在走的路 依然值得歌唱慢慢走 別回頭 千年還有工慢慢走 別回頭 千年還有工",
+      "elapsed_s": 18.7
+    }
+  }
+}

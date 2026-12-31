@@ -1,0 +1,363 @@
+{
+  "theme_id": "17-01",
+  "theme_title": "儿歌·云朵找月亮",
+  "category": "17-kids-family",
+  "vocal": true,
+  "reviewed_at": "2026-12-30T12:53:51+08:00",
+  "method": "automated five-dimension proxy review (no human listening) + local ASR lyric completeness gate",
+  "lyric_check": {
+    "enabled": true,
+    "gate_threshold": 1.0,
+    "asr_model": "faster-whisper-small"
+  },
+  "dimension_names": {
+    "fit": "风格/场景贴合度",
+    "arrangement": "编曲层次",
+    "vocal_or_melody": "人声/旋律质量",
+    "dynamics": "动态与情绪推进",
+    "flaw_control": "瑕疵控制"
+  },
+  "models": {
+    "ace-step-1-5-xl-turbo": {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "model_slug": "ace-step-1-5-xl-turbo",
+      "model_name": "ACE-Step 1.5 XL Turbo",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -4.1,
+        "lra": 5.2,
+        "duration_actual": 75.0
+      },
+      "features": {
+        "duration_s": 75.0,
+        "bands_pct": {
+          "sub": 6.7,
+          "bass": 35.31,
+          "lowmid": 32.23,
+          "mid": 20.06,
+          "highmid": 4.54,
+          "air": 1.1
+        },
+        "spectral_centroid_hz": 615.8,
+        "spectral_flatness": 0.0016,
+        "stereo_width": 0.395,
+        "rms_profile_db": [
+          -27.1,
+          -20.2,
+          -18.5,
+          -18.4,
+          -18.8,
+          -22.1,
+          -18.1,
+          -18.8,
+          -17.4,
+          -31.1
+        ],
+        "dynamic_range_db": 8.24,
+        "build_db": 3.98,
+        "tail_drop_db": -11.47,
+        "onsets_per_s": 3.61,
+        "bpm_estimate": 88.2,
+        "bpm_error": 7.8,
+        "vocal_band_pct": 46.3,
+        "vocal_modulation_peak": 0.707
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "total": 45.6,
+      "rejected": false,
+      "review_notes": [],
+      "elapsed_s": 18.04,
+      "lyric": {
+        "coverage": 1.0,
+        "lines_matched": 17,
+        "lines_total": 17,
+        "gate_pass": true,
+        "gate_threshold": 1.0,
+        "missing_lines": [],
+        "token_coverage": 0.9365
+      }
+    },
+    "minimax-music-3": {
+      "model_id": "minimax-music-3",
+      "model_slug": "minimax-music-3",
+      "model_name": "MiniMax Music 3",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.1,
+        "true_peak": -1.1,
+        "lra": 7.4,
+        "duration_actual": 74.99
+      },
+      "features": {
+        "duration_s": 74.99,
+        "bands_pct": {
+          "sub": 14.33,
+          "bass": 15.53,
+          "lowmid": 16.95,
+          "mid": 50.08,
+          "highmid": 1.83,
+          "air": 1.15
+        },
+        "spectral_centroid_hz": 727.3,
+        "spectral_flatness": 0.0126,
+        "stereo_width": 0.468,
+        "rms_profile_db": [
+          -31.3,
+          -23.0,
+          -21.6,
+          -21.4,
+          -22.6,
+          -19.2,
+          -17.5,
+          -17.7,
+          -19.0,
+          -20.4
+        ],
+        "dynamic_range_db": 12.64,
+        "build_db": 9.0,
+        "tail_drop_db": -2.31,
+        "onsets_per_s": 2.79,
+        "bpm_estimate": 82.2,
+        "bpm_error": 13.8,
+        "vocal_band_pct": 64.5,
+        "vocal_modulation_peak": 0.661
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 8.6,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "total": 45.0,
+      "rejected": false,
+      "review_notes": [
+        "歌词完整度门禁未通过：10/17 行被唱到，缺失行 [11, 12, 13, 14, 15, 16, 17]（阈值 100%）"
+      ],
+      "elapsed_s": 93.52,
+      "lyric": {
+        "coverage": 0.5882,
+        "lines_matched": 10,
+        "lines_total": 17,
+        "gate_pass": false,
+        "gate_threshold": 1.0,
+        "missing_lines": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "token_coverage": 0.5624
+      }
+    },
+    "ace-music-v1-flash": {
+      "model_id": "ace-music-v1-flash",
+      "model_slug": "ace-music-v1-flash",
+      "model_name": "ACE Music V1 Flash INT8",
+      "release_status": "pending_review",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -3.3,
+        "lra": 9.7,
+        "duration_actual": 74.88
+      },
+      "features": {
+        "duration_s": 74.88,
+        "bands_pct": {
+          "sub": 4.04,
+          "bass": 16.57,
+          "lowmid": 41.36,
+          "mid": 26.95,
+          "highmid": 8.48,
+          "air": 2.53
+        },
+        "spectral_centroid_hz": 993.3,
+        "spectral_flatness": 0.0061,
+        "stereo_width": 0.399,
+        "rms_profile_db": [
+          -31.1,
+          -21.4,
+          -19.6,
+          -18.7,
+          -18.7,
+          -20.6,
+          -20.1,
+          -18.5,
+          -18.7,
+          -26.8
+        ],
+        "dynamic_range_db": 12.29,
+        "build_db": 6.52,
+        "tail_drop_db": -7.05,
+        "onsets_per_s": 3.39,
+        "bpm_estimate": 103.4,
+        "bpm_error": 7.4,
+        "vocal_band_pct": 61.2,
+        "vocal_modulation_peak": 0.635
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "total": 45.6,
+      "rejected": false,
+      "review_notes": [],
+      "elapsed_s": 27.11,
+      "lyric": {
+        "coverage": 1.0,
+        "lines_matched": 17,
+        "lines_total": 17,
+        "gate_pass": true,
+        "gate_threshold": 1.0,
+        "missing_lines": [],
+        "token_coverage": 0.9282
+      }
+    }
+  },
+  "ranking": [
+    "ace-music-v1-flash",
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3"
+  ],
+  "rejected_models": [],
+  "best": {
+    "model_id": "ace-step-1-5-xl-turbo",
+    "model_slug": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "total": 45.6,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 9.2,
+      "vocal_or_melody": 8.9,
+      "dynamics": 9.7,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "lyric": {
+      "coverage": 1.0,
+      "lines_matched": 17,
+      "lines_total": 17,
+      "gate_pass": true,
+      "gate_threshold": 1.0,
+      "missing_lines": [],
+      "token_coverage": 0.9365
+    },
+    "reason": "自动评审首选 ace-step-1-5-xl-turbo（ACE-Step 1.5 XL Turbo）：五维合计 45.6/50，风格/场景贴合度 8.3、编曲层次 9.2、人声/旋律质量 8.9、动态与情绪推进 9.7、瑕疵控制 9.5；本地 ASR 歌词检查 17/17 行（覆盖率 100%，门禁 通过，缺失行 []）。说明：本批次无人工试听，五维评分为基于声学代理指标（BPM/时长/循环衔接、频段平衡与立体声宽度、人声频段占比与调制、动态推进、客观瑕疵）的自动评审；人声主题优先要求歌词完整度（缺失行越少越优先），建议定稿前人工复听确认。"
+  },
+  "public_best": {
+    "model_id": "ace-step-1-5-xl-turbo",
+    "model_slug": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "total": 45.6,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 9.2,
+      "vocal_or_melody": 8.9,
+      "dynamics": 9.7,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "lyric": {
+      "coverage": 1.0,
+      "lines_matched": 17,
+      "lines_total": 17,
+      "gate_pass": true,
+      "gate_threshold": 1.0,
+      "missing_lines": [],
+      "token_coverage": 0.9365
+    },
+    "reason": "自动评审首选 ace-step-1-5-xl-turbo（ACE-Step 1.5 XL Turbo）：五维合计 45.6/50，风格/场景贴合度 8.3、编曲层次 9.2、人声/旋律质量 8.9、动态与情绪推进 9.7、瑕疵控制 9.5；本地 ASR 歌词检查 17/17 行（覆盖率 100%，门禁 通过，缺失行 []）。说明：本批次无人工试听，五维评分为基于声学代理指标（BPM/时长/循环衔接、频段平衡与立体声宽度、人声频段占比与调制、动态推进、客观瑕疵）的自动评审；人声主题优先要求歌词完整度（缺失行越少越优先），建议定稿前人工复听确认。"
+  },
+  "scores": {
+    "ace-step-1-5-xl-turbo": {
+      "total": 45.6,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false,
+      "lyric": {
+        "coverage": 1.0,
+        "lines_matched": 17,
+        "lines_total": 17,
+        "gate_pass": true,
+        "gate_threshold": 1.0,
+        "missing_lines": [],
+        "token_coverage": 0.9365
+      }
+    },
+    "minimax-music-3": {
+      "total": 45.0,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 8.6,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false,
+      "lyric": {
+        "coverage": 0.5882,
+        "lines_matched": 10,
+        "lines_total": 17,
+        "gate_pass": false,
+        "gate_threshold": 1.0,
+        "missing_lines": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "token_coverage": 0.5624
+      }
+    },
+    "ace-music-v1-flash": {
+      "total": 45.6,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 8.9,
+        "dynamics": 9.7,
+        "flaw_control": 9.5
+      },
+      "release_status": "pending_review",
+      "rejected": false,
+      "lyric": {
+        "coverage": 1.0,
+        "lines_matched": 17,
+        "lines_total": 17,
+        "gate_pass": true,
+        "gate_threshold": 1.0,
+        "missing_lines": [],
+        "token_coverage": 0.9282
+      }
+    }
+  }
+}

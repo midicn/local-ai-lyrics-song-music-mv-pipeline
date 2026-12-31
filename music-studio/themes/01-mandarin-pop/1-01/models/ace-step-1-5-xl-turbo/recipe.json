@@ -1,0 +1,149 @@
+{
+  "theme_id": "1-01",
+  "model_id": "ace-step-1-5-xl-turbo",
+  "model_slug": "ace-step-1-5-xl-turbo",
+  "model_name": "ACE-Step 1.5 XL Turbo",
+  "weight_file": [
+    "diffusion_models\\acestep_v1.5_xl_turbo_bf16.safetensors",
+    "text_encoders\\qwen_4b_ace15.safetensors",
+    "text_encoders\\qwen_0.6b_ace15.safetensors",
+    "vae\\ace_1.5_vae.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "license": "MIT License",
+    "short": "MIT",
+    "commercial_use": "allowed_unconditional",
+    "revenue_threshold": null,
+    "attribution": "保留 MIT 许可声明（模型卡 README 写明 license: mit，Commercial-Ready）",
+    "source_url": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo"
+  },
+  "prompt_master": "Sweet Mandarin pop love song, bright summery pop with light electro-pop sparkle. Mood: sweet, romantic, breezy, youthful, shy but excited. 96 BPM, G major, 4/4 time, target length 150 seconds, language: Mandarin Chinese. Vocal: young female lead vocal, clear sweet light timbre, soft breathy intimacy in verses, lifted airy chorus with light doubled harmonies, natural vibrato, Mandarin Chinese lyrics. Instrumentation: clean electric guitar arpeggios, warm plucked synth pad, soft round bass, light acoustic-electronic pop drums with crisp claps and shakers, glockenspiel sparkles, subtle Rhodes chords. Arrangement: short gentle intro with summer-night ambience and guitar arpeggio; Verse 1 intimate with guitar, bass and soft kick; Pre-Chorus adds rising pad and tighter hats; Chorus opens with full pop drums, bass groove, sparkling glockenspiel and a catchy vocal harmony hook; Verse 2 fuller with Rhodes and light percussion; second Chorus adds synth answer phrases; Bridge drops to half-time with warm pad and piano; final Chorus big with layered harmonies and bright countermelody; short sweet Outro on guitar and a whispered vocal tag. Production: modern glossy Mandarin pop mix, warm low end, crisp airy highs, wide stereo chorus, intimate vocal reverb with light delay, polished radio-ready master. Avoid: no rap, no heavy distortion, no rock guitars, no EDM drops, no sad or dark tone.",
+  "prompt_sent": "Sweet Mandarin pop love song, bright summery pop with light electro-pop sparkle, sweet, romantic, breezy, youthful, shy but excited, 96 BPM, G major, 4/4, Lead vocal: young female lead vocal, clear sweet light timbre, soft breathy intimacy in verses, lifted airy chorus with light doubled harmonies, natural vibrato, Mandarin Chinese lyrics, Instruments: clean electric guitar arpeggios, warm plucked synth pad, soft round bass, light acoustic-electronic pop drums with crisp claps and shakers, glockenspiel sparkles, subtle Rhodes chords, Arrangement: short gentle intro with summer-night ambience and guitar arpeggio; Verse 1 intimate with guitar, bass and soft kick; Pre-Chorus adds rising pad and tighter hats; Chorus opens with full pop drums, bass groove, sparkling glockenspiel and a catchy vocal harmony hook; Verse 2 fuller with Rhodes and light percussion; second Chorus adds synth answer phrases; Bridge drops to half-time with warm pad and piano; final Chorus big with layered harmonies and bright countermelody; short sweet Outro on guitar and a whispered vocal tag, Production: modern glossy Mandarin pop mix, warm low end, crisp airy highs, wide stereo chorus, intimate vocal reverb with light delay, polished radio-ready master, Avoid: no rap, no heavy distortion, no rock guitars, no EDM drops, no sad or dark tone",
+  "lyrics": "[Intro]\n\n[Verse 1]\n晚风把蝉声 吹得很轻\n你走在左边 影子靠得很近\n便利店门口 汽水冒着冰\n我数着路灯 不敢看你的眼睛\n\n[Pre-Chorus]\n你说今晚的星星 像谁的心事\n我攥紧了衣角 练习了千遍的句子\n\n[Chorus]\n趁这夏夜正好 我想对你告白\n把藏了一整个季节的喜欢 都说出来\n你笑起来 像橘子汽水冒泡的节拍\n每一个气泡 都是我心动的公开\n\n[Verse 2]\n操场边的秋千 还荡着余温\n单车后座 绕过慢慢亮起的城\n耳机分你一边 循环着晚风\n你说这条路 今晚好像特别短\n\n[Chorus]\n趁这夏夜正好 我想对你告白\n把藏了一整个季节的喜欢 都说出来\n你笑起来 像橘子汽水冒泡的节拍\n每一个气泡 都是我心动的公开\n\n[Bridge]\n如果明年的夏天 还能并肩走\n我想把这句话 再说一遍给你听\n\n[Chorus]\n趁这夏夜正好 我想对你告白\n把藏了一整个季节的喜欢 都说出来\n你笑起来 像星星落进汽水的节拍\n每一个气泡 都是我心动的公开\n\n[Outro]\n趁这夏夜正好 我喜欢你\n",
+  "seed": 2026122901,
+  "bpm": 96,
+  "keyscale": "G major",
+  "duration_requested": 150.0,
+  "duration_actual": 150.0,
+  "native_sample_rate": 48000,
+  "steps": 8,
+  "cfg": 2.0,
+  "sampler": "euler",
+  "prompt_id": "c847549b-ba67-4289-a9b9-9382ba2a8455",
+  "elapsed_s": 27.08,
+  "lufs": -16.0,
+  "true_peak": -4.4,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -11.4,
+    "source_true_peak": 0.2,
+    "gain_db": -4.6,
+    "limiter_used": false,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -4.6,
+        "limiter": false,
+        "limit_margin_db": 0.6,
+        "lufs": -16.0,
+        "tp": -4.4
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -4.4,
+    "master_lra": 4.6,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -4.4,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "bpm": 96,
+    "keyscale": "G major",
+    "language": "zh",
+    "duration": 150.0,
+    "seed": 2026122901,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "shift": 3.0,
+    "encode_cfg_scale": 2.0,
+    "temperature": 0.85,
+    "top_p": 0.9,
+    "top_k": 0,
+    "min_p": 0.0,
+    "generate_audio_codes": true,
+    "timesignature": "4"
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 150.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 150.0,
+        "sample_peak_dbfs": 0.0,
+        "clipped_samples": 10,
+        "rms_dbfs": -13.98,
+        "silent_ratio": 0.016
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 150.0,
+        "lufs": -16.0,
+        "true_peak": -4.4,
+        "lra": 4.6,
+        "sample_peak_dbfs": -4.6,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.58,
+        "silent_ratio": 0.0213,
+        "lead_silence_s": 1.2,
+        "tail_silence_s": 2.0,
+        "dc_offset": [
+          0.00015,
+          5e-05
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -4.4
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "ai_generated": true,
+  "created": "2026-12-30T12:40:00+08:00"
+}

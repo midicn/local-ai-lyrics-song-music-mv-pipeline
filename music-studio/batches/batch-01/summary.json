@@ -1,0 +1,669 @@
+{
+  "batch": "batch-01",
+  "generated_at": "2026-12-30T13:02:02+08:00",
+  "themes": 10,
+  "tracks": 36,
+  "tracks_pass": 36,
+  "tracks_failed": 0,
+  "tracks_pending_review": 11,
+  "avg_elapsed_by_model": {
+    "ace-step-1-5-xl-turbo": 22.6,
+    "minimax-music-3": 108.1,
+    "ace-music-v1-flash": 33.7,
+    "stable-audio-3-medium-base": 17.6
+  },
+  "sum_elapsed_by_model": {
+    "ace-step-1-5-xl-turbo": 225.7,
+    "minimax-music-3": 1081.2,
+    "ace-music-v1-flash": 337.3,
+    "stable-audio-3-medium-base": 105.4
+  },
+  "rows": [
+    {
+      "theme_id": "1-01",
+      "title": "甜系流行情歌·夏夜告白",
+      "category_slug": "01-mandarin-pop",
+      "vocal": true,
+      "bpm": 96,
+      "keyscale": "G major",
+      "duration_requested_s": 150.0,
+      "loop": false,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -4.4,
+          "duration_actual": 150.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 27.08,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.1,
+          "duration_actual": 149.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 177.68,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -2.7,
+          "duration_actual": 149.88,
+          "native_sample_rate": 48000,
+          "elapsed_s": 42.18,
+          "release_status": "pending_review",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "minimax-music-3",
+      "best_total": 45.0,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -16.9,
+        "size_mb": 19.88
+      }
+    },
+    {
+      "theme_id": "4-01",
+      "title": "城市民谣·走过的路",
+      "category_slug": "04-folk-country",
+      "vocal": true,
+      "bpm": 84,
+      "keyscale": "D major",
+      "duration_requested_s": 165.0,
+      "loop": false,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -3.8,
+          "duration_actual": 165.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 30.04,
+          "release_status": "pending_review",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -2.5,
+          "duration_actual": 164.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 201.88,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.1,
+          "true_peak": -1.1,
+          "duration_actual": 164.6,
+          "native_sample_rate": 48000,
+          "elapsed_s": 45.21,
+          "release_status": "pending_review",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "minimax-music-3",
+      "best_total": 45.0,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -16.0,
+        "size_mb": 22.55
+      }
+    },
+    {
+      "theme_id": "17-01",
+      "title": "儿歌·云朵找月亮",
+      "category_slug": "17-kids-family",
+      "vocal": true,
+      "bpm": 96,
+      "keyscale": "C major",
+      "duration_requested_s": 75.0,
+      "loop": false,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -4.1,
+          "duration_actual": 75.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 18.04,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.1,
+          "true_peak": -1.1,
+          "duration_actual": 74.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 93.52,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -3.3,
+          "duration_actual": 74.88,
+          "native_sample_rate": 48000,
+          "elapsed_s": 27.11,
+          "release_status": "pending_review",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "ace-step-1-5-xl-turbo",
+      "best_total": 45.6,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -16.5,
+        "size_mb": 14.99
+      }
+    },
+    {
+      "theme_id": "18-01",
+      "title": "电商广告 Hook·新品上架",
+      "category_slug": "18-commercial-brand",
+      "vocal": true,
+      "bpm": 120,
+      "keyscale": "F major",
+      "duration_requested_s": 30.0,
+      "loop": false,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -5.1,
+          "duration_actual": 30.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 12.05,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -3.0,
+          "duration_actual": 29.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 42.17,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -3.4,
+          "duration_actual": 30.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 18.09,
+          "release_status": "pending_review",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "minimax-music-3",
+      "best_total": 44.8,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 28.0,
+        "lufs": -15.8,
+        "size_mb": 12.48
+      }
+    },
+    {
+      "theme_id": "6-04",
+      "title": "Lo-fi Hip-Hop·深夜书桌",
+      "category_slug": "06-hiphop-urban",
+      "vocal": false,
+      "bpm": 78,
+      "keyscale": "F major",
+      "duration_requested_s": 120.0,
+      "loop": true,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.8,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 24.04,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.1,
+          "true_peak": -1.4,
+          "duration_actual": 119.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 90.29,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.6,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 36.1,
+          "release_status": "pending_review",
+          "failed_checks": []
+        },
+        {
+          "model_id": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.8,
+          "duration_actual": 120.001,
+          "native_sample_rate": 44100,
+          "elapsed_s": 18.09,
+          "release_status": "open",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "minimax-music-3",
+      "best_total": 43.8,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -15.5,
+        "size_mb": 18.6
+      }
+    },
+    {
+      "theme_id": "11-01",
+      "title": "House·午夜舞池",
+      "category_slug": "11-dance-edm",
+      "vocal": false,
+      "bpm": 124,
+      "keyscale": "A minor",
+      "duration_requested_s": 120.0,
+      "loop": true,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -3.3,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 24.1,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.1,
+          "true_peak": -1.0,
+          "duration_actual": 119.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 105.36,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -2.3,
+          "duration_actual": 119.8,
+          "native_sample_rate": 48000,
+          "elapsed_s": 36.2,
+          "release_status": "pending_review",
+          "failed_checks": []
+        },
+        {
+          "model_id": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -2.0,
+          "duration_actual": 120.001,
+          "native_sample_rate": 44100,
+          "elapsed_s": 21.06,
+          "release_status": "open",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "ace-step-1-5-xl-turbo",
+      "best_total": 43.9,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -16.1,
+        "size_mb": 26.95
+      }
+    },
+    {
+      "theme_id": "12-01",
+      "title": "Synthwave·霓虹公路",
+      "category_slug": "12-electronic-ambient",
+      "vocal": false,
+      "bpm": 104,
+      "keyscale": "E minor",
+      "duration_requested_s": 120.0,
+      "loop": true,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -2.8,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 24.11,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.1,
+          "true_peak": -1.4,
+          "duration_actual": 119.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 105.39,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -2.4,
+          "duration_actual": 119.6,
+          "native_sample_rate": 48000,
+          "elapsed_s": 36.08,
+          "release_status": "pending_review",
+          "failed_checks": []
+        },
+        {
+          "model_id": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.4,
+          "duration_actual": 120.001,
+          "native_sample_rate": 44100,
+          "elapsed_s": 18.07,
+          "release_status": "open",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "ace-step-1-5-xl-turbo",
+      "best_total": 44.5,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -17.0,
+        "size_mb": 19.08
+      }
+    },
+    {
+      "theme_id": "13-01",
+      "title": "国风仙侠·御剑凌霄",
+      "category_slug": "13-chinese-traditional",
+      "vocal": false,
+      "bpm": 92,
+      "keyscale": "D minor",
+      "duration_requested_s": 120.0,
+      "loop": false,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.1,
+          "true_peak": -1.3,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 24.1,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.5,
+          "duration_actual": 119.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 108.36,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.5,
+          "true_peak": -1.1,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 36.19,
+          "release_status": "pending_review",
+          "failed_checks": []
+        },
+        {
+          "model_id": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.6,
+          "duration_actual": 120.001,
+          "native_sample_rate": 44100,
+          "elapsed_s": 18.07,
+          "release_status": "open",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "ace-step-1-5-xl-turbo",
+      "best_total": 44.6,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -16.3,
+        "size_mb": 15.95
+      }
+    },
+    {
+      "theme_id": "19-01",
+      "title": "雨夜书房·Lo-fi 学习",
+      "category_slug": "19-lifestyle-bgm",
+      "vocal": false,
+      "bpm": 72,
+      "keyscale": "F major",
+      "duration_requested_s": 120.0,
+      "loop": true,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -4.0,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 24.09,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.4,
+          "duration_actual": 119.989,
+          "native_sample_rate": 44100,
+          "elapsed_s": 87.21,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -3.2,
+          "duration_actual": 120.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 36.08,
+          "release_status": "pending_review",
+          "failed_checks": []
+        },
+        {
+          "model_id": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "qa": "pass",
+          "lufs": -16.2,
+          "true_peak": -1.5,
+          "duration_actual": 120.001,
+          "native_sample_rate": 44100,
+          "elapsed_s": 18.03,
+          "release_status": "open",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "ace-music-v1-flash",
+      "best_total": 43.3,
+      "best_release_status": "pending_review",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -17.1,
+        "size_mb": 17.76
+      }
+    },
+    {
+      "theme_id": "20-01",
+      "title": "像素冒险·启程",
+      "category_slug": "20-game-interactive",
+      "vocal": false,
+      "bpm": 140,
+      "keyscale": "C major",
+      "duration_requested_s": 72.0,
+      "loop": true,
+      "models": [
+        {
+          "model_id": "ace-step-1-5-xl-turbo",
+          "model_name": "ACE-Step 1.5 XL Turbo",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -4.3,
+          "duration_actual": 72.0,
+          "native_sample_rate": 48000,
+          "elapsed_s": 18.06,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "minimax-music-3",
+          "model_name": "MiniMax Music 3",
+          "qa": "pass",
+          "lufs": -16.3,
+          "true_peak": -1.4,
+          "duration_actual": 71.993,
+          "native_sample_rate": 44100,
+          "elapsed_s": 69.38,
+          "release_status": "open",
+          "failed_checks": []
+        },
+        {
+          "model_id": "ace-music-v1-flash",
+          "model_name": "ACE Music V1 Flash INT8",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -1.3,
+          "duration_actual": 71.48,
+          "native_sample_rate": 48000,
+          "elapsed_s": 24.03,
+          "release_status": "pending_review",
+          "failed_checks": []
+        },
+        {
+          "model_id": "stable-audio-3-medium-base",
+          "model_name": "Stable Audio 3 Medium Base",
+          "qa": "pass",
+          "lufs": -16.0,
+          "true_peak": -3.0,
+          "duration_actual": 71.982,
+          "native_sample_rate": 44100,
+          "elapsed_s": 12.05,
+          "release_status": "open",
+          "failed_checks": []
+        }
+      ],
+      "best_model": "minimax-music-3",
+      "best_total": 44.5,
+      "best_release_status": "open",
+      "mv": {
+        "status": "pass",
+        "duration_s": 48.0,
+        "lufs": -16.2,
+        "size_mb": 22.89
+      }
+    }
+  ],
+  "sum_elapsed_s": 1749.6,
+  "mvs_pass": 10,
+  "tracks_open": 25,
+  "held_note": "内容/法律复核挂起：本地 ASR 全曲复核在 0–2 秒识别到非预期真人署名“词曲 李宗盛”，且歌词门禁仅 22/24 行（漏第 1–2 行）；原 release_status=open、25 秒试听与公开 MP3 包均包含该问题音频，现改为 pending_review 并撤下公开试听/导出。"
+}

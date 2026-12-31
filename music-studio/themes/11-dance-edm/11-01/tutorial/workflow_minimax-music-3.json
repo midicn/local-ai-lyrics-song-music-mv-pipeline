@@ -1,0 +1,107 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_music3_dit_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_music3_dav.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "MiniMaxMusic3TextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "caption": "Global Metadata: Classic vocal-free house music, four-on-the-floor club house. Mood: energetic, euphoric, hypnotic, confident, midnight dancefloor. 124 BPM, A minor, 4/4. Target length 120 seconds.\nVocal Details: Instrumental only, no vocals, no lyrics.\nArrangement: Instrumentation: punchy four-on-the-floor kick, off-beat open hi-hat, tight claps and shakers, rubbery synth bassline, plucky piano stab chords, filtered warm chord pads, risers and white-noise sweeps, cowbell accents. Structure: sparse filtered intro with pad; kick and bass enter with steady groove; piano stab hook drops at sixteen bars; breakdown with filtered pads, riser and snare roll; main drop returns with full drums, bass and piano stabs; second break with percussive fills; steady club DJ loop outro on the groove. Production: tight modern club house mix, heavy but clean kick, wide stereo synths, bright open hats, deep controlled bass, club PA punch. Avoid: no vocals, no singing, no lyrics, no rap, no dubstep wobble, no trance supersaw lead dominance, no sudden silence.",
+      "lyrics": "[Instrumental]",
+      "seed": 2026122906,
+      "max_duration": 120.0,
+      "cfg_scale": 1.7,
+      "top_k": 50
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyMiniMaxMusic3LatentAudio",
+    "inputs": {
+      "seconds": 120.0,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 2026122906,
+      "steps": 30,
+      "cfg": 1.7,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecodeAudioTiled",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "tile_size": 1536,
+      "overlap": 64
+    }
+  },
+  "9": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "8",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/11-01_M2",
+      "format": "flac"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "projected_at": "2026-12-31T17:20:20+08:00",
+  "dest": "C:\\Users\\lingyan\\Desktop\\midicn\\content\\ai-music-studio",
+  "copied": {
+    "data_files": 231,
+    "preview_assets": 45,
+    "theme_details": 220
+  },
+  "counts": {
+    "categories": 22,
+    "themes_total": 220,
+    "themes_published": 10,
+    "tracks_total": 36,
+    "tracks_passed": 36,
+    "tracks_rejected": 0,
+    "tracks_pending_review": 11,
+    "tracks_open": 25,
+    "mvs": 10,
+    "mvs_passed": 10,
+    "assets_total": 36
+  },
+  "downloads_status": "uploaded_release_verified",
+  "downloads_uploaded": true,
+  "errors": [],
+  "ok": true
+}

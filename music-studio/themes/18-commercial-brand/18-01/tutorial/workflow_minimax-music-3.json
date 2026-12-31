@@ -1,0 +1,107 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_music3_dit_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_music3_dav.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "MiniMaxMusic3TextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "caption": "Global Metadata: Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle. Mood: energetic, cheerful, fresh, confident, instantly catchy. 120 BPM, F major, 4/4. Target length 28 seconds.\nVocal Details: Lead vocal: young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics. Language: Mandarin Chinese\nArrangement: Instrumentation: punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion. Structure: very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit. Production: modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second. Avoid: no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass.",
+      "lyrics": "[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n今天下单 明天就微笑\n点亮生活 每一秒\n\n[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n品质好价 一个都不少\n现在就把快乐打包\n\n[Outro]\n上新啦！\n",
+      "seed": 2026122905,
+      "max_duration": 30.0,
+      "cfg_scale": 1.7,
+      "top_k": 50
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyMiniMaxMusic3LatentAudio",
+    "inputs": {
+      "seconds": 30.0,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 2026122905,
+      "steps": 30,
+      "cfg": 1.7,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecodeAudioTiled",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "tile_size": 1536,
+      "overlap": 64
+    }
+  },
+  "9": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "8",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/18-01_minimax-music-3",
+      "format": "flac"
+    }
+  }
+}

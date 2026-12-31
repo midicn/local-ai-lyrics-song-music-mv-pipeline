@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 704
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Noto Serif SC,42,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,2,0,1,1.8,1.2,2,70,70,44,1
+Style: LyricSmall,Noto Serif SC,34,&H00FFFFFF,&H000000FF,&H00201812,&H80000000,-1,0,0,0,100,100,1,0,1,1.6,1.0,2,70,70,44,1
+Style: Title,Noto Serif SC,64,&H00FFFFFF,&H000000FF,&H00201410,&H90000000,-1,0,0,0,100,100,6,0,1,2.2,2.0,7,64,0,52,1
+Style: SubTitle,Noto Sans SC,22,&H00F2F2F2,&H000000FF,&H00201812,&H80000000,0,0,0,0,100,100,2,0,1,1.2,0.8,7,68,0,136,1
+Style: EndCard,Noto Sans SC,22,&H00FFFFFF,&H000000FF,&H00181210,&H90000000,0,0,0,0,100,100,1,0,1,1.2,1.0,2,70,70,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:03.40,Title,,0,0,0,,{\fad(450,500)}午夜舞池
+Dialogue: 1,0:00:00.35,0:00:03.40,SubTitle,,0,0,0,,{\fad(450,500)}Midnight Floor  ·  AI 音乐工坊 示范 MV
+Dialogue: 0,0:00:00.30,0:00:03.88,Lyric,,0,0,0,,{\fad(260,260)}00:00 / 灯球开始旋转
+Dialogue: 0,0:00:04.30,0:00:07.88,Lyric,,0,0,0,,{\fad(260,260)}四拍一起 / 心跳同频
+Dialogue: 0,0:00:08.30,0:00:11.88,Lyric,,0,0,0,,{\fad(260,260)}推子推高 / 低音涌上来
+Dialogue: 0,0:00:12.30,0:00:15.88,Lyric,,0,0,0,,{\fad(260,260)}镜面地板 / 流动的光
+Dialogue: 0,0:00:16.30,0:00:19.88,Lyric,,0,0,0,,{\fad(260,260)}彩带落下 / 烟雾升起
+Dialogue: 0,0:00:20.30,0:00:23.88,Lyric,,0,0,0,,{\fad(260,260)}一个人的旋转 / 整片舞池
+Dialogue: 0,0:00:24.30,0:00:27.88,Lyric,,0,0,0,,{\fad(260,260)}举起手 / 让今晚更响
+Dialogue: 0,0:00:28.30,0:00:31.88,Lyric,,0,0,0,,{\fad(260,260)}低音墙 / 推着人群向前
+Dialogue: 0,0:00:32.30,0:00:35.88,Lyric,,0,0,0,,{\fad(260,260)}从头顶到脚尖 / 整夜发光
+Dialogue: 0,0:00:36.30,0:00:39.88,Lyric,,0,0,0,,{\fad(260,260)}甩开头发 / 把烦恼留在门外
+Dialogue: 0,0:00:40.30,0:00:43.88,Lyric,,0,0,0,,{\fad(260,260)}午夜还长 / 灯还没熄
+Dialogue: 0,0:00:44.30,0:00:45.05,Lyric,,0,0,0,,{\fad(260,260)}午夜舞池 / 不散场
+Dialogue: 2,0:00:45.20,0:00:47.95,EndCard,,0,0,0,,{\fad(400,700)}本地开源模型生成 · 音乐 ACE-Step 1.5 XL Turbo · 关键帧 Z-Image Turbo · 视频 LTX-2.5\N{\fs20}AI 生成内容 · 模型许可允许免费商用（附条件）· 不保证独占版权

@@ -1,0 +1,95 @@
+{
+  "theme_id": "6-04",
+  "name": "6-04 Lo-fi Hip-Hop·深夜书桌",
+  "title": "Lo-fi Hip-Hop·深夜书桌",
+  "category_id": "06",
+  "category_name": "Hip-Hop / Rap / 都市节拍",
+  "category_slug": "06-hiphop-urban",
+  "batch": 1,
+  "vocal": false,
+  "vocal_type": "器乐",
+  "vocal_desc": "",
+  "language": "unknown",
+  "language_name": "none",
+  "bpm": 78,
+  "keyscale": "F major",
+  "timesignature": "4",
+  "duration_requested_s": 120.0,
+  "loop": true,
+  "seed": 2026122905,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "tracks_expected": 4,
+  "structure": [
+    "Vinyl fade-in",
+    "A: Rhodes + beat",
+    "B: guitar accents",
+    "Filtered breakdown",
+    "A' full groove",
+    "Loop fade"
+  ],
+  "lyrics_file": null,
+  "brief": {
+    "style": "Lo-fi hip-hop, chillhop instrumental beat",
+    "mood": "calm, cozy, sleepy, nostalgic, late-night study",
+    "vocal_details": "Instrumental only, no vocals, no singing, no lyrics, no rap",
+    "instrumentation": "mellow Rhodes electric piano chords, dusty vinyl crackle, warm round sub bass, laid-back boom-bap drums with soft swing, brushed snare rim, muted clean guitar licks, subtle tape wow and flutter",
+    "arrangement": "vinyl crackle and Rhodes chord loop fade in; relaxed drum groove enters after two bars; A section with Rhodes chords, bass and drums; B section adds soft guitar accents; short breakdown with filtered drums and vinyl sweep; return to full groove; minimal steady changes that loop seamlessly; no dramatic build",
+    "production": "warm dusty lo-fi mix, low-pass filtered highs, soft tape saturation, vinyl noise, lazy swung drums, intimate bedroom-headphone atmosphere",
+    "avoid": "no vocals, no singing, no lyrics, no rap, no bright harsh highs, no EDM, no sudden loud drops"
+  },
+  "prompt_master": "Lo-fi hip-hop, chillhop instrumental beat. Mood: calm, cozy, sleepy, nostalgic, late-night study. 78 BPM, F major, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: mellow Rhodes electric piano chords, dusty vinyl crackle, warm round sub bass, laid-back boom-bap drums with soft swing, brushed snare rim, muted clean guitar licks, subtle tape wow and flutter. Arrangement: vinyl crackle and Rhodes chord loop fade in; relaxed drum groove enters after two bars; A section with Rhodes chords, bass and drums; B section adds soft guitar accents; short breakdown with filtered drums and vinyl sweep; return to full groove; minimal steady changes that loop seamlessly; no dramatic build. Production: warm dusty lo-fi mix, low-pass filtered highs, soft tape saturation, vinyl noise, lazy swung drums, intimate bedroom-headphone atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no bright harsh highs, no EDM, no sudden loud drops.",
+  "mv_direction": {
+    "concept": "深夜书桌雨窗：暖黄台灯下摊开的笔记本与热咖啡，窗外霓虹被雨水晕开，黑胶机缓缓转动，猫在桌角打盹，雨巷街灯空镜。",
+    "scenes": [
+      "雨夜窗边书桌全景",
+      "台灯与摊开的笔记",
+      "黑胶唱机特写",
+      "咖啡热气",
+      "窗上雨滴与霓虹散景",
+      "桌角打盹的猫",
+      "雨巷路灯空镜"
+    ],
+    "palette": "暖琥珀台灯色 + 墨蓝雨夜 + 霓虹散景",
+    "style": "细腻插画与写实结合的 lo-fi 动画质感，轻微胶片颗粒、缓慢镜头漂移"
+  },
+  "tags": {
+    "purpose": [
+      "学习办公",
+      "直播"
+    ],
+    "style": [
+      "Lo-fi Hip-Hop"
+    ],
+    "region": [
+      "全球/无地域"
+    ],
+    "form": [
+      "场景循环 BGM"
+    ],
+    "mood": [
+      "平静",
+      "放松",
+      "都市"
+    ],
+    "mv_scene": [
+      "城市街拍",
+      "抽象视觉"
+    ],
+    "spec": {
+      "duration_s": 120,
+      "duration_bin": "1-2min",
+      "loop": "可循环",
+      "bpm": 78,
+      "bpm_bin": "60-80",
+      "language": "unknown",
+      "vocal_type": "器乐"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00"
+}

@@ -1,0 +1,138 @@
+{
+  "theme_id": "11-01",
+  "model_id": "ace-music-v1-flash",
+  "model_name": "ACE Music V1 Flash INT8",
+  "weight_file": [
+    "checkpoints\\ace_music_v1_flash_int8_convrot.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "ace-music-v1-flash",
+    "model_name": "ACE Music V1 Flash INT8",
+    "license": "ACE Music v1 Flash Community License Agreement",
+    "short": "ACE Music v1 Flash Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 500,000 年收入（超出须通知并在 90 天后取得书面授权）",
+    "attribution": "展示 “ACE Music” 并链接 https://acemusic.ai；NOTICE: “ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.”",
+    "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+  },
+  "prompt_master": "Classic vocal-free house music, four-on-the-floor club house. Mood: energetic, euphoric, hypnotic, confident, midnight dancefloor. 124 BPM, A minor, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: punchy four-on-the-floor kick, off-beat open hi-hat, tight claps and shakers, rubbery synth bassline, plucky piano stab chords, filtered warm chord pads, risers and white-noise sweeps, cowbell accents. Arrangement: sparse filtered intro with pad; kick and bass enter with steady groove; piano stab hook drops at sixteen bars; breakdown with filtered pads, riser and snare roll; main drop returns with full drums, bass and piano stabs; second break with percussive fills; steady club DJ loop outro on the groove. Production: tight modern club house mix, heavy but clean kick, wide stereo synths, bright open hats, deep controlled bass, club PA punch. Avoid: no vocals, no singing, no lyrics, no rap, no dubstep wobble, no trance supersaw lead dominance, no sudden silence.",
+  "prompt_sent": "Classic vocal-free house music, four-on-the-floor club house, energetic, euphoric, hypnotic, confident, midnight dancefloor, 124 BPM, 4/4, A minor. Instrumental.\nNo vocals, no singing, no lyrics.\nInstrumentation: punchy four-on-the-floor kick, off-beat open hi-hat, tight claps and shakers, rubbery synth bassline, plucky piano stab chords, filtered warm chord pads, risers and white-noise sweeps, cowbell accents.\nStructure: sparse filtered intro with pad; kick and bass enter with steady groove; piano stab hook drops at sixteen bars; breakdown with filtered pads, riser and snare roll; main drop returns with full drums, bass and piano stabs; second break with percussive fills; steady club DJ loop outro on the groove.\nProduction: tight modern club house mix, heavy but clean kick, wide stereo synths, bright open hats, deep controlled bass, club PA punch. Avoid: no vocals, no singing, no lyrics, no rap, no dubstep wobble, no trance supersaw lead dominance, no sudden silence.",
+  "lyrics": "",
+  "seed": 2026122906,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 120.0,
+  "duration_actual": 119.8,
+  "native_sample_rate": 48000,
+  "steps": 15,
+  "cfg": "n/a",
+  "sampler": "ab3",
+  "prompt_id": "dc8118a7-62e0-47e0-b98b-9f3977398a03",
+  "elapsed_s": 36.2,
+  "lufs": -16.0,
+  "true_peak": -2.3,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -13.5,
+    "source_true_peak": 0.2,
+    "gain_db": -2.5,
+    "limiter_used": false,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -2.5,
+        "limiter": false,
+        "lufs": -16.0,
+        "tp": -2.3
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -2.3,
+    "master_lra": 6.9,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -2.4,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 120.0,
+    "seed": 2026122906,
+    "sampler": "ab3",
+    "steps": 15,
+    "use_abc": false,
+    "plan_mode": "use supplied plan",
+    "music_temperature": 1.0,
+    "music_top_k": 100,
+    "music_top_p": 0.95,
+    "music_repetition_penalty": 1.2
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 120.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_actual": 119.8,
+        "sample_peak_dbfs": -0.0,
+        "clipped_samples": 1,
+        "rms_dbfs": -14.12,
+        "silent_ratio": 0.0
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 119.8,
+        "lufs": -16.0,
+        "true_peak": -2.3,
+        "lra": 6.9,
+        "sample_peak_dbfs": -2.5,
+        "clipped_samples": 0,
+        "rms_dbfs": -16.62,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          -0.00032,
+          -0.00031
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -2.4
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "pending_review",
+  "ai_generated": true,
+  "created": "2026-12-29T20:36:00+08:00",
+  "model_slug": "ace-music-v1-flash"
+}

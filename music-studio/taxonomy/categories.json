@@ -1,0 +1,760 @@
+{
+  "version": "2.0",
+  "generated": "2026-12-29",
+  "source": "AI音乐工坊与教学管线总规划-v2.md",
+  "category_count": 22,
+  "total_themes": 220,
+  "vocal_themes": 101,
+  "instrumental_themes": 119,
+  "tracks_expected": 779,
+  "categories": [
+    {
+      "id": "01",
+      "slug": "01-mandarin-pop",
+      "name": "华语流行人声",
+      "name_en": "Mandarin Pop Vocals",
+      "description": "华语普通话流行人声，覆盖甜歌、失恋抒情、校园、粤语/闽南语、对唱、国风戏腔、治愈合唱。",
+      "theme_count": 10,
+      "vocal_count": 10,
+      "instrumental_count": 0,
+      "theme_ids": [
+        "1-01",
+        "1-02",
+        "1-03",
+        "1-04",
+        "1-05",
+        "1-06",
+        "1-07",
+        "1-08",
+        "1-09",
+        "1-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 30
+    },
+    {
+      "id": "02",
+      "slug": "02-global-pop",
+      "name": "欧美及全球流行人声",
+      "name_en": "Western & Global Pop Vocals",
+      "description": "欧美与全球流行人声：美式/英伦流行、Dance-Pop、Synth-Pop、偶像团体、力量抒情、法语/西语流行。",
+      "theme_count": 10,
+      "vocal_count": 10,
+      "instrumental_count": 0,
+      "theme_ids": [
+        "2-01",
+        "2-02",
+        "2-03",
+        "2-04",
+        "2-05",
+        "2-06",
+        "2-07",
+        "2-08",
+        "2-09",
+        "2-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 30
+    },
+    {
+      "id": "03",
+      "slug": "03-rock-metal",
+      "name": "摇滚 / 金属 / 另类",
+      "name_en": "Rock / Metal / Alternative",
+      "description": "摇滚、金属与另类：经典/独立/朋克/后摇/数学/前卫摇滚，重型/力量金属、金属核与自赏。",
+      "theme_count": 10,
+      "vocal_count": 7,
+      "instrumental_count": 3,
+      "theme_ids": [
+        "3-01",
+        "3-02",
+        "3-03",
+        "3-04",
+        "3-05",
+        "3-06",
+        "3-07",
+        "3-08",
+        "3-09",
+        "3-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 33
+    },
+    {
+      "id": "04",
+      "slug": "04-folk-country",
+      "name": "民谣 / 乡村 / 唱作",
+      "name_en": "Folk / Country / Singer-Songwriter",
+      "description": "民谣、乡村与唱作：城市/校园/旅行/叙事民谣、美式乡村、蓝草、凯尔特与斯拉夫民谣、原声吉他小品。",
+      "theme_count": 10,
+      "vocal_count": 8,
+      "instrumental_count": 2,
+      "theme_ids": [
+        "4-01",
+        "4-02",
+        "4-03",
+        "4-04",
+        "4-05",
+        "4-06",
+        "4-07",
+        "4-08",
+        "4-09",
+        "4-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 32
+    },
+    {
+      "id": "05",
+      "slug": "05-rnb-soul-funk",
+      "name": "R&B / Soul / Funk / Disco",
+      "name_en": "R&B / Soul / Funk / Disco",
+      "description": "R&B、Soul、Funk、Disco：当代/慢板 R&B、新灵魂乐、Funk、Disco、Motown、爵士放克、Quiet Storm。",
+      "theme_count": 10,
+      "vocal_count": 9,
+      "instrumental_count": 1,
+      "theme_ids": [
+        "5-01",
+        "5-02",
+        "5-03",
+        "5-04",
+        "5-05",
+        "5-06",
+        "5-07",
+        "5-08",
+        "5-09",
+        "5-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 31
+    },
+    {
+      "id": "06",
+      "slug": "06-hiphop-urban",
+      "name": "Hip-Hop / Rap / 都市节拍",
+      "name_en": "Hip-Hop / Rap / Urban Beats",
+      "description": "Hip-Hop 与都市节拍：Boom Bap、Trap、Drill、Jazz Rap、情绪/女声/旋律/国风说唱、Lo-fi Hip-Hop 与 Freestyle Beat。",
+      "theme_count": 10,
+      "vocal_count": 8,
+      "instrumental_count": 2,
+      "theme_ids": [
+        "6-01",
+        "6-02",
+        "6-03",
+        "6-04",
+        "6-05",
+        "6-06",
+        "6-07",
+        "6-08",
+        "6-09",
+        "6-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 32
+    },
+    {
+      "id": "07",
+      "slug": "07-jazz-blues",
+      "name": "爵士 / 蓝调 / 摇摆",
+      "name_en": "Jazz / Blues / Swing",
+      "description": "爵士、蓝调与摇摆：大乐队、冷爵士、波普、钢琴三重奏、融合/平滑爵士、蓝调、拉格泰姆、波萨诺瓦、吉普赛爵士。",
+      "theme_count": 10,
+      "vocal_count": 2,
+      "instrumental_count": 8,
+      "theme_ids": [
+        "7-01",
+        "7-02",
+        "7-03",
+        "7-04",
+        "7-05",
+        "7-06",
+        "7-07",
+        "7-08",
+        "7-09",
+        "7-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 38
+    },
+    {
+      "id": "08",
+      "slug": "08-classical-orchestral",
+      "name": "古典 / 管弦 / 合唱 / 声乐",
+      "name_en": "Classical / Orchestral / Choral / Vocal",
+      "description": "古典、管弦、合唱与声乐：交响史诗、室内乐、钢琴独奏、弦乐四重奏、巴洛克、合唱圣歌、歌剧、圆舞曲、长笛竖琴。",
+      "theme_count": 10,
+      "vocal_count": 2,
+      "instrumental_count": 8,
+      "theme_ids": [
+        "8-01",
+        "8-02",
+        "8-03",
+        "8-04",
+        "8-05",
+        "8-06",
+        "8-07",
+        "8-08",
+        "8-09",
+        "8-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 38
+    },
+    {
+      "id": "09",
+      "slug": "09-film-score",
+      "name": "影视配乐 / 预告片 / 戏剧",
+      "name_en": "Screen Scoring / Trailers / Drama",
+      "description": "影视配乐、预告片与戏剧：史诗预告、悬疑惊悚、爱情片、轻喜剧、纪录片、动画冒险、黑色电影、西部片、历史史诗、科幻太空。",
+      "theme_count": 10,
+      "vocal_count": 0,
+      "instrumental_count": 10,
+      "theme_ids": [
+        "9-01",
+        "9-02",
+        "9-03",
+        "9-04",
+        "9-05",
+        "9-06",
+        "9-07",
+        "9-08",
+        "9-09",
+        "9-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 40
+    },
+    {
+      "id": "10",
+      "slug": "10-musical-stage",
+      "name": "音乐剧 / 舞台 / 秀场 / 舞蹈",
+      "name_en": "Musical Theatre / Stage / Fashion / Dance",
+      "description": "音乐剧、舞台、秀场与舞蹈：音乐剧独唱/对唱、歌舞厅开场、时装秀场电子、芭蕾、现代舞、街舞 Battle、探戈、马戏团、啦啦操。",
+      "theme_count": 10,
+      "vocal_count": 3,
+      "instrumental_count": 7,
+      "theme_ids": [
+        "10-01",
+        "10-02",
+        "10-03",
+        "10-04",
+        "10-05",
+        "10-06",
+        "10-07",
+        "10-08",
+        "10-09",
+        "10-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 37
+    },
+    {
+      "id": "11",
+      "slug": "11-dance-edm",
+      "name": "电子舞曲 / 俱乐部 / 节庆电音",
+      "name_en": "EDM / Club / Festival",
+      "description": "电子舞曲、俱乐部与节庆电音：House/Deep/Tech House、Techno、Trance、Dubstep、DnB、Future Bass、Hardstyle、Festival EDM。",
+      "theme_count": 10,
+      "vocal_count": 0,
+      "instrumental_count": 10,
+      "theme_ids": [
+        "11-01",
+        "11-02",
+        "11-03",
+        "11-04",
+        "11-05",
+        "11-06",
+        "11-07",
+        "11-08",
+        "11-09",
+        "11-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 40
+    },
+    {
+      "id": "12",
+      "slug": "12-electronic-ambient",
+      "name": "电子氛围 / Synthwave / Chill / 实验",
+      "name_en": "Electronic Ambient / Synthwave / Chill / Experimental",
+      "description": "电子氛围、Synthwave、Chill 与实验：Synthwave、Cyberpunk、Ambient、Downtempo、Chillout、Vaporwave、Drone、Glitch/IDM、Chiptune、Neo-Classical Electronic。",
+      "theme_count": 10,
+      "vocal_count": 0,
+      "instrumental_count": 10,
+      "theme_ids": [
+        "12-01",
+        "12-02",
+        "12-03",
+        "12-04",
+        "12-05",
+        "12-06",
+        "12-07",
+        "12-08",
+        "12-09",
+        "12-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 40
+    },
+    {
+      "id": "13",
+      "slug": "13-chinese-traditional",
+      "name": "国风 / 中华传统 / 戏曲",
+      "name_en": "Guofeng / Chinese Traditional / Opera",
+      "description": "国风、中华传统与戏曲：仙侠、武侠、江南古风、敦煌西域、盛唐宫廷、宋词雅乐、京剧/昆曲元素、民乐合奏、古琴箫、边塞战鼓。",
+      "theme_count": 10,
+      "vocal_count": 2,
+      "instrumental_count": 8,
+      "theme_ids": [
+        "13-01",
+        "13-02",
+        "13-03",
+        "13-04",
+        "13-05",
+        "13-06",
+        "13-07",
+        "13-08",
+        "13-09",
+        "13-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 38
+    },
+    {
+      "id": "14",
+      "slug": "14-east-sea-asia",
+      "name": "东亚 / 东南亚流行与地域",
+      "name_en": "East & Southeast Asian Pop",
+      "description": "东亚与东南亚流行：J-Pop、J-Rock、动漫燃曲、City Pop、K-Pop、K-Ballad、K-Hiphop、泰/越/印尼马来流行与民谣。",
+      "theme_count": 10,
+      "vocal_count": 10,
+      "instrumental_count": 0,
+      "theme_ids": [
+        "14-01",
+        "14-02",
+        "14-03",
+        "14-04",
+        "14-05",
+        "14-06",
+        "14-07",
+        "14-08",
+        "14-09",
+        "14-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 30
+    },
+    {
+      "id": "15",
+      "slug": "15-european-ethnic",
+      "name": "欧洲地域与民族",
+      "name_en": "European Regional & Folk",
+      "description": "欧洲地域与民族：凯尔特、北欧民谣、法国香颂、意大利民歌、弗拉门戈、德国电子、巴尔干铜管、希腊、俄罗斯民谣、阿尔卑斯约德尔。",
+      "theme_count": 10,
+      "vocal_count": 6,
+      "instrumental_count": 4,
+      "theme_ids": [
+        "15-01",
+        "15-02",
+        "15-03",
+        "15-04",
+        "15-05",
+        "15-06",
+        "15-07",
+        "15-08",
+        "15-09",
+        "15-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 34
+    },
+    {
+      "id": "16",
+      "slug": "16-world-afro-latin",
+      "name": "非洲 / 拉丁 / 中东 / 南亚与世界",
+      "name_en": "African / Latin / Middle East / South Asia & World",
+      "description": "非洲、拉丁、中东、南亚与世界：Afrobeat、Amapiano、Highlife、Latin Pop、Reggaeton、Salsa、Bossa Nova、Samba、阿拉伯/中东、宝莱坞。",
+      "theme_count": 10,
+      "vocal_count": 5,
+      "instrumental_count": 5,
+      "theme_ids": [
+        "16-01",
+        "16-02",
+        "16-03",
+        "16-04",
+        "16-05",
+        "16-06",
+        "16-07",
+        "16-08",
+        "16-09",
+        "16-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 35
+    },
+    {
+      "id": "17",
+      "slug": "17-kids-family",
+      "name": "儿童 / 亲子 / 教育",
+      "name_en": "Kids / Family / Education",
+      "description": "儿童、亲子与教育：儿歌、摇篮曲、亲子律动、动物儿歌、故事配乐、节日儿歌、英文启蒙、好习惯、自然探索、睡前故事氛围。",
+      "theme_count": 10,
+      "vocal_count": 8,
+      "instrumental_count": 2,
+      "theme_ids": [
+        "17-01",
+        "17-02",
+        "17-03",
+        "17-04",
+        "17-05",
+        "17-06",
+        "17-07",
+        "17-08",
+        "17-09",
+        "17-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 32
+    },
+    {
+      "id": "18",
+      "slug": "18-commercial-brand",
+      "name": "商业 / 品牌 / 广告 / 企业",
+      "name_en": "Commercial / Brand / Advertising / Corporate",
+      "description": "商业、品牌、广告与企业：电商 Hook、科技发布、品牌大片、美食短视频、开箱测评、企业年会、招聘、卖场循环、汽车/美妆广告。",
+      "theme_count": 10,
+      "vocal_count": 4,
+      "instrumental_count": 6,
+      "theme_ids": [
+        "18-01",
+        "18-02",
+        "18-03",
+        "18-04",
+        "18-05",
+        "18-06",
+        "18-07",
+        "18-08",
+        "18-09",
+        "18-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 36
+    },
+    {
+      "id": "19",
+      "slug": "19-lifestyle-bgm",
+      "name": "生活 / 功能 / 疗愈 BGM",
+      "name_en": "Lifestyle / Functional / Healing BGM",
+      "description": "生活、功能与疗愈 BGM：雨夜书房 Lo-fi、清晨咖啡馆、通勤 City Pop、健身燃脂、冥想助眠、露营篝火、专注编程、阅读、烹饪、瑜伽。",
+      "theme_count": 10,
+      "vocal_count": 1,
+      "instrumental_count": 9,
+      "theme_ids": [
+        "19-01",
+        "19-02",
+        "19-03",
+        "19-04",
+        "19-05",
+        "19-06",
+        "19-07",
+        "19-08",
+        "19-09",
+        "19-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 39
+    },
+    {
+      "id": "20",
+      "slug": "20-game-interactive",
+      "name": "游戏 / 互动音频",
+      "name_en": "Game / Interactive Audio",
+      "description": "游戏与互动音频：像素冒险、和风主城、Boss 战、秘境探索、抽卡出货、胜利结算、恐怖游戏、竞速游戏、经营模拟、电竞开场。",
+      "theme_count": 10,
+      "vocal_count": 0,
+      "instrumental_count": 10,
+      "theme_ids": [
+        "20-01",
+        "20-02",
+        "20-03",
+        "20-04",
+        "20-05",
+        "20-06",
+        "20-07",
+        "20-08",
+        "20-09",
+        "20-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 40
+    },
+    {
+      "id": "21",
+      "slug": "21-shortform-podcast",
+      "name": "短视频 / 内容平台 / 播客 / 直播",
+      "name_en": "Short Video / Creator / Podcast / Live",
+      "description": "短视频、内容平台、播客与直播：旅行 Vlog、美食制作、知识片头、播客片头、情感口播、直播暖场、好物开箱、运动打卡、年度回顾、教程提示。",
+      "theme_count": 10,
+      "vocal_count": 0,
+      "instrumental_count": 10,
+      "theme_ids": [
+        "21-01",
+        "21-02",
+        "21-03",
+        "21-04",
+        "21-05",
+        "21-06",
+        "21-07",
+        "21-08",
+        "21-09",
+        "21-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 40
+    },
+    {
+      "id": "22",
+      "slug": "22-festival-ritual",
+      "name": "节庆 / 仪式 / 人生节点 / 运动活动",
+      "name_en": "Festivals / Rituals / Life Events / Sports",
+      "description": "节庆、仪式、人生节点与运动活动：春节、元宵、中秋、端午、圣诞、万圣节、婚礼、毕业、生日、马拉松冲线。",
+      "theme_count": 10,
+      "vocal_count": 6,
+      "instrumental_count": 4,
+      "theme_ids": [
+        "22-01",
+        "22-02",
+        "22-03",
+        "22-04",
+        "22-05",
+        "22-06",
+        "22-07",
+        "22-08",
+        "22-09",
+        "22-10"
+      ],
+      "default_models_vocal": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash"
+      ],
+      "default_models_instrumental": [
+        "ace-step-1-5-xl-turbo",
+        "minimax-music-3",
+        "ace-music-v1-flash",
+        "stable-audio-3-medium-base"
+      ],
+      "tracks_expected": 34
+    }
+  ]
+}

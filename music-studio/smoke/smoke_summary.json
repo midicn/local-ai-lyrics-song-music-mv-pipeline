@@ -1,0 +1,133 @@
+{
+  "updated": "2026-12-29T20:15:01+08:00",
+  "object_info": {
+    "missing_nodes": [],
+    "weight_options": {
+      "M4_base_in_checkpoints": true,
+      "M3_ckpt_in_checkpoints": true,
+      "M1_unet": true,
+      "M2_unet": true,
+      "M1_clips": true,
+      "M2_clip": true,
+      "M4_clip": true,
+      "M1_vae": true,
+      "M2_vae": true
+    },
+    "ok": true
+  },
+  "results": [
+    {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "ok": true,
+      "elapsed_s": 12.06,
+      "qa_status": "pass",
+      "failed_checks": [],
+      "missing_recipe_fields": [],
+      "metrics": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 12.0,
+        "lufs": -15.8,
+        "true_peak": -1.6,
+        "lra": 18.2,
+        "sample_peak_dbfs": -1.6,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.74,
+        "silent_ratio": 0.1667,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 2.0,
+        "dc_offset": [
+          0.00069,
+          0.001
+        ]
+      },
+      "raw_sr": 48000
+    },
+    {
+      "model_id": "minimax-music-3",
+      "ok": true,
+      "elapsed_s": 21.11,
+      "qa_status": "pass",
+      "failed_checks": [],
+      "missing_recipe_fields": [],
+      "metrics": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 11.993,
+        "lufs": -16.0,
+        "true_peak": -1.1,
+        "lra": 6.7,
+        "sample_peak_dbfs": -1.13,
+        "clipped_samples": 0,
+        "rms_dbfs": -18.8,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          0.0015,
+          0.00144
+        ]
+      },
+      "raw_sr": 44100
+    },
+    {
+      "model_id": "ace-music-v1-flash",
+      "ok": true,
+      "elapsed_s": 12.19,
+      "qa_status": "pass",
+      "failed_checks": [],
+      "missing_recipe_fields": [],
+      "metrics": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 12.0,
+        "lufs": -16.0,
+        "true_peak": -3.0,
+        "lra": 1.0,
+        "sample_peak_dbfs": -3.1,
+        "clipped_samples": 0,
+        "rms_dbfs": -17.08,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          -0.00019,
+          -0.00018
+        ]
+      },
+      "raw_sr": 48000
+    },
+    {
+      "model_id": "stable-audio-3-medium-base",
+      "ok": true,
+      "elapsed_s": 9.02,
+      "qa_status": "pass",
+      "failed_checks": [],
+      "missing_recipe_fields": [],
+      "metrics": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 11.982,
+        "lufs": -16.0,
+        "true_peak": -2.0,
+        "lra": 1.4,
+        "sample_peak_dbfs": -2.02,
+        "clipped_samples": 0,
+        "rms_dbfs": -17.18,
+        "silent_ratio": 0.069,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.8,
+        "dc_offset": [
+          -0.00042,
+          -0.00037
+        ]
+      },
+      "raw_sr": 44100
+    }
+  ],
+  "total_elapsed_s": 67.9
+}

@@ -1,0 +1,47 @@
+{
+  "id": "fb-2026-12-30-005",
+  "kind": "bug_fix",
+  "subsystem": "mv_lyrics",
+  "title": "人声 MV 选中曲目漏唱且字幕为手写分镜、与演唱不同步",
+  "theme_ids": [
+    "1-01",
+    "4-01",
+    "17-01",
+    "18-01"
+  ],
+  "model_slugs": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash"
+  ],
+  "found_in": "batch-01",
+  "symptom": "预览 4-01《城市民谣·走过的路》MV 时发现演唱与屏幕字幕不同步、内容有差异；核查发现 4 个人声主题 MV 均把每镜 4 秒硬排的手写分镜字幕当歌词，音频只截 best-pick 前 48 秒，且 old best-pick 未检查歌词完整性：4-01 ACE-Step 120s 漏第 1-2 行，1-01 ACE-Step 120s 漏末行，17-01 ACE-Step 60s 漏副歌 2 行，18-01 各 open 模型漏副歌/末句。",
+  "root_cause": "review_theme.py 只用声学代理五维评分选 best-pick，未检查歌词是否唱全；mv_storyboards.py 的 caption 为手写分镜，build_ass 固定按每镜 4 秒窗口显示，未取 lyrics.txt 逐句对齐；cmd_setup 截取 best-pick 前 n×4s 后仍沿用 12 句字幕。",
+  "fix": "新增 core/lyric_check.py：本地 faster-whisper-small 分 30s 窗转写 + 无声调拼音字符级模糊匹配 + 单调区间 DP 对齐 lyrics.txt 每行，要求 100% 歌词行被唱到（GATE_THRESHOLD=1.0）才过门禁；review_theme.py 接入歌词门禁与排序，人声主题 best-pick/公开首选必须过门禁且公开首选需 open；mv_worker.py 新增 sync_vocal_lyrics，用实际音轨的逐句 ASR 时间轴生成 lyric_cues/subtitles，只显示 MV 片段内实际唱到的行，并拒绝为未过门禁的 best-pick 建 MV；4 个人声主题按规格时长重生成或换种子（4-01 165s、1-01 150s、17-01 75s seed 2026122905、18-01 30s seed 2026122905），重做 4 支 MV 字幕与音轨。",
+  "files_changed": [
+    "core/lyric_check.py",
+    "core/review_theme.py",
+    "core/mv_worker.py",
+    "core/build_catalog.py",
+    "core/build_preview.py",
+    "themes/01-mandarin-pop/1-01/theme.json",
+    "themes/04-folk-country/4-01/theme.json",
+    "themes/17-kids-family/17-01/theme.json",
+    "themes/18-commercial-brand/18-01/theme.json"
+  ],
+  "verification": "4 个人声主题公开首选均为 open 且 100% 歌词完整：1-01 MiniMax Music 3 25/25、4-01 MiniMax Music 3 24/24、17-01 ACE-Step 1.5 XL Turbo 17/17、18-01 MiniMax Music 3 9/9；4 支 MV 重新合成 QA 全部 PASS；check_catalog PASS errors=0 warnings=1（仅上传待确认）。",
+  "status": "applied",
+  "verified_on": "2026-12-30",
+  "reusable_lesson": "歌词类 MV 的字幕必须由实际使用的音轨做本地 ASR 对齐生成，禁止用手写分镜字幕按固定 4 秒硬排；选曲必须有歌词完整性门禁，MV 截段只显示截段内实际唱到的歌词行。",
+  "site_targets": [
+    "ai:/studio/fixes/vocal-lyric-subtitle-sync",
+    "studio:/pipelines/lyrics-alignment"
+  ],
+  "evidence": [
+    "themes/04-folk-country/4-01/review/lyric-check.json",
+    "themes/04-folk-country/4-01/mv/storyboard.json",
+    "themes/04-folk-country/4-01/mv/subs.ass",
+    "themes/04-folk-country/4-01/mv/qa.json",
+    "site-data/preview.html"
+  ]
+}

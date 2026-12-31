@@ -1,0 +1,21 @@
+{
+  "migrated_at": "2026-12-30T11:15:57+08:00",
+  "stats": {
+    "renamed_dirs": [],
+    "renamed_paths": [],
+    "text_files_changed": 0,
+    "sr_fixed": [
+      "themes/01-mandarin-pop/1-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/04-folk-country/4-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/06-hiphop-urban/6-04/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/11-dance-edm/11-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/12-electronic-ambient/12-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/13-chinese-traditional/13-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/17-kids-family/17-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/18-commercial-brand/18-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/19-lifestyle-bgm/19-01/models/ace-music-v1-flash: cfg null -> n/a",
+      "themes/20-game-interactive/20-01/models/ace-music-v1-flash: cfg null -> n/a"
+    ],
+    "warnings": []
+  }
+}

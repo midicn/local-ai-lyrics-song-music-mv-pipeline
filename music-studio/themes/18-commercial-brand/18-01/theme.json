@@ -1,0 +1,96 @@
+{
+  "theme_id": "18-01",
+  "name": "18-01 电商广告 Hook·新品上架",
+  "title": "电商广告 Hook·新品上架",
+  "category_id": "18",
+  "category_name": "商业 / 品牌 / 广告 / 企业",
+  "category_slug": "18-commercial-brand",
+  "batch": 1,
+  "vocal": true,
+  "vocal_type": "女声",
+  "vocal_desc": "女声短曲",
+  "language": "zh",
+  "language_name": "Mandarin Chinese",
+  "bpm": 120,
+  "keyscale": "F major",
+  "timesignature": "4",
+  "duration_requested_s": 30.0,
+  "loop": false,
+  "seed": 2026122905,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash"
+  ],
+  "tracks_expected": 3,
+  "structure": [
+    "Intro hit",
+    "Hook 1",
+    "Breakdown riser",
+    "Hook 2",
+    "Button ending"
+  ],
+  "lyrics_file": "lyrics/lyrics.txt",
+  "brief": {
+    "style": "Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle",
+    "mood": "energetic, cheerful, fresh, confident, instantly catchy",
+    "vocal_details": "young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics",
+    "instrumentation": "punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion",
+    "arrangement": "very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit",
+    "production": "modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second",
+    "avoid": "no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass"
+  },
+  "prompt_master": "Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle. Mood: energetic, cheerful, fresh, confident, instantly catchy. 120 BPM, F major, 4/4 time, target length 30 seconds, language: Mandarin Chinese. Vocal: young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics. Instrumentation: punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion. Arrangement: very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit. Production: modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second. Avoid: no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass.",
+  "mv_direction": {
+    "concept": "新品上架广告：明亮粉橘色棚拍，女生手持新品在彩色几何布景中旋转展示，快切产品特写、开箱、彩带与水花、价格牌和点击下单的动效贴纸。",
+    "scenes": [
+      "彩色几何棚拍主视觉",
+      "新品旋涡展示",
+      "开箱特写",
+      "彩带与水花",
+      "界面贴纸“新品上架”",
+      "结尾 Logo 按钮"
+    ],
+    "palette": "珊瑚粉、活力橙、柠檬黄、奶油白，高饱和明快",
+    "style": "干净商业棚拍灯光，动态图形贴纸与快节奏卡点，16:9 主片并预留 9:16 可裁切",
+    "characters": "女主 22 岁元气甜美（亮色短上衣，高马尾），新品为无品牌的磨砂渐变保温杯与香薰小家电道具"
+  },
+  "tags": {
+    "purpose": [
+      "广告营销",
+      "品牌企业"
+    ],
+    "style": [
+      "电商广告Hook",
+      "流行"
+    ],
+    "region": [
+      "华语/普通话"
+    ],
+    "form": [
+      "15–30 s 广告 Hook/Jingle"
+    ],
+    "mood": [
+      "励志",
+      "未来",
+      "俏皮"
+    ],
+    "mv_scene": [
+      "产品广告",
+      "品牌大片"
+    ],
+    "spec": {
+      "duration_s": 30,
+      "duration_bin": "15-30s",
+      "loop": "一次性",
+      "bpm": 120,
+      "bpm_bin": "120-140",
+      "language": "zh",
+      "vocal_type": "女声"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00",
+  "lyrics_chars": 90,
+  "lyrics_sha256_note": "原创歌词，未使用现成歌曲/歌手名/版权旋律"
+}

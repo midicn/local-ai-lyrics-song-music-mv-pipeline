@@ -1,0 +1,125 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "acestep_v1.5_xl_turbo_bf16.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "DualCLIPLoader",
+    "inputs": {
+      "clip_name1": "qwen_0.6b_ace15.safetensors",
+      "clip_name2": "qwen_4b_ace15.safetensors",
+      "type": "ace",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ace_1.5_vae.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "ModelSamplingAuraFlow",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "shift": 3.0,
+      "sampling": "flow"
+    }
+  },
+  "5": {
+    "class_type": "TextEncodeAceStepAudio1.5",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "tags": "Chinese children's nursery-rhyme pop song, bright and playful, childlike, whimsical, sweet, curious, warm, 96 BPM, C major, 4/4, Lead vocal: clear sweet young female lead vocal with a gentle childlike tone, joined by a small group of children singing along on the chorus, cheerful simple articulation, Mandarin Chinese lyrics, Instruments: music box and glockenspiel melody, ukulele and light acoustic guitar, bouncy pizzicato strings, soft round bass, light shakers and woodblock percussion, cute synth bells, xylophone, Arrangement: music-box intro with soft woodblock groove; Verse 1 in a simple bouncy lullaby rhythm with ukulele, glockenspiel and soft bass; Chorus adds children's call-and-response group vocals, shakers and pizzicato strings; short xylophone interlude; Verse 2 with light synth bells; final Chorus with full cute instrumentation and children's chorus; short music-box Outro, Production: clean bright children's music production, warm friendly mix, clear vocal, gentle dynamics, no harsh sounds, Avoid: no rap, no rock, no scary low bass, no electronic club beat, no adult romance",
+      "lyrics": "[Intro]\n\n[Verse 1]\n小小一朵云 住在山那边\n听见月亮说 今晚有点饿\n它把星星 一颗一颗数着\n踮起脚尖 飘过小河\n\n[Chorus]\n云朵找月亮 穿过彩虹桥\n飘过钟楼 飘过睡着的小镇\n云朵找月亮 月亮笑眯眯\n伸出手来说 我一直在这里\n\n[Verse 2]\n它又变成一只小白兔\n跳进池塘 洗了洗脚丫\n月亮轻轻 落在云朵身旁\n把银色的光 洒满小屋\n\n[Chorus]\n云朵找月亮 穿过彩虹桥\n飘过钟楼 飘过睡着的小镇\n云朵找月亮 月亮笑眯眯\n伸出手来说 我一直在这里\n\n[Outro]\n晚安 云朵 晚安 月亮\n",
+      "seed": 2026122905,
+      "bpm": 96,
+      "duration": 75.0,
+      "timesignature": "4",
+      "language": "zh",
+      "keyscale": "C major",
+      "generate_audio_codes": true,
+      "cfg_scale": 2.0,
+      "temperature": 0.85,
+      "top_p": 0.9,
+      "top_k": 0,
+      "min_p": 0.0
+    }
+  },
+  "6": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "5",
+        0
+      ]
+    }
+  },
+  "7": {
+    "class_type": "EmptyAceStep1.5LatentAudio",
+    "inputs": {
+      "seconds": 75.0,
+      "batch_size": 1
+    }
+  },
+  "8": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "4",
+        0
+      ],
+      "seed": 2026122905,
+      "steps": 8,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+        "5",
+        0
+      ],
+      "negative": [
+        "6",
+        0
+      ],
+      "latent_image": [
+        "7",
+        0
+      ],
+      "denoise": 1.0
+    }
+  },
+  "9": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "8",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "10": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "9",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/17-01_ace-step-1-5-xl-turbo",
+      "format": "flac"
+    }
+  }
+}

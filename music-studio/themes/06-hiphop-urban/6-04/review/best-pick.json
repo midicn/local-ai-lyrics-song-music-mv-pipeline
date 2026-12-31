@@ -1,0 +1,118 @@
+{
+  "theme_id": "6-04",
+  "title": "Lo-fi Hip-Hop·深夜书桌",
+  "best_model": "minimax-music-3",
+  "model_name": "MiniMax Music 3",
+  "total": 43.8,
+  "dimensions": {
+    "fit": 8.9,
+    "arrangement": 9.2,
+    "vocal_or_melody": 7.9,
+    "dynamics": 8.3,
+    "flaw_control": 9.5
+  },
+  "release_status": "open",
+  "audio": {
+    "master_wav": "models/minimax-music-3/master.wav",
+    "mp3": "models/minimax-music-3/music_320k.mp3",
+    "raw_flac": "models/minimax-music-3/raw.flac"
+  },
+  "reason": "自动评审首选 minimax-music-3（MiniMax Music 3）：五维合计 43.8/50，风格/场景贴合度 8.9、编曲层次 9.2、人声/旋律质量 7.9、动态与情绪推进 8.3、瑕疵控制 9.5。说明：本批次无人工试听，评分为基于声学代理指标（BPM/时长/循环衔接、频段平衡与立体声宽度、人声频段占比与调制、动态推进、客观瑕疵）的自动评审，建议定稿前人工复听确认。",
+  "rejected_models": [],
+  "decided_at": "2026-12-29T20:51:41+08:00",
+  "selection_basis": "automated_proxy_review",
+  "model_slug": "minimax-music-3",
+  "best_pick": {
+    "model_slug": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "total": 43.8,
+    "dimensions": {
+      "fit": 8.9,
+      "arrangement": 9.2,
+      "vocal_or_melody": 7.9,
+      "dynamics": 8.3,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "audio": {
+      "master_wav": "models/minimax-music-3/master.wav",
+      "mp3": "models/minimax-music-3/music_320k.mp3",
+      "raw_flac": "models/minimax-music-3/raw.flac"
+    },
+    "reason": "自动评审首选 minimax-music-3（MiniMax Music 3）：五维合计 43.8/50，风格/场景贴合度 8.9、编曲层次 9.2、人声/旋律质量 7.9、动态与情绪推进 8.3、瑕疵控制 9.5。说明：本批次无人工试听，评分为基于声学代理指标（BPM/时长/循环衔接、频段平衡与立体声宽度、人声频段占比与调制、动态推进、客观瑕疵）的自动评审，建议定稿前人工复听确认。"
+  },
+  "public_best_pick": {
+    "model_slug": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "total": 43.8,
+    "dimensions": {
+      "fit": 8.9,
+      "arrangement": 9.2,
+      "vocal_or_melody": 7.9,
+      "dynamics": 8.3,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "audio": {
+      "master_wav": "models/minimax-music-3/master.wav",
+      "mp3": "models/minimax-music-3/music_320k.mp3",
+      "raw_flac": "models/minimax-music-3/raw.flac"
+    },
+    "reason": "公开首选（仅在 release_status=open 的合格曲目中排序）"
+  },
+  "public_best_model": "minimax-music-3",
+  "scores": {
+    "ace-step-1-5-xl-turbo": {
+      "total": 43.0,
+      "dimensions": {
+        "fit": 8.8,
+        "arrangement": 8.6,
+        "vocal_or_melody": 7.1,
+        "dynamics": 9.0,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    },
+    "minimax-music-3": {
+      "total": 43.8,
+      "dimensions": {
+        "fit": 8.9,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 8.3,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    },
+    "ace-music-v1-flash": {
+      "total": 43.1,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 8.6,
+        "vocal_or_melody": 7.1,
+        "dynamics": 9.6,
+        "flaw_control": 9.5
+      },
+      "release_status": "pending_review",
+      "rejected": false
+    },
+    "stable-audio-3-medium-base": {
+      "total": 42.6,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 8.1,
+        "vocal_or_melody": 7.1,
+        "dynamics": 9.6,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    }
+  },
+  "method": "automated five-dimension proxy review (no human listening); objective QA gating",
+  "notes": [
+    "自动首选仅供参考，建议人工复听确认；公开首选只在 release_status=open 的合格曲目中排序。"
+  ]
+}

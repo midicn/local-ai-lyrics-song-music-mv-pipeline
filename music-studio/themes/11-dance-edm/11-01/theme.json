@@ -1,0 +1,95 @@
+{
+  "theme_id": "11-01",
+  "name": "11-01 House·午夜舞池",
+  "title": "House·午夜舞池",
+  "category_id": "11",
+  "category_name": "电子舞曲 / 俱乐部 / 节庆电音",
+  "category_slug": "11-dance-edm",
+  "batch": 1,
+  "vocal": false,
+  "vocal_type": "器乐",
+  "vocal_desc": "",
+  "language": "unknown",
+  "language_name": "none",
+  "bpm": 124,
+  "keyscale": "A minor",
+  "timesignature": "4",
+  "duration_requested_s": 120.0,
+  "loop": true,
+  "seed": 2026122906,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "tracks_expected": 4,
+  "structure": [
+    "Filtered intro",
+    "Groove + bass",
+    "Piano stab hook drop",
+    "Breakdown + riser",
+    "Main drop",
+    "Percussion break",
+    "DJ loop outro"
+  ],
+  "lyrics_file": null,
+  "brief": {
+    "style": "Classic vocal-free house music, four-on-the-floor club house",
+    "mood": "energetic, euphoric, hypnotic, confident, midnight dancefloor",
+    "vocal_details": "Instrumental only, no vocals, no singing, no lyrics, no rap",
+    "instrumentation": "punchy four-on-the-floor kick, off-beat open hi-hat, tight claps and shakers, rubbery synth bassline, plucky piano stab chords, filtered warm chord pads, risers and white-noise sweeps, cowbell accents",
+    "arrangement": "sparse filtered intro with pad; kick and bass enter with steady groove; piano stab hook drops at sixteen bars; breakdown with filtered pads, riser and snare roll; main drop returns with full drums, bass and piano stabs; second break with percussive fills; steady club DJ loop outro on the groove",
+    "production": "tight modern club house mix, heavy but clean kick, wide stereo synths, bright open hats, deep controlled bass, club PA punch",
+    "avoid": "no vocals, no singing, no lyrics, no rap, no dubstep wobble, no trance supersaw lead dominance, no sudden silence"
+  },
+  "prompt_master": "Classic vocal-free house music, four-on-the-floor club house. Mood: energetic, euphoric, hypnotic, confident, midnight dancefloor. 124 BPM, A minor, 4/4 time, target length 120 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: punchy four-on-the-floor kick, off-beat open hi-hat, tight claps and shakers, rubbery synth bassline, plucky piano stab chords, filtered warm chord pads, risers and white-noise sweeps, cowbell accents. Arrangement: sparse filtered intro with pad; kick and bass enter with steady groove; piano stab hook drops at sixteen bars; breakdown with filtered pads, riser and snare roll; main drop returns with full drums, bass and piano stabs; second break with percussive fills; steady club DJ loop outro on the groove. Production: tight modern club house mix, heavy but clean kick, wide stereo synths, bright open hats, deep controlled bass, club PA punch. Avoid: no vocals, no singing, no lyrics, no rap, no dubstep wobble, no trance supersaw lead dominance, no sudden silence.",
+  "mv_direction": {
+    "concept": "午夜舞池：霓虹灯球旋转，紫红与青蓝激光扫过舞池，人群剪影随四拍节奏起伏，DJ 推子与黑胶特写，镜面地板反射流动的光。",
+    "scenes": [
+      "霓虹灯球与光束",
+      "舞池人群剪影",
+      "DJ 台与推子特写",
+      "镜面地板反光",
+      "彩带与烟雾",
+      "慢动作旋转独舞"
+    ],
+    "palette": "紫红、青蓝、镭射银，高对比夜店灯光",
+    "style": "赛博夜店灯光、频闪与烟雾、慢动作与快切交替，时尚广告级摄影"
+  },
+  "tags": {
+    "purpose": [
+      "舞蹈秀场",
+      "运动健身"
+    ],
+    "style": [
+      "House"
+    ],
+    "region": [
+      "全球/无地域"
+    ],
+    "form": [
+      "场景循环 BGM"
+    ],
+    "mood": [
+      "燃",
+      "自由",
+      "都市"
+    ],
+    "mv_scene": [
+      "舞蹈",
+      "赛博夜景"
+    ],
+    "spec": {
+      "duration_s": 120,
+      "duration_bin": "1-2min",
+      "loop": "可循环",
+      "bpm": 124,
+      "bpm_bin": "120-140",
+      "language": "unknown",
+      "vocal_type": "器乐"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00"
+}

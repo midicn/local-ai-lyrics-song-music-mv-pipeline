@@ -1,0 +1,22 @@
+{
+  "batch": 1,
+  "id": "batch-01",
+  "kind": "mixed-pilot",
+  "theme_count": 10,
+  "themes": [
+    "1-01",
+    "4-01",
+    "17-01",
+    "18-01",
+    "6-04",
+    "11-01",
+    "12-01",
+    "13-01",
+    "19-01",
+    "20-01"
+  ],
+  "vocal": 4,
+  "instrumental": 6,
+  "tracks_expected": 36,
+  "mv_expected": 10
+}

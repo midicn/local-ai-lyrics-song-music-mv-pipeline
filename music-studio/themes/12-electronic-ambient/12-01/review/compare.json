@@ -1,0 +1,365 @@
+{
+  "theme_id": "12-01",
+  "theme_title": "Synthwave·霓虹公路",
+  "category": "12-electronic-ambient",
+  "vocal": false,
+  "reviewed_at": "2026-12-29T20:51:56+08:00",
+  "method": "automated five-dimension proxy review (no human listening); objective QA gating",
+  "dimension_names": {
+    "fit": "风格/场景贴合度",
+    "arrangement": "编曲层次",
+    "vocal_or_melody": "人声/旋律质量",
+    "dynamics": "动态与情绪推进",
+    "flaw_control": "瑕疵控制"
+  },
+  "models": {
+    "ace-step-1-5-xl-turbo": {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "model_name": "ACE-Step 1.5 XL Turbo",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -2.8,
+        "lra": 2.7,
+        "duration_actual": 120.0
+      },
+      "features": {
+        "duration_s": 120.0,
+        "bands_pct": {
+          "sub": 33.82,
+          "bass": 38.18,
+          "lowmid": 13.48,
+          "mid": 7.73,
+          "highmid": 5.35,
+          "air": 1.36
+        },
+        "spectral_centroid_hz": 531.0,
+        "spectral_flatness": 0.0061,
+        "stereo_width": 0.507,
+        "rms_profile_db": [
+          -26.7,
+          -19.1,
+          -18.9,
+          -18.8,
+          -17.8,
+          -17.4,
+          -18.2,
+          -18.5,
+          -18.8,
+          -23.5
+        ],
+        "dynamic_range_db": 4.99,
+        "build_db": 4.83,
+        "tail_drop_db": -5.45,
+        "onsets_per_s": 4.19,
+        "bpm_estimate": 95.2,
+        "bpm_error": 8.8,
+        "vocal_band_pct": 21.2,
+        "vocal_modulation_peak": 0.673,
+        "loop_head_tail_corr": -0.172,
+        "loop_level_diff_db": -1.34
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 9.6,
+        "flaw_control": 9.5
+      },
+      "total": 44.5,
+      "rejected": false,
+      "review_notes": [
+        "首尾包络相似度低，循环衔接需试听"
+      ],
+      "elapsed_s": 24.11,
+      "model_slug": "ace-step-1-5-xl-turbo"
+    },
+    "minimax-music-3": {
+      "model_id": "minimax-music-3",
+      "model_name": "MiniMax Music 3",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.1,
+        "true_peak": -1.4,
+        "lra": 6.6,
+        "duration_actual": 119.99
+      },
+      "features": {
+        "duration_s": 119.99,
+        "bands_pct": {
+          "sub": 10.75,
+          "bass": 42.07,
+          "lowmid": 9.89,
+          "mid": 29.99,
+          "highmid": 6.66,
+          "air": 0.53
+        },
+        "spectral_centroid_hz": 661.3,
+        "spectral_flatness": 0.0032,
+        "stereo_width": 0.444,
+        "rms_profile_db": [
+          -19.3,
+          -17.9,
+          -17.2,
+          -17.9,
+          -21.6,
+          -22.9,
+          -21.8,
+          -19.9,
+          -20.9,
+          -23.9
+        ],
+        "dynamic_range_db": 7.75,
+        "build_db": -2.92,
+        "tail_drop_db": -2.4,
+        "onsets_per_s": 3.37,
+        "bpm_estimate": 80.0,
+        "bpm_error": 24.0,
+        "vocal_band_pct": 40.7,
+        "vocal_modulation_peak": 0.67,
+        "loop_head_tail_corr": -0.055,
+        "loop_level_diff_db": 0.48
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 8.3,
+        "flaw_control": 9.5
+      },
+      "total": 43.2,
+      "rejected": false,
+      "review_notes": [
+        "首尾包络相似度低，循环衔接需试听",
+        "后半段未形成推进"
+      ],
+      "elapsed_s": 105.39,
+      "model_slug": "minimax-music-3"
+    },
+    "ace-music-v1-flash": {
+      "model_id": "ace-music-v1-flash",
+      "model_name": "ACE Music V1 Flash INT8",
+      "release_status": "pending_review",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -2.4,
+        "lra": 10.0,
+        "duration_actual": 119.6
+      },
+      "features": {
+        "duration_s": 119.6,
+        "bands_pct": {
+          "sub": 39.27,
+          "bass": 35.18,
+          "lowmid": 9.21,
+          "mid": 10.08,
+          "highmid": 4.6,
+          "air": 1.59
+        },
+        "spectral_centroid_hz": 495.9,
+        "spectral_flatness": 0.0053,
+        "stereo_width": 0.302,
+        "rms_profile_db": [
+          -23.1,
+          -17.2,
+          -16.7,
+          -16.8,
+          -16.1,
+          -21.0,
+          -24.3,
+          -19.9,
+          -17.4,
+          -36.2
+        ],
+        "dynamic_range_db": 11.74,
+        "build_db": -1.59,
+        "tail_drop_db": -14.41,
+        "onsets_per_s": 5.41,
+        "bpm_estimate": 95.2,
+        "bpm_error": 8.8,
+        "vocal_band_pct": 20.1,
+        "vocal_modulation_peak": 0.897,
+        "loop_head_tail_corr": 0.766,
+        "loop_level_diff_db": 45.59
+      },
+      "dimensions": {
+        "fit": 8.8,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.1,
+        "dynamics": 8.3,
+        "flaw_control": 9.5
+      },
+      "total": 42.9,
+      "rejected": false,
+      "review_notes": [
+        "后半段未形成推进"
+      ],
+      "elapsed_s": 36.08,
+      "model_slug": "ace-music-v1-flash"
+    },
+    "stable-audio-3-medium-base": {
+      "model_id": "stable-audio-3-medium-base",
+      "model_name": "Stable Audio 3 Medium Base",
+      "release_status": "open",
+      "qa_status": "pass",
+      "qa_failed_checks": [],
+      "metrics": {
+        "lufs": -16.0,
+        "true_peak": -1.4,
+        "lra": 13.7,
+        "duration_actual": 120.0
+      },
+      "features": {
+        "duration_s": 120.0,
+        "bands_pct": {
+          "sub": 37.01,
+          "bass": 57.52,
+          "lowmid": 1.73,
+          "mid": 0.94,
+          "highmid": 0.98,
+          "air": 1.54
+        },
+        "spectral_centroid_hz": 327.8,
+        "spectral_flatness": 0.0146,
+        "stereo_width": 0.161,
+        "rms_profile_db": [
+          -40.5,
+          -27.4,
+          -16.6,
+          -16.3,
+          -16.9,
+          -17.4,
+          -16.8,
+          -16.7,
+          -16.7,
+          -47.4
+        ],
+        "dynamic_range_db": 27.12,
+        "build_db": 17.0,
+        "tail_drop_db": -30.39,
+        "onsets_per_s": 5.71,
+        "bpm_estimate": 95.2,
+        "bpm_error": 8.8,
+        "vocal_band_pct": 2.4,
+        "vocal_modulation_peak": 0.88,
+        "loop_head_tail_corr": -0.435,
+        "loop_level_diff_db": 27.82
+      },
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 8.1,
+        "vocal_or_melody": 6.3,
+        "dynamics": 8.2,
+        "flaw_control": 9.5
+      },
+      "total": 40.4,
+      "rejected": false,
+      "review_notes": [
+        "首尾包络相似度低，循环衔接需试听"
+      ],
+      "elapsed_s": 18.07,
+      "model_slug": "stable-audio-3-medium-base"
+    }
+  },
+  "ranking": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "rejected_models": [],
+  "best": {
+    "model_slug": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "total": 44.5,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 9.2,
+      "vocal_or_melody": 7.9,
+      "dynamics": 9.6,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "audio": {
+      "master_wav": "models/ace-step-1-5-xl-turbo/master.wav",
+      "mp3": "models/ace-step-1-5-xl-turbo/music_320k.mp3",
+      "raw_flac": "models/ace-step-1-5-xl-turbo/raw.flac"
+    },
+    "reason": "自动评审首选 ace-step-1-5-xl-turbo（ACE-Step 1.5 XL Turbo）：五维合计 44.5/50，风格/场景贴合度 8.3、编曲层次 9.2、人声/旋律质量 7.9、动态与情绪推进 9.6、瑕疵控制 9.5。说明：本批次无人工试听，评分为基于声学代理指标（BPM/时长/循环衔接、频段平衡与立体声宽度、人声频段占比与调制、动态推进、客观瑕疵）的自动评审，建议定稿前人工复听确认。"
+  },
+  "scores": {
+    "ace-step-1-5-xl-turbo": {
+      "total": 44.5,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 9.6,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    },
+    "minimax-music-3": {
+      "total": 43.2,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.9,
+        "dynamics": 8.3,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    },
+    "ace-music-v1-flash": {
+      "total": 42.9,
+      "dimensions": {
+        "fit": 8.8,
+        "arrangement": 9.2,
+        "vocal_or_melody": 7.1,
+        "dynamics": 8.3,
+        "flaw_control": 9.5
+      },
+      "release_status": "pending_review",
+      "rejected": false
+    },
+    "stable-audio-3-medium-base": {
+      "total": 40.4,
+      "dimensions": {
+        "fit": 8.3,
+        "arrangement": 8.1,
+        "vocal_or_melody": 6.3,
+        "dynamics": 8.2,
+        "flaw_control": 9.5
+      },
+      "release_status": "open",
+      "rejected": false
+    }
+  },
+  "public_best": {
+    "model_slug": "ace-step-1-5-xl-turbo",
+    "model_name": "ACE-Step 1.5 XL Turbo",
+    "total": 44.5,
+    "dimensions": {
+      "fit": 8.3,
+      "arrangement": 9.2,
+      "vocal_or_melody": 7.9,
+      "dynamics": 9.6,
+      "flaw_control": 9.5
+    },
+    "release_status": "open",
+    "audio": {
+      "master_wav": "models/ace-step-1-5-xl-turbo/master.wav",
+      "mp3": "models/ace-step-1-5-xl-turbo/music_320k.mp3",
+      "raw_flac": "models/ace-step-1-5-xl-turbo/raw.flac"
+    },
+    "reason": "公开首选（仅在 release_status=open 的合格曲目中排序）"
+  }
+}

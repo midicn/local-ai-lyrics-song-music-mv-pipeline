@@ -1,0 +1,20 @@
+{
+  "id": "fb-2026-12-30-003",
+  "kind": "bug_fix",
+  "subsystem": "mv_subtitles",
+  "title": "末镜字幕与片尾信息重叠",
+  "theme_ids": ["batch-01-all"],
+  "model_slugs": [],
+  "found_in": "batch-01",
+  "symptom": "MV 最后一镜的歌词/分镜字幕与片尾模型声明、AI 生成信息在同一时间窗叠加，画面底部文字重叠。",
+  "root_cause": "末镜字幕事件一直持续到片尾，片尾卡在最后 2.8 秒同时显示，两条 ASS 事件重叠。",
+  "fix": "mv_worker.py：最后 2.8 秒只显示片尾信息，末镜字幕提前结束。",
+  "files_changed": ["core/mv_worker.py"],
+  "verification": "批量重合成后片尾字幕无重叠，成片 QA 通过。",
+  "status": "applied",
+  "verified_on": "2026-12-29",
+  "backfilled_on": "2026-12-30",
+  "reusable_lesson": "字幕事件时间轴要用不重叠的区间规划；片尾卡占用独立时间窗并自动裁掉其他层文字。",
+  "site_targets": ["ai:/studio/fixes/endcard-subtitle-overlap", "studio:/pipelines/"],
+  "evidence": ["batches/batch-01/验收报告.md", "themes/01-mandarin-pop/1-01/mv/subs.ass"]
+}

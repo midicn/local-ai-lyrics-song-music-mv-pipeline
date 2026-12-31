@@ -1,0 +1,107 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_music3_dit_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_music3_dav.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "MiniMaxMusic3TextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "caption": "Global Metadata: Retro 1980s synthwave, outrun electronic instrumental. Mood: nostalgic, futuristic, cinematic, driving, neon night. 104 BPM, E minor, 4/4. Target length 120 seconds.\nVocal Details: Instrumental only, no vocals, no lyrics.\nArrangement: Instrumentation: analog synth bass arpeggio, gated-reverb snare, punchy 80s drum machine kick, glossy Juno-style pad chords, bright saw-wave lead melody, bell pluck arpeggios, tom fills. Structure: intro with shimmering pad and filtered arpeggio; drum machine and bass arpeggio enter; main synth lead melody soars after eight bars; B section adds octave arpeggios and tom fills; short filtered breakdown with pad and reverse cymbal; full main theme returns with layered saw lead and gated snare; loop-friendly outro groove. Production: glossy retro 80s mix, gated-reverb snare, wide chorus pads, tape saturation, analog warmth, cinematic neon night-drive atmosphere. Avoid: no vocals, no singing, no lyrics, no rap, no modern dubstep, no acoustic drums, no harsh noise.",
+      "lyrics": "[Instrumental]",
+      "seed": 2026122907,
+      "max_duration": 120.0,
+      "cfg_scale": 1.7,
+      "top_k": 50
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyMiniMaxMusic3LatentAudio",
+    "inputs": {
+      "seconds": 120.0,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "seed": 2026122907,
+      "steps": 30,
+      "cfg": 1.7,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "VAEDecodeAudioTiled",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "tile_size": 1536,
+      "overlap": 64
+    }
+  },
+  "9": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "8",
+        0
+      ],
+      "filename_prefix": "music-studio/batch-01/12-01_M2",
+      "format": "flac"
+    }
+  }
+}

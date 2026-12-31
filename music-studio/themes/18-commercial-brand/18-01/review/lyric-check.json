@@ -1,0 +1,290 @@
+{
+  "schema": "music-studio-lyric-check/v1",
+  "theme_id": "18-01",
+  "theme_title": "电商广告 Hook·新品上架",
+  "vocal": true,
+  "asr_model": "faster-whisper-small",
+  "method": "local faster-whisper word timestamps + pinyin token sequence alignment; no online API",
+  "gate_threshold": 1.0,
+  "line_match_frac": 0.45,
+  "checked_at": "2026-12-30T12:54:03+08:00",
+  "models": {
+    "ace-step-1-5-xl-turbo": {
+      "model_id": "ace-step-1-5-xl-turbo",
+      "model_name": "ACE-Step 1.5 XL Turbo",
+      "status": "checked",
+      "wav_mtime": 1798606087.355,
+      "wav_size": 8640138,
+      "lines_total": 9,
+      "lines_matched": 8,
+      "coverage": 0.8889,
+      "token_coverage": 0.8056,
+      "gate_threshold": 1.0,
+      "gate_pass": false,
+      "missing_lines": [
+        7
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "叮咚 新品来报到",
+          "matched": true,
+          "frac": 0.96,
+          "start_s": 0.0,
+          "end_s": 2.98
+        },
+        {
+          "line": 2,
+          "text": "好物上架 手快的人先挑",
+          "matched": true,
+          "frac": 0.85,
+          "start_s": 2.98,
+          "end_s": 6.98
+        },
+        {
+          "line": 3,
+          "text": "今天下单 明天就微笑",
+          "matched": true,
+          "frac": 0.58,
+          "start_s": 8.5,
+          "end_s": 9.9
+        },
+        {
+          "line": 4,
+          "text": "点亮生活 每一秒",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 9.9,
+          "end_s": 12.62
+        },
+        {
+          "line": 5,
+          "text": "叮咚 新品来报到",
+          "matched": true,
+          "frac": 0.96,
+          "start_s": 12.62,
+          "end_s": 16.82
+        },
+        {
+          "line": 6,
+          "text": "好物上架 手快的人先挑",
+          "matched": true,
+          "frac": 0.85,
+          "start_s": 16.82,
+          "end_s": 21.06
+        },
+        {
+          "line": 7,
+          "text": "品质好价 一个都不少",
+          "matched": false,
+          "frac": 0.44,
+          "start_s": 21.06,
+          "end_s": 23.78
+        },
+        {
+          "line": 8,
+          "text": "现在就把快乐打包",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 23.78,
+          "end_s": 26.52
+        },
+        {
+          "line": 9,
+          "text": "上新啦！",
+          "matched": true,
+          "frac": 0.7,
+          "start_s": 27.52,
+          "end_s": 28.68
+        }
+      ],
+      "asr_duration_s": 30.0,
+      "asr_text": "叮噹 心平來報到哈哈不想加手 壞的人先跳噢 明天就微笑點亮生活每一秒叮噹 心平來報到哈哈不想加手 壞的人先跳噢 一個人都不想現在就發快樂家包呦 相信了",
+      "elapsed_s": 15.0
+    },
+    "minimax-music-3": {
+      "model_id": "minimax-music-3",
+      "model_name": "MiniMax Music 3",
+      "status": "checked",
+      "wav_mtime": 1798606135.366,
+      "wav_size": 8636850,
+      "lines_total": 9,
+      "lines_matched": 9,
+      "coverage": 1.0,
+      "token_coverage": 0.9311,
+      "gate_threshold": 1.0,
+      "gate_pass": true,
+      "missing_lines": [],
+      "lines": [
+        {
+          "line": 1,
+          "text": "叮咚 新品来报到",
+          "matched": true,
+          "frac": 0.57,
+          "start_s": 0.0,
+          "end_s": 2.32
+        },
+        {
+          "line": 2,
+          "text": "好物上架 手快的人先挑",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 2.32,
+          "end_s": 4.66
+        },
+        {
+          "line": 3,
+          "text": "今天下单 明天就微笑",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 4.66,
+          "end_s": 7.12
+        },
+        {
+          "line": 4,
+          "text": "点亮生活 每一秒",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 7.12,
+          "end_s": 10.32
+        },
+        {
+          "line": 5,
+          "text": "叮咚 新品来报到",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 14.34,
+          "end_s": 16.98
+        },
+        {
+          "line": 6,
+          "text": "好物上架 手快的人先挑",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 16.98,
+          "end_s": 19.4
+        },
+        {
+          "line": 7,
+          "text": "品质好价 一个都不少",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 19.4,
+          "end_s": 21.46
+        },
+        {
+          "line": 8,
+          "text": "现在就把快乐打包",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 21.46,
+          "end_s": 24.16
+        },
+        {
+          "line": 9,
+          "text": "上新啦！",
+          "matched": true,
+          "frac": 0.9,
+          "start_s": 24.16,
+          "end_s": 25.38
+        }
+      ],
+      "asr_duration_s": 29.99,
+      "asr_text": "大大新兵來報到毫無上架手快的人線條今天下單明天就微笑點亮生活每一秒叮噹新兵來報到毫無上架手快的人線條品質好佳一個都不少現在就把快樂大包上新了",
+      "elapsed_s": 2.4
+    },
+    "ace-music-v1-flash": {
+      "model_id": "ace-music-v1-flash",
+      "model_name": "ACE Music V1 Flash INT8",
+      "status": "checked",
+      "wav_mtime": 1798606159.22,
+      "wav_size": 8640138,
+      "lines_total": 9,
+      "lines_matched": 8,
+      "coverage": 0.8889,
+      "token_coverage": 0.8233,
+      "gate_threshold": 1.0,
+      "gate_pass": false,
+      "missing_lines": [
+        9
+      ],
+      "lines": [
+        {
+          "line": 1,
+          "text": "叮咚 新品来报到",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 0.0,
+          "end_s": 2.76
+        },
+        {
+          "line": 2,
+          "text": "好物上架 手快的人先挑",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 3.44,
+          "end_s": 6.72
+        },
+        {
+          "line": 3,
+          "text": "今天下单 明天就微笑",
+          "matched": true,
+          "frac": 0.97,
+          "start_s": 7.4,
+          "end_s": 11.04
+        },
+        {
+          "line": 4,
+          "text": "点亮生活 每一秒",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 11.72,
+          "end_s": 14.56
+        },
+        {
+          "line": 5,
+          "text": "叮咚 新品来报到",
+          "matched": true,
+          "frac": 1.0,
+          "start_s": 15.62,
+          "end_s": 18.74
+        },
+        {
+          "line": 6,
+          "text": "好物上架 手快的人先挑",
+          "matched": true,
+          "frac": 0.91,
+          "start_s": 19.4,
+          "end_s": 22.96
+        },
+        {
+          "line": 7,
+          "text": "品质好价 一个都不少",
+          "matched": true,
+          "frac": 0.84,
+          "start_s": 22.96,
+          "end_s": 26.66
+        },
+        {
+          "line": 8,
+          "text": "现在就把快乐打包",
+          "matched": true,
+          "frac": 0.78,
+          "start_s": 26.66,
+          "end_s": 29.82
+        },
+        {
+          "line": 9,
+          "text": "上新啦！",
+          "matched": false,
+          "frac": 0.0,
+          "start_s": null,
+          "end_s": null
+        }
+      ],
+      "asr_duration_s": 30.0,
+      "asr_text": "叮咚 心平来报道毫不伤家 受快的人宣教今天下班 明天就微笑点亮生活 每一秒叮咚 心平来报道毫不伤家 受快的人宣教平坚好家 一个都不晓現在就發快樂的",
+      "elapsed_s": 3.5
+    }
+  }
+}

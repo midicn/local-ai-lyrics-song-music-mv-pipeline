@@ -1,0 +1,31 @@
+{
+  "id": "fb-2026-12-30-006",
+  "kind": "bug_fix",
+  "subsystem": "audio_mastering",
+  "title": "母带限幅振荡在 4-01 ACE Music 165s 复现（真峰值余量不足）",
+  "theme_ids": [
+    "4-01"
+  ],
+  "model_slugs": [
+    "ace-music-v1-flash"
+  ],
+  "found_in": "batch-01",
+  "symptom": "4-01 按 165s 重生成后 ACE Music V1 Flash 母带循环在 gain -2.5 与 -3.4 dB 间振荡，最终停在 -19.4 LUFS，QA 报 master_lufs_in_range；fb-2026-12-30-001 的修复未覆盖此情况。",
+  "root_cause": "旧实现每轮在上一轮产物上重复叠加增益/限幅；且 0.6 dB 采样峰值限幅余量不足以压住该曲 1.4 dB 真峰值过冲，导致 -16.0 LUFS 时 TP=-0.2 dBTP 而增大限幅后 LUFS 又掉出容差。",
+  "fix": "studio_common.master_audio 改为每轮从统一重采样后的原始信号单次处理（不累积上一轮产物），新增自适应 limit_margin（真峰值超限时逐轮加深），直到响度与真峰值同时达标，保留最优轮输出。",
+  "files_changed": [
+    "core/studio_common.py"
+  ],
+  "verification": "4-01 ACE Music 165s 重做母带 3 轮收敛到 -16.1 LUFS / -1.1 dBTP，qa status=pass；4 个重生成人声主题全部 PASS。",
+  "status": "applied",
+  "verified_on": "2026-12-30",
+  "reusable_lesson": "响度/真峰值闭环不要把上一轮处理过的音频再送进下一轮；限幅阈值余量应作为自适应状态按真峰值过冲量加深。",
+  "site_targets": [
+    "ai:/studio/fixes/mastering-limiter-margin",
+    "studio:/pipelines/"
+  ],
+  "evidence": [
+    "themes/04-folk-country/4-01/models/ace-music-v1-flash/recipe.json",
+    "themes/04-folk-country/4-01/models/ace-music-v1-flash/master.wav"
+  ]
+}

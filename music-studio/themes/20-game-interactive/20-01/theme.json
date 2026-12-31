@@ -1,0 +1,95 @@
+{
+  "theme_id": "20-01",
+  "name": "20-01 像素冒险·启程",
+  "title": "像素冒险·启程",
+  "category_id": "20",
+  "category_name": "游戏 / 互动音频",
+  "category_slug": "20-game-interactive",
+  "batch": 1,
+  "vocal": false,
+  "vocal_type": "器乐",
+  "vocal_desc": "",
+  "language": "unknown",
+  "language_name": "none",
+  "bpm": 140,
+  "keyscale": "C major",
+  "timesignature": "4",
+  "duration_requested_s": 72.0,
+  "loop": true,
+  "seed": 2026122910,
+  "models": [
+    "ace-step-1-5-xl-turbo",
+    "minimax-music-3",
+    "ace-music-v1-flash",
+    "stable-audio-3-medium-base"
+  ],
+  "tracks_expected": 4,
+  "structure": [
+    "Fanfare intro",
+    "A: main chiptune melody",
+    "B: arpeggio countermelody",
+    "A' octave lead",
+    "Minor bridge",
+    "A'' triumphant return",
+    "Loop-friendly end"
+  ],
+  "lyrics_file": null,
+  "brief": {
+    "style": "8-bit chiptune adventure game music, upbeat pixel RPG overworld theme",
+    "mood": "hopeful, adventurous, cheerful, playful, energetic",
+    "vocal_details": "Instrumental only, no vocals, no singing, no lyrics, no rap",
+    "instrumentation": "square-wave lead melody, pulse-wave arpeggio harmony, triangle-wave bass, noise-channel snare and hi-hat, classic NES-style drums, 8-bit fanfare stabs",
+    "arrangement": "short fanfare intro; main chiptune melody A with square lead, triangle bass and noise drums; B section with arpeggio countermelody; A repeats with added octave lead; bridge in the relative minor with marching pulse bass; triumphant return of A; crisp loop-friendly end",
+    "production": "authentic 8-bit chiptune mix, crisp but not harsh, bright melody, punchy noise percussion, slightly nostalgic game-console warmth, clear separation of channels",
+    "avoid": "no vocals, no singing, no lyrics, no modern EDM synths, no orchestra, no guitars, no harsh distortion"
+  },
+  "prompt_master": "8-bit chiptune adventure game music, upbeat pixel RPG overworld theme. Mood: hopeful, adventurous, cheerful, playful, energetic. 140 BPM, C major, 4/4 time, target length 72 seconds, language: none (instrumental). Vocal: Instrumental only — no vocals, no singing, no lyrics, no rap. Instrumentation: square-wave lead melody, pulse-wave arpeggio harmony, triangle-wave bass, noise-channel snare and hi-hat, classic NES-style drums, 8-bit fanfare stabs. Arrangement: short fanfare intro; main chiptune melody A with square lead, triangle bass and noise drums; B section with arpeggio countermelody; A repeats with added octave lead; bridge in the relative minor with marching pulse bass; triumphant return of A; crisp loop-friendly end. Production: authentic 8-bit chiptune mix, crisp but not harsh, bright melody, punchy noise percussion, slightly nostalgic game-console warmth, clear separation of channels. Avoid: no vocals, no singing, no lyrics, no modern EDM synths, no orchestra, no guitars, no harsh distortion.",
+  "mv_direction": {
+    "concept": "像素冒险启程：16-bit 像素小勇者背起小剑走出村庄，穿过晨光田野、风车与石桥、森林入口，遥望远方城堡与飞鸟，屏幕浮现 START。",
+    "scenes": [
+      "像素小村庄清晨",
+      "小勇者推门出发",
+      "晨光麦田与风车",
+      "石桥与溪流",
+      "森林入口路标",
+      "远山城堡与飞鸟",
+      "像素 HUD 与 START"
+    ],
+    "palette": "明快草绿、天蓝、麦金与像素暖橙",
+    "style": "16-bit 像素游戏画面，HUD 血条与对话框，轻微 CRT 扫描线，横版卷轴"
+  },
+  "tags": {
+    "purpose": [
+      "游戏电竞"
+    ],
+    "style": [
+      "Chiptune",
+      "游戏配乐"
+    ],
+    "region": [
+      "全球/无地域"
+    ],
+    "form": [
+      "游戏 loop/stinger"
+    ],
+    "mood": [
+      "童趣",
+      "希望",
+      "热血"
+    ],
+    "mv_scene": [
+      "游戏画面"
+    ],
+    "spec": {
+      "duration_s": 60,
+      "duration_bin": "60-90s",
+      "loop": "可循环",
+      "bpm": 140,
+      "bpm_bin": "140+",
+      "language": "unknown",
+      "vocal_type": "器乐"
+    }
+  },
+  "status": "s0_ready",
+  "created": "2026-12-29T20:18:01+08:00"
+}

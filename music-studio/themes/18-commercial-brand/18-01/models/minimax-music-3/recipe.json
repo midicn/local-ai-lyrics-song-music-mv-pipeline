@@ -1,0 +1,141 @@
+{
+  "theme_id": "18-01",
+  "model_id": "minimax-music-3",
+  "model_slug": "minimax-music-3",
+  "model_name": "MiniMax Music 3",
+  "weight_file": [
+    "diffusion_models\\minimax_music3_dit_int8_convrot.safetensors",
+    "text_encoders\\minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+    "vae\\minimax_music3_dav.safetensors"
+  ],
+  "license_snapshot": {
+    "model_id": "minimax-music-3",
+    "model_name": "MiniMax Music 3",
+    "license": "MiniMax-Music3 Community License",
+    "short": "MiniMax-Music3 Community",
+    "commercial_use": "allowed_with_conditions",
+    "revenue_threshold": "USD 20,000,000 年收入（超出需书面授权）",
+    "attribution": "界面显著展示 “MiniMax-Music3”",
+    "source_url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+  },
+  "prompt_master": "Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle. Mood: energetic, cheerful, fresh, confident, instantly catchy. 120 BPM, F major, 4/4 time, target length 30 seconds, language: Mandarin Chinese. Vocal: young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics. Instrumentation: punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion. Arrangement: very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit. Production: modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second. Avoid: no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass.",
+  "prompt_sent": "Global Metadata: Upbeat Chinese e-commerce advertising jingle and hook, bright dance-pop with future-bass-pop sparkle. Mood: energetic, cheerful, fresh, confident, instantly catchy. 120 BPM, F major, 4/4. Target length 28 seconds.\nVocal Details: Lead vocal: young bright female lead vocal, crisp bubbly pop delivery with a confident smiley tone, short catchy hook sung twice, light group answer vocal on the second hook, Mandarin Chinese lyrics. Language: Mandarin Chinese\nArrangement: Instrumentation: punchy electronic pop drums with claps and snaps, bouncy synth bass, bright plucky synth hook, marimba and bell sparkles, risers and whoosh transitions, cheerful brass stabs, crisp percussion. Structure: very short riser and drum-hit intro; Hook 1 sung over a bouncy dance-pop beat with pluck hook and snaps; tiny two-bar breakdown with riser; Hook 2 repeats with fuller drums, answer chorus and brass stabs; crisp button ending on the final hit. Production: modern glossy social-commerce jingle mix, loud clear vocal, bright punchy pop master, clean sparkle, hook lands within the first second. Avoid: no long intro, no slow tempo, no sadness, no rock, no heavy distorted bass.",
+  "lyrics": "[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n今天下单 明天就微笑\n点亮生活 每一秒\n\n[Hook]\n叮咚 新品来报到\n好物上架 手快的人先挑\n品质好价 一个都不少\n现在就把快乐打包\n\n[Outro]\n上新啦！\n",
+  "seed": 2026122905,
+  "bpm": null,
+  "keyscale": null,
+  "duration_requested": 30.0,
+  "duration_actual": 29.989,
+  "native_sample_rate": 44100,
+  "steps": 30,
+  "cfg": 1.7,
+  "sampler": "euler",
+  "prompt_id": "b57f2cce-cc8d-41f0-8534-6424764bb1d1",
+  "elapsed_s": 42.17,
+  "lufs": -16.0,
+  "true_peak": -3.0,
+  "mastering": {
+    "target_lufs": -16.0,
+    "max_true_peak": -1.0,
+    "source_lufs": -13.0,
+    "source_true_peak": 0.0,
+    "gain_db": -3.0,
+    "limiter_used": false,
+    "iterations": [
+      {
+        "it": 0,
+        "gain_db": -3.0,
+        "limiter": false,
+        "limit_margin_db": 0.6,
+        "lufs": -16.0,
+        "tp": -3.0
+      }
+    ],
+    "master_lufs": -16.0,
+    "master_true_peak": -3.0,
+    "master_lra": 4.6,
+    "mp3_lufs": -16.0,
+    "mp3_true_peak": -2.9,
+    "sample_rate": 48000,
+    "master_format": "wav pcm_s24le 48kHz stereo",
+    "mp3_format": "mp3 320kbps CBR 48kHz"
+  },
+  "params_sent": {
+    "duration": 30.0,
+    "seed": 2026122905,
+    "steps": 30,
+    "cfg": 1.7,
+    "sampler_name": "euler",
+    "scheduler": "simple",
+    "encode_cfg_scale": 1.7,
+    "top_k": 50,
+    "tile_size": 1536,
+    "overlap": 64
+  },
+  "qa": {
+    "status": "pass",
+    "failed_checks": [],
+    "checks": {
+      "raw_decode_ok": true,
+      "master_decode_ok": true,
+      "master_48k": true,
+      "master_stereo": true,
+      "master_lufs_in_range": true,
+      "master_true_peak_ok": true,
+      "master_no_clipping": true,
+      "master_not_silent": true,
+      "master_no_long_lead_silence": true,
+      "mp3_decode_ok": true,
+      "mp3_48k": true,
+      "duration_requested_ok": true
+    },
+    "metrics": {
+      "duration_requested_s": 30.0,
+      "raw": {
+        "format": "flac",
+        "codec": "flac",
+        "sample_rate": 44100,
+        "channels": 2,
+        "duration_actual": 29.989,
+        "sample_peak_dbfs": -0.08,
+        "clipped_samples": 0,
+        "rms_dbfs": -16.37,
+        "silent_ratio": 0.0
+      },
+      "master": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "pcm_s24le",
+        "duration_actual": 29.989,
+        "lufs": -16.0,
+        "true_peak": -3.0,
+        "lra": 4.6,
+        "sample_peak_dbfs": -3.14,
+        "clipped_samples": 0,
+        "rms_dbfs": -19.37,
+        "silent_ratio": 0.0,
+        "lead_silence_s": 0.0,
+        "tail_silence_s": 0.0,
+        "dc_offset": [
+          0.00049,
+          0.00058
+        ]
+      },
+      "mp3": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "codec": "mp3",
+        "lufs": -16.0,
+        "true_peak": -2.9
+      }
+    },
+    "decode_errors": {
+      "raw": "",
+      "master": "",
+      "mp3": ""
+    }
+  },
+  "release_status": "open",
+  "ai_generated": true,
+  "created": "2026-12-30T12:48:56+08:00"
+}
