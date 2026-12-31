@@ -118,7 +118,7 @@ $ms = 'C:\Users\lingyan\Desktop\midicn\content\local-ai-lyrics-song-music-mv-pip
 
 - 10 主题：`1-01、4-01、17-01、18-01`（人声 ×3 = 12 首）+ `6-04、11-01、12-01、13-01、19-01、20-01`（器乐 ×4 = 24 首）= **36 条模型级曲目 + 10 支示范 MV**。
 - 公开口径：36 条全 PASS；`release_status=open` **25 首**、`pending_review` **11 首**（10 首 `ace-music-v1-flash` 许可挂起 + 1 首 4-01 `ace-step-1-5-xl-turbo` 内容/法律挂起：全曲 ASR 发现 0–2 s 含非预期真人署名“词曲 李宗盛”且漏唱第 1–2 行，已撤下试听/导出）；10 支 MV 中 9 支随 open 曲目开放（1-01、4-01、17-01、18-01、6-04、11-01、12-01、13-01、20-01），1 支（19-01，配乐为 pending 的 ace-music-v1-flash）挂起。
-- 本地已生成：`site-data/preview.html`（浏览器打开可试听/看 MV/看对比，人声主题显示歌词覆盖/门禁）；45 条 25 s 预览；10 支 15 s MV teaser；Release 资产包 3 个（open MP3 约 102.7 MB / 25 首、MV 174.8 MB / 9 支、records 约 1.0 MB / 625 条含逐文件 SHA-256），SHA-256 见 `site-data/downloads.json`；`content/ai-music-studio` 数据投影（231 个 JSON，含 `crosslinks.json`）。
+- 本地已生成：`site-data/preview.html`（浏览器打开可试听/看 MV/看对比，人声主题显示歌词覆盖/门禁）；45 条 25 s 预览；10 支 15 s MV teaser；Release 资产包 3 个（open MP3 约 102.7 MB / 25 首、MV 174.8 MB / 9 支、records 约 1.0 MB / 626 条含逐文件 SHA-256 与 Stable Audio NOTICE），SHA-256 见 `site-data/downloads.json`；`content/ai-music-studio` 数据投影（231 个 JSON，含 `crosslinks.json`）。
 - 台账与许可（2026-12-31 审计）：`batches/batch-01/provenance-ledger.json` + `生成台账审计报告.md` 串联 10 主题 / 36 曲 / 36 组 recipe+workflow / 10 MV（115 镜、230 个工作流）；`models/visual-tools-registry.json` 登记 Z-Image Turbo（Apache-2.0）、LTX-2.5（LTX-2.x Community License，1000 万美元门槛）、faster-whisper-small（MIT）、FFmpeg 9.0.2（本地 GPLv3 工具）、Noto Serif/Sans SC（OFL 1.1）、mp4-muxer（MIT）；10 支 MV 的 `license-card.md` 已重写。公开口径为“免费商用（附条件，非全部 OSI 开源）+ 建议标注 AI 生成 + 不保证独占版权 + 不承诺零法律风险”。
 - 已知修复 8 条已回填 `feedback/ledger.jsonl` 与 `applied/`（新增 007 4-01 挂起、008 台账哈希链/视觉许可）。详见 `batches/batch-01/验收报告.md` 与 `生成台账审计报告.md`。
 

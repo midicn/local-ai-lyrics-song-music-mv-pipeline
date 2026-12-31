@@ -13,9 +13,9 @@
 |---|---|---|---|
 | `studio-batch-01-open-mp3.zip` | 107,703,347 bytes（约 102.7 MB） | **25 首** `release_status=open` 且 QA 通过的 `music_320k.mp3` + `manifest.json` + `LICENSE.json` + `CREDITS.md`（4-01 的 ACE-Step “詞曲 李宗盛” 曲已撤下） | `music-studio/releases/studio-batch-01/` |
 | `studio-batch-01-mv.zip` | 183,310,306 bytes（约 174.8 MB） | **9 支** open 示范 MV + 封面 + `manifest.json` + `LICENSE.json` + `CREDITS.md`（19-01 的 MV 因配乐 ACE Music V1 Flash 为 pending_review 不打包；人声 MV 已使用本地 ASR 对齐字幕；新增画面/字幕/字体/工具许可摘要） | 同上 |
-| `studio-batch-01-records.zip` | 1,096,833 bytes（约 1.0 MB） | **625 条记录**：10 主题的 theme/recipe/workflow/compare/best-pick/lyric-check/asset/tutorial/prompt/lyrics/storyboard + MV 逐镜记录与 230 个工作流 + meta（tag 分类、模型注册、许可快照、Z-Image/LTX-2.5/faster-whisper/FFmpeg/字体证据、batch 验收报告、`provenance-ledger.json`、审计报告、反馈台账、初始日志；不含音频视频；`manifest.json` 逐文件含 path/bytes/sha256） | 同上 |
+| `studio-batch-01-records.zip` | 1,097,212 bytes（约 1.0 MB） | **626 条记录**：10 主题的 theme/recipe/workflow/compare/best-pick/lyric-check/asset/tutorial/prompt/lyrics/storyboard + MV 逐镜记录与 230 个工作流 + meta（tag 分类、模型注册、许可快照（含 Stable Audio NOTICE）、Z-Image/LTX-2.5/faster-whisper/FFmpeg/字体证据、batch 验收报告、`provenance-ledger.json`、审计报告、反馈台账、初始日志；不含音频视频；`manifest.json` 逐文件含 path/bytes/sha256） | 同上 |
 
-- 当前状态：`site-data/downloads.json` 为 `uploaded: true`、`status: uploaded_release_verified`，并记录 2026-12-31 下载核验的 HTTP 200、字节数与完整 SHA-256（open 前缀 `a437f2bb38714437`、MV 前缀 `a324f09416359d7b`、records 前缀 `8460df1c5763d51b`）。
+- 当前状态：`site-data/downloads.json` 为 `uploaded: true`、`status: uploaded_release_verified`，并记录 2026-12-31 下载核验的 HTTP 200、字节数与完整 SHA-256（open 前缀 `a437f2bb38714437`、MV 前缀 `a324f09416359d7b`、records 前缀 `5f049b34ee403343`）。
 - 重新打包或修改包内任一文件后，必须重算 SHA-256、更新 `site-data/downloads.json` 并重新上传对应资产；records 包自包含 `provenance-ledger.json` 与 `生成台账审计报告.md`，若重跑 `audit_provenance.py`，须随后重建 records 包。
 
 ## 当前口径

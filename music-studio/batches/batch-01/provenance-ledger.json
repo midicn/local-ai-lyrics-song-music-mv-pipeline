@@ -1,7 +1,7 @@
 {
   "schema": "music-studio-provenance-ledger/v1",
   "batch": "batch-01",
-  "generated_at": "2026-12-31T17:12:12+08:00",
+  "generated_at": "2026-12-31T17:30:08+08:00",
   "scope": "batch-01 全链路生成记录：主题输入 → 模型/权重 → prompt/workflow/参数 → 输出 → QA/ASR → 评审/首选 → MV → 发布包",
   "policy": {
     "motto": "模型许可允许免费商用（附条件，非全部 OSI 开源）+ 建议标注 AI 生成 + 不保证独占版权 + 不承诺零法律风险",
@@ -3700,10 +3700,10 @@
       "studio-batch-01-records.zip": {
         "self_contained": true,
         "note": "records 包含本台账/报告，因此台账内不写入其自身 SHA-256/字节数；请以 site-data/downloads.json 与 releases/...zip.sha256 为准。",
-        "count": 625,
-        "entries": 626,
+        "count": 626,
+        "entries": 627,
         "manifest_schema": "music-studio-records/v2",
-        "manifest_entries_with_sha256": 625
+        "manifest_entries_with_sha256": 626
       }
     }
   },

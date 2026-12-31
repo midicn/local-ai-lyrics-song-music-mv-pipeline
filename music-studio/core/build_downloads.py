@@ -201,7 +201,7 @@ def build_records_zip(out: Path, batch_id: str, catalog: dict):
     for lic_dir in (sc.STUDIO / "models" / "licenses", sc.STUDIO / "core" / "fonts"):
         if lic_dir.exists():
             for p in sorted(lic_dir.glob("*")):
-                if p.is_file() and p.suffix.lower() in {".txt", ".json", ".md"}:
+                if p.is_file() and (p.suffix.lower() in {".txt", ".json", ".md"} or p.name.endswith("_NOTICE")):
                     meta.append(p)
     # 初始轮次日志原样保留在 logs/ 下（不伪装成当前重跑日志；说明见 logs/README.md）
     logs_dir = sc.STUDIO / "batches" / batch_id / "logs"

@@ -519,9 +519,9 @@
     },
     "studio-batch-01-records.zip": {
       "file": "studio-batch-01-records.zip",
-      "bytes": 1096833,
-      "sha256": "8460df1c5763d51b2978986a570d71555b57d767c593d0c94ce4799993cfd8ba",
-      "contains_count": 625,
+      "bytes": 1097212,
+      "sha256": "5f049b34ee403343ace7fc87064288deabc40538f411e18e7b0910bf4f957848",
+      "contains_count": 626,
       "contains": [
         "themes/01-mandarin-pop/1-01/asset/ace-music-v1-flash.md",
         "themes/01-mandarin-pop/1-01/asset/ace-step-1-5-xl-turbo.md",
@@ -1117,6 +1117,7 @@
         "meta/models/licenses/README.md",
         "meta/models/licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_LICENSE.md",
         "meta/models/licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_LICENSE_GEMMA.md",
+        "meta/models/licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_NOTICE",
         "meta/models/licenses/stable-audio-3-medium-base_Stable-Audio-3-medium-base_README.md",
         "meta/models/licenses/z-image-turbo_hf_metadata.json",
         "meta/models/licenses/z-image-turbo_README.md",
@@ -1151,11 +1152,11 @@
       ],
       "url": "https://github.com/midicn/ai-music-studio/releases/download/studio-batch-01/studio-batch-01-records.zip",
       "release": "studio-batch-01",
-      "license": "文本与记录包（公开）；含全部 36 条曲目记录与 open/pending 元数据、QA/ASR/逐镜记录/许可快照/台账/初始日志，不含音频视频",
+      "license": "文本与记录包（公开）；含全部 36 条曲目记录与 open/pending 元数据、QA/ASR/逐镜记录/许可快照（含 NOTICE）/台账/初始日志，不含音频视频",
       "local_path": "releases/studio-batch-01/studio-batch-01-records.zip",
       "sha256_file": "releases/studio-batch-01/studio-batch-01-records.zip.sha256"
     }
   },
   "verified_at": "2026-12-31",
-  "verification": "curl -L download; HTTP 200; sha256 matches local build (open a437f2bb…, mv a324f094…, records 8460df1c…)"
+  "verification": "curl -L download; HTTP 200; sha256 matches local build (open a437f2bb38714437f78628669b30d2f5da9b1ed41ed1c316c446aa53b40fb457; mv a324f09416359d7ba99edd3784e223a671952918148d059a232eab0418ec20d6; records 5f049b34ee403343ace7fc87064288deabc40538f411e18e7b0910bf4f957848)"
 }
